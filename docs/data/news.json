@@ -1,241 +1,15 @@
 {
-  "scraped_at": "2026-11-30T17:25:44.033263+00:00",
+  "scraped_at": "2026-11-30T17:30:58.168230+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "ok",
-      "error": null,
-      "article_count": 25,
-      "articles": [
-        {
-          "title": "Szándékosan lassítja az Anthropic egy MI-modelljének fejlesztését, hogy több időt fordíthasson a biztonság javítására",
-          "url": "https://telex.hu/techtud/2026/11/30/anthropic-6-het-uj-modell-kesleltetes-claude-amodei",
-          "published": "2026-11-30T17:09:09+00:00",
-          "description": "A Claudeot is fejlesztő cég vezérigazgatója esszéjében arról ír, legalább hat héttel halasztják el a modell előtanítását.",
-          "image": "https://assets.telex.hu/images/20261130/1796058111-temp-g7ndqvf36sma6bablpn_cimlap-normal.jpg",
-          "category": "Techtud",
-          "author": "Krász Zsombor"
-        },
-        {
-          "title": "Ha Elon Musk tényleg adatközpontokat lő az űrbe, alapjaiban fog megváltozni, ahogy az égboltot látjuk",
-          "url": "https://telex.hu/techtud/2026/11/30/elon-musk-spacex-starmind-vilagur-adatkozpontok-csillagaszat-muholdak",
-          "published": "2026-11-30T17:01:12+00:00",
-          "description": "Csillagászok már évek óta figyelmeztetnek arra, hogy a SpaceX miniműhold-konstellációi bezavarnak a munkájukba. Ha a most tervezett, egymillió objektumos adatközpontprojekt is megvalósul, az obszervatóriumok munkája alighanem ellehetetlenül, de súlyos balesetveszélyt is jelentenének, és a bolygót...",
-          "image": "https://assets.telex.hu/images/20261127/1795792743-temp-f5f08auubv6u1klmifd_cimlap-normal.jpg",
-          "category": "Techtud",
-          "author": "Nagy Nikoletta"
-        },
-        {
-          "title": "Az azbesztpályázatok alig harmadát támogatta a kormány, a pénz nagyrésze egyelőre a kincstárban marad",
-          "url": "https://telex.hu/belfold/2026/11/30/azbesztszennyezes-palyazat-tamogatas-elbiralas-miniszterium",
-          "published": "2026-11-30T16:45:23+00:00",
-          "description": "A 10 pályázó így összesen 700 millió forintot kapott a 3 milliárdos azbesztalapból.",
-          "image": "https://assets.telex.hu/images/20261130/1796056873-temp-uc59m250mdbu3bilfhg_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Németh-Halász Nikolett"
-        },
-        {
-          "title": "Felmentését kérte a Debreceni Egyetem Klinikai Központjának elnöke",
-          "url": "https://telex.hu/belfold/2026/11/30/felmenteset-kerte-a-debreceni-egyetem-klinikai-kozpontjanak-elnoke",
-          "published": "2026-11-30T16:02:27+00:00",
-          "description": "Szabó Zoltán a nyáron jelezte először, november 28-án pedig írásban is kérelmezte felmentését a klinikai központ elnöki tisztsége és annak feladatai alól.",
-          "image": "https://assets.telex.hu/images/20261130/1796054503-temp-c7h0e9c0tapf9doiijf_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Iván-Nagy Szilvia"
-        },
-        {
-          "title": "Kiakadtak a könyvelők, miután a köztársasági elnök aláírta a vagyonadóról és a katázás módosításáról szóló törvényt",
-          "url": "https://telex.hu/gazdasag/2026/11/30/mkoe-magyar-konyvelok-orszagos-egyesulete-torvenyjavaslat-baka-andras-koztarsasagi-elnok-alairas",
-          "published": "2026-11-30T15:43:23+00:00",
-          "description": "A Magyar Könyvelők Országos Egyesülete szakmaiatlannak és önellentmondásosnak tartja a Sándor-palota erről szóló közleményét.",
-          "image": "https://assets.telex.hu/images/20261130/1796053181-temp-athola8vm20e7jcjina_cimlap-normal.jpg",
-          "category": "Gazdaság",
-          "author": "Krász Zsombor"
-        },
-        {
-          "title": "Az állam lefölözné a karácsonyi könyvszezon hasznát, mielőtt a nagyobb leárazásoknak lehetőséget teremt",
-          "url": "https://telex.hu/karakter/nagyito/2026/11/30/arkotottsegi-torveny-karacsonyi-konyvpiac-tarr-zoltan",
-          "published": "2026-11-30T15:29:11+00:00",
-          "description": "Tarr Zoltán már nyár elején belengette, de csak december 1-jén kerül a parlament elé az árkötöttségi törvény eltörlésének javaslata. Bár jó szándékú a szabályozás, nem kizárt, hogy rövid távon negatív hatása lesz.",
-          "image": "https://assets.telex.hu/images/20261130/1796050137-temp-uf1618c7519refglkli_cimlap-normal.jpg",
-          "category": "Nagyító",
-          "author": "Vass Norbert"
-        },
-        {
-          "title": "Nicolas Sarkozyt öt év börtönbüntetésre ítélte a párizsi fellebbviteli bíróság",
-          "url": "https://telex.hu/kulfold/2026/11/30/nicolas-sarkozyt-ot-ev-bortonbuntetesre-itelte-a-parizsi-fellebbviteli-birosag",
-          "published": "2026-11-30T15:21:49+00:00",
-          "description": "A volt francia államfőt azzal gyanúsították, hogy megállapodott Moammer el-Kadhafi néhai líbiai vezetővel arról, hogy utóbbi az elnökválasztási kampányához törvénytelen módon pénzügyi támogatást ad.",
-          "image": "https://assets.telex.hu/images/20261130/1796052039-temp-88v6cl19gmladnkagal_cimlap-normal.jpg",
-          "category": "Külföld",
-          "author": "Iván-Nagy Szilvia"
-        },
-        {
-          "title": "Kikészült a túlterheltségtől a bíró, megírta több ezer kollégájának, miért hagyja ott a pályát",
-          "url": "https://telex.hu/belfold/2026/11/30/biro-tavozas-level-tulterheltseg-orszagos-biroi-tanacs",
-          "published": "2026-11-30T14:58:39+00:00",
-          "description": "25 év munka és többszöri kiégés után szeretne több időt fordítani magára és a családjára.",
-          "image": "https://assets.telex.hu/images/20261130/1796050562-temp-6jerv47n3b70aggkiio_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Kovács Pál"
-        },
-        {
-          "title": "14 francia sportolót vettek őrizetbe Chilében egy régészeti lelőhely feltételezett megrongálása miatt",
-          "url": "https://telex.hu/kulfold/2026/11/30/14-francia-sportolo-chile-orizetbe-vetel-meggyalazas-regeszeti-lelohely",
-          "published": "2026-11-30T14:51:14+00:00",
-          "description": "A helyi hatóság szerint a futók engedély nélkül léptek be a Tarapacá-i Óriásnak nevezett, 86 méter hosszú geoglifa területére.",
-          "image": "https://assets.telex.hu/images/20261130/1796049753-temp-3osd7e7vckql7ekhdoe_cimlap-normal.jpg",
-          "category": "Külföld",
-          "author": "Krász Zsombor"
-        },
-        {
-          "title": "Megint Ulf Kristerssont választották miniszterelnöknek Svédországban",
-          "url": "https://telex.hu/kulfold/2026/11/30/maradt",
-          "published": "2026-11-30T14:41:58+00:00",
-          "description": "A szeptemberi választásokon parlamenti többségét elveszítő jobboldal a Centrum Párt támogatásával kormányon maradhat.",
-          "image": "https://assets.telex.hu/images/20261130/1796049609-temp-lpk4d88ierkp5lkldke_cimlap-normal.jpg",
-          "category": "Külföld",
-          "author": "Iván-Nagy Szilvia"
-        },
-        {
-          "title": "Levédetnék a Bajnokok Ligáját és a Mol Magyar Kupát is",
-          "url": "https://telex.hu/g7/vallalat/2026/11/30/mlsz-magyar-kupa-bajnokok-ligaja-mol",
-          "published": "2026-11-30T14:35:03+00:00",
-          "description": "A Bajnokok Ligája kifejezést az UEFA védetné le, a Mol Magyar Kupa szóösszetételre azonban nem a hazai szövetség, hanem a sorozatot szponzoráló olajcég tart igényt.",
-          "image": "https://assets.telex.hu/images/20261130/1796047522-temp-or6lq3gtnj2b7kiaing_cimlap-normal.jpg",
-          "category": "Vállalat",
-          "author": "Jandó Zoltán"
-        },
-        {
-          "title": "Magyar Péter nem fogadta el Nagy Ervin lemondását",
-          "url": "https://telex.hu/belfold/2026/11/30/magyar-peter-tarsadalmi-kapcsolatokert-es-kulturaert-felelos-miniszterium-reakcio-nagy-ervin-lemondas-felajanlas",
-          "published": "2026-11-30T14:14:26+00:00",
-          "description": "A miniszterelnök parlamenti felszólalásában reagált arra, hogy Nagy Ervin felajánlotta lemondását a független színházi társulatoknak megítélt 3 milliárdos támogatás miatt.",
-          "image": "https://assets.telex.hu/images/20261130/1796048677-temp-ua2vt6jmuni30pbgpkj_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Pupli Anna Sára"
-        },
-        {
-          "title": "Rosatom on Paks II: One shouldn't change horses in midstream",
-          "url": "https://telex.hu/english/2026/11/30/rosatom-on-paks-ii-switching-horses-midstream-is-not-prudent",
-          "published": "2026-11-30T14:09:29+00:00",
-          "description": "The Senior VP of the Russian company building Hungary's second nuclear power plant told Telex in writing that the Hungarian government has no legal basis for terminating the contract for the construction of the NPP, and if it did so, it would have to pay substantial compensation.",
-          "image": "https://assets.telex.hu/images/20261130/1796037458-temp-iihnenqvkjsqckjdpha_cimlap-normal.jpg",
-          "category": "English",
-          "author": "Csurgó Dénes"
-        },
-        {
-          "title": "Nem szavaz Pócs János háromnapos kitiltásáról kedden a parlament",
-          "url": "https://telex.hu/belfold/2026/11/30/pocs-janos-parlament-kitiltas-orszaggyules-szavazas-kedd",
-          "published": "2026-11-30T13:56:48+00:00",
-          "description": "A fideszes képviselőnek kellett volna kérnie, hogy szavazzon az országgyűlés a kitiltása ügyében, ezt azonban hétfő reggelig nem tette meg.",
-          "image": "https://assets.telex.hu/images/20261130/1796046834-temp-2mbkprcaipiu1ipojjb_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Krász Zsombor"
-        },
-        {
-          "title": "Négyszáznál is több új testkamerát kapnak a MÁV kalauzai",
-          "url": "https://telex.hu/belfold/2026/11/30/tobb-mint-400-uj-testkamera-mav-jegyvizsgalok",
-          "published": "2026-11-30T13:37:46+00:00",
-          "description": "Vitézy Dávid szerint a mezőkövesdi tragédia is megmutatta, minden felvétel kulcsfontosságú lehet egy baleset körülményeinek felderítésében.",
-          "image": "https://assets.telex.hu/images/20261130/1796045030-temp-go48mh1ea334bbkngob_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Pupli Anna Sára"
-        },
-        {
-          "title": "Visszafordítottak egy Tel-Avivba tartó utasszállítót egy tunéziai fedélzeti dolgozó miatt",
-          "url": "https://telex.hu/kulfold/2026/11/30/azerbaijan-airlines-izrael-tel-aviv-repulogep-tunezia-visszafordult",
-          "published": "2026-11-30T13:21:26+00:00",
-          "description": "Felszállás után észleltek furcsaságokat a tunéziai munkatárs adataiban.",
-          "image": "https://assets.telex.hu/images/20261130/1796044853-temp-g91681esve1v4lppkfj_cimlap-normal.jpg",
-          "category": "Külföld",
-          "author": "Kovács Pál"
-        },
-        {
-          "title": "Nem írta alá a lex Kubatovot a köztársasági elnök",
-          "url": "https://telex.hu/belfold/2026/11/30/baka-andras-koztarsasagi-elnok-visszadobta-torvenyt-lex-kubatov",
-          "published": "2026-11-30T12:50:09+00:00",
-          "description": "Baka András az Alkotmánybíróságra küldte az Alaptörvénnyel való összhang vizsgálatára.",
-          "image": "https://assets.telex.hu/images/20261130/1796043349-temp-aomdt6glb7d21ofdima_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Krász Zsombor"
-        },
-        {
-          "title": "Korláttal védenék a kerékpárosokat a lesodródó autóktól a Vác–Verőce bringaúton",
-          "url": "https://telex.hu/belfold/2026/11/30/vac-kerekpar-ut-korlat-kozlekedes-biztonsag",
-          "published": "2026-11-30T12:24:09+00:00",
-          "description": "Vitézy Dávid jelentette be a fejlesztést.",
-          "image": "https://assets.telex.hu/images/20261130/1796047143-temp-1mrgirfei2nmdknmcof_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Kovács Pál"
-        },
-        {
-          "title": "Magyar Péter: Köszönöm Nagy Ervinnek, hogy példát mutatott",
-          "url": "https://telex.hu/belfold/2026/11/30/parlament-november-30-magyar-peter-napirend-elott-nagy-ervin",
-          "published": "2026-11-30T12:09:23+00:00",
-          "description": "Miközben mindenki arra várt, mi lesz Nagy Ervin sorsa, a miniszterelnök hétfőn napirend előtt hosszan beszélt a múlt heti kárpátaljai látogatásáról. Aztán azt ígérte, hogy a héten nyilvánosságra kerülnek részletek Orbán Gáspár csádi missziójáról és arról, hogyan használta az előző kormány a titko...",
-          "image": "https://assets.telex.hu/images/20261130/1796041360-temp-nco8goml9ul4cidhjik_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Telex"
-        },
-        {
-          "title": "A Fidesz szerint Tarr Zoltánnak és Magyar Péternek is vállalnia kell a felelősséget Nagy Ervin ügye miatt",
-          "url": "https://telex.hu/belfold/2026/11/30/fidesz-kdnp-nagy-ervin-lemondas-reakciok",
-          "published": "2026-11-30T11:48:36+00:00",
-          "description": "Az egykori kormánypárt következményeket vár.",
-          "image": "https://assets.telex.hu/images/20261130/1796039175-temp-epf27slms8u3bpbnbpb_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Kovács Pál"
-        },
-        {
-          "title": "Szerződést bontott Bánhidi Bencével a Pick Szeged",
-          "url": "https://telex.hu/sport/2026/11/30/pick-szeged-szerzodesbontas-banhidi-bence-beallo-kezilabda",
-          "published": "2026-11-30T11:41:19+00:00",
-          "description": "A 133-szoros válogatott kézilabdázó sérülés miatt egyetlen meccsen sem játszott a szezonban.",
-          "image": "https://assets.telex.hu/images/20261130/1796038666-temp-nugbhktqr50s6hdpela_cimlap-normal.jpg",
-          "category": "Sport",
-          "author": "Pál Tamás"
-        },
-        {
-          "title": "Magyar Péter nem fogadta el Nagy Ervin lemondását – elemzés és parlamenti közvetítés",
-          "url": "https://telex.hu/video/2026/11/30/parlament-elo-kozvetites-nagy-ervin-lemondas-elemzes",
-          "published": "2026-11-30T11:27:06+00:00",
-          "description": "Magyar Péter napirend előtt az ukrán útjáról beszélt, kiosztotta a Fideszt, de az ellenzék felhozta Nagy Ervint és a 3 milliárdos támogatási ügyet is. Patakfalvi Dórával és Sarkadi Zsolttal, a Telex újságíróival elemeztük a legforróbb belpolitikai eseményeket.",
-          "image": "https://assets.telex.hu/images/20261130/1796035760-temp-frkekllp3ijv6jnedbp_cimlap-normal.jpg",
-          "category": "Videó",
-          "author": "Rédli Balázs"
-        },
-        {
-          "title": "A választási vereség után Pedro Sánchez lemondott pártelnökségéről",
-          "url": "https://telex.hu/kulfold/2026/11/30/pedro-sanchez-spanyolorszag-valasztas-vereseg-lemondas-partelnokseg",
-          "published": "2026-11-30T11:24:45+00:00",
-          "description": "Képviselői mandátumát sem veszi fel.",
-          "image": "https://assets.telex.hu/images/20261130/1796036480-temp-akl6hfr589ipfldlojm_cimlap-normal.jpg",
-          "category": "Külföld",
-          "author": "Pupli Anna Sára"
-        },
-        {
-          "title": "Kettébontja a kormány a Szociális és Gyermekvédelmi Főigazgatóságot",
-          "url": "https://telex.hu/belfold/2026/11/30/szocialis-es-csaladugyi-miniszterium-szocialis-es-gyermekvedelmi-foigazgatosag-kettevalasztas",
-          "published": "2026-11-30T11:21:07+00:00",
-          "description": "Januártól két önálló szervezetre bontják a szociális szektor nagy fenntartóját.",
-          "image": "https://assets.telex.hu/images/20261130/1796037555-temp-28tds25ugidt2lbogbo_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Kovács Pál"
-        },
-        {
-          "title": "Egy napra feloldják Schadl György bűnügyi felügyeletét, hogy elmehessen a parlamenti meghallgatásra",
-          "url": "https://telex.hu/belfold/2026/11/30/egy-napra-feloldjak-schadl-gyorgy-bunugyi-felugyeletet",
-          "published": "2026-11-30T11:04:49+00:00",
-          "description": "A végrehajtási visszaéléseket vizsgáló parlamenti vizsgálóbizottság kérésére döntött így a bíróság. Schadl György a Telexnek elmondta, hogy ő hogy készül a december 16-i meghallgatásra.",
-          "image": "https://assets.telex.hu/images/20261130/1796034045-temp-mm5r3n2qlqfvbfnkapm_cimlap-normal.jpg",
-          "category": "Belföld",
-          "author": "Pintér Luca"
-        }
-      ]
+      "status": "error",
+      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
+      "article_count": 0,
+      "articles": []
     },
     {
       "id": "444",
@@ -1191,6 +965,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Egy Orbán-firkás Nemzet óra miatt kezdeményeztek eljárást az egyik Fidesz-képviselő ellen",
+          "url": "https://24.hu/belfold/2026/11/30/egy-orban-firkas-nemzet-ora-miatt-kezdemenyeztek-eljarast-az-egyik-fidesz-kepviselo-ellen/",
+          "published": "2026-11-30T18:22:00+01:00",
+          "description": "A tiszás Tóth Norbert hivatalos bejelentést tett a mentelmi bizottságnak.",
+          "image": "https://s.24.hu/app/uploads/2026/11/automata-44-metal-new2-al3fljeg-e1796059352351-320x179.jpg",
+          "category": "Belföld",
+          "author": "Spirk József"
+        },
+        {
           "title": "A 21 éves birkózó karrierje múlhat azon, hogy megkapja-e a magyar állampolgárságot",
           "url": "https://24.hu/sport/2026/11/30/birkozas-arszunkaev-musza-magyar-allampolgarsag-menekult-statusz/",
           "published": "2026-11-30T17:59:00+01:00",
@@ -1405,15 +1188,6 @@
           "image": "https://s.24.hu/app/uploads/2026/11/k__ap20230127219-e1674918732657-1140x642-1-320x180.jpg",
           "category": "Nagyvilág",
           "author": "Spirk József"
-        },
-        {
-          "title": "Nem tudták elvenni a karácsonyt a magyaroktól",
-          "url": "https://24.hu/tudomany/2026/11/30/karacsony-telapo-fenyounnep-kommunista/",
-          "published": "2026-11-30T14:39:00+01:00",
-          "description": "Karácsony helyett fenyőünnep, Jézuskát pedig a Télapó váltotta fel a propagandában, de még Rákosi is inkább kellemes karácsonyt kívánt munkatársainak.",
-          "image": "https://s.24.hu/app/uploads/2026/11/fortepan_258732-e1796045904351-320x180.jpg",
-          "category": "Tudomány",
-          "author": "Bihari Dániel"
         }
       ]
     },
@@ -1914,7 +1688,7 @@
           "url": "https://www.origo.hu/eletmod/2026/11/tulkoltekezes-karacsonykor-sporolas",
           "published": "2026-11-30T17:30:00+01:00",
           "description": "Így tudsz ellenállni az impulzusvásárlásnak!",
-          "image": "https://cdn.origo.hu/2026/11/QQaghCEfJAE8NIjLiaI5y-RpOGAj1vQFPF3MEKBX3cQ/fill/0/0/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8xOC84ZjkzMDZiMjFkYzMxNGFkYTdjMzE5NmI2Mzg0ODY5Mzg5YzIwNTM0ZGZmNjhiYTdjMTlhOTIwNzRkZmY4NmE0.webp",
+          "image": "https://cdn.origo.hu/2026/11/Z_2Y_7FGLvXjb31jgxjblI-fdh8OakAA5X5qbtzhubY/fill/0/0/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8xOC9iNTljMWRjNmRhZmY1ZGY1NGIzNjE1OGNiNzI4ODZhNmM2N2E2N2M5ZjI3NDFiYjFjZmVlMGNiZGUzMTRkYjFi.webp",
           "category": "karácsonyi vásárlás",
           "author": null
         },
