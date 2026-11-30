@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-11-30T13:35:31.129461+00:00",
+  "scraped_at": "2026-11-30T13:40:44.815955+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Négyszáznál is több új testkamerát kapnak a MÁV kalauzai",
+          "url": "https://telex.hu/belfold/2026/11/30/tobb-mint-400-uj-testkamera-mav-jegyvizsgalok",
+          "published": "2026-11-30T13:37:46+00:00",
+          "description": "Vitézy Dávid szerint a mezőkövesdi tragédia is megmutatta, minden felvétel kulcsfontosságú lehet egy baleset körülményeinek felderítésében.",
+          "image": "https://assets.telex.hu/images/20261130/1796045030-temp-go48mh1ea334bbkngob_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Visszafordítottak egy Tel-Avivba tartó utasszállítót egy tunéziai fedélzeti dolgozó miatt",
+          "url": "https://telex.hu/kulfold/2026/11/30/azerbaijan-airlines-izrael-tel-aviv-repulogep-tunezia-visszafordult",
+          "published": "2026-11-30T13:21:26+00:00",
+          "description": "Felszállás után észleltek furcsaságokat a tunéziai munkatárs adataiban.",
+          "image": "https://assets.telex.hu/images/20261130/1796044853-temp-g91681esve1v4lppkfj_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "Nem írta alá a lex Kubatovot a köztársasági elnök",
+          "url": "https://telex.hu/belfold/2026/11/30/baka-andras-koztarsasagi-elnok-visszadobta-torvenyt-lex-kubatov",
+          "published": "2026-11-30T12:50:09+00:00",
+          "description": "Baka András az Alkotmánybíróságra küldte az Alaptörvénnyel való összhang vizsgálatára.",
+          "image": "https://assets.telex.hu/images/20261130/1796043349-temp-aomdt6glb7d21ofdima_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Krász Zsombor"
+        },
+        {
+          "title": "Korláttal védenék a kerékpárosokat a lesodródó autóktól a Vác–Verőce bringaúton",
+          "url": "https://telex.hu/belfold/2026/11/30/vac-kerekpar-ut-korlat-kozlekedes-biztonsag",
+          "published": "2026-11-30T12:24:09+00:00",
+          "description": "Vitézy Dávid jelentette be a fejlesztést.",
+          "image": "https://assets.telex.hu/images/20261130/1796040790-temp-2nvjfpd3s3eobblmjap_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "Magyar Péter: Ízléstelennek nevezték azt, amin az egész világ csak ámult",
+          "url": "https://telex.hu/belfold/2026/11/30/parlament-november-30-magyar-peter-napirend-elott-nagy-ervin",
+          "published": "2026-11-30T12:09:23+00:00",
+          "description": "A miniszterelnök hétfői napirend előtti felszólalásában a múlt heti kárpátaljai látogatásáról beszélt. Szerinte Rétvári Bence ugyan ízléstelennek nevezte, hogy Volodimir Zelenszkijjel röplabdázott, az egész világ csak ámult ezen.",
+          "image": "https://assets.telex.hu/images/20261130/1796041360-temp-nco8goml9ul4cidhjik_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Telex"
+        },
+        {
+          "title": "A Fidesz szerint Tarr Zoltánnak és Magyar Péternek is vállalnia kell a felelősséget Nagy Ervin ügye miatt",
+          "url": "https://telex.hu/belfold/2026/11/30/fidesz-kdnp-nagy-ervin-lemondas-reakciok",
+          "published": "2026-11-30T11:48:36+00:00",
+          "description": "Az egykori kormánypárt következményeket vár.",
+          "image": "https://assets.telex.hu/images/20261130/1796039175-temp-epf27slms8u3bpbnbpb_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "Szerződést bontott Bánhidi Bencével a Pick Szeged",
+          "url": "https://telex.hu/sport/2026/11/30/pick-szeged-szerzodesbontas-banhidi-bence-beallo-kezilabda",
+          "published": "2026-11-30T11:41:19+00:00",
+          "description": "A 133-szoros válogatott kézilabdázó sérülés miatt egyetlen meccsen sem játszott a szezonban.",
+          "image": "https://assets.telex.hu/images/20261130/1796038666-temp-nugbhktqr50s6hdpela_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Magyar Péter a parlamentben beszél, miután Nagy Ervin felajánlotta a lemondását – élő közvetítés",
+          "url": "https://telex.hu/video/2026/11/30/parlament-elo-kozvetites-nagy-ervin-lemondas-elemzes",
+          "published": "2026-11-30T11:27:06+00:00",
+          "description": "Magyar arról posztolt, hogyha a Tiszában valaki hibázik, akkor vállalja a felelősséget. A mezőkövesdi baleset miatt a Fidesz betámadta Vitézyt. Hétfőn újra parlament, ahol Magyar Péter is beszél, előtte Patakfalvi Dórával és Sarkadi Zsolttal, a Telex újságíróival elemezzük a legforróbb belpolitik...",
+          "image": "https://assets.telex.hu/images/20261130/1796035760-temp-frkekllp3ijv6jnedbp_cimlap-normal.jpg",
+          "category": "Videó",
+          "author": "Rédli Balázs"
+        },
+        {
+          "title": "A választási vereség után Pedro Sánchez lemondott pártelnökségéről",
+          "url": "https://telex.hu/kulfold/2026/11/30/pedro-sanchez-spanyolorszag-valasztas-vereseg-lemondas-partelnokseg",
+          "published": "2026-11-30T11:24:45+00:00",
+          "description": "Képviselői mandátumát sem veszi fel.",
+          "image": "https://assets.telex.hu/images/20261130/1796036480-temp-akl6hfr589ipfldlojm_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Kettébontja a kormány a Szociális és Gyermekvédelmi Főigazgatóságot",
+          "url": "https://telex.hu/belfold/2026/11/30/szocialis-es-csaladugyi-miniszterium-szocialis-es-gyermekvedelmi-foigazgatosag-kettevalasztas",
+          "published": "2026-11-30T11:21:07+00:00",
+          "description": "Januártól két önálló szervezetre bontják a szociális szektor nagy fenntartóját.",
+          "image": "https://assets.telex.hu/images/20261130/1796037555-temp-28tds25ugidt2lbogbo_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "Egy napra feloldják Schadl György bűnügyi felügyeletét, hogy elmehessen a parlamenti meghallgatásra",
+          "url": "https://telex.hu/belfold/2026/11/30/egy-napra-feloldjak-schadl-gyorgy-bunugyi-felugyeletet",
+          "published": "2026-11-30T11:04:49+00:00",
+          "description": "A végrehajtási visszaéléseket vizsgáló parlamenti vizsgálóbizottság kérésére döntött így a bíróság. Schadl György a Telexnek elmondta, hogy ő hogy készül a december 16-i meghallgatásra.",
+          "image": "https://assets.telex.hu/images/20261130/1796034045-temp-mm5r3n2qlqfvbfnkapm_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pintér Luca"
+        },
+        {
+          "title": "Gyurcsány Ferencet és a volt anyósát is meghallgatná a privatizációs vizsgálóbizottság",
+          "url": "https://telex.hu/belfold/2026/11/30/ot-vallalatot-vizsgal-es-11-erintett-szemely-meghallgatasarol-dontott-a-spontan-privatizaciot-es-a-kozvagyon-elveszteset-feltaro-parlamenti-vizsgalobizottsag",
+          "published": "2026-11-30T11:00:44+00:00",
+          "description": "11 érintett személy meghallgatásáról döntöttek, a listán ott van Matolcsy, Bokros, Medgyessy és Németh Miklós is.",
+          "image": "https://assets.telex.hu/images/20261130/1796035996-temp-hcn3q05jk7g49fganif_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "A Magyar Hang megszerezte a Budapest–Belgrád-vasút titkosított hatástanulmányát",
+          "url": "https://telex.hu/belfold/2026/11/30/a-magyar-hang-megszerezte-a-budapest-belgrad-vasut-titkositott-hatastanulmanyat",
+          "published": "2026-11-30T10:18:30+00:00",
+          "description": "Egy kormányzati feljegyzés szerint Orbán Viktor egyértelművé tette, hogy neki a balkáni geopolitikai érdekek számítanak.",
+          "image": "https://assets.telex.hu/images/20261130/1796033825-temp-cfbm9b659gv8apaogmp_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Megérkezett a piaci kijózanodás: mire elég a Wekerle Plusz 2027-ben?",
+          "url": "https://telex.hu/g7/tamogatott-tartalom/2026/11/30/megerkezett-a-piaci-kijozanodas-mire-eleg-a-wekerle-plusz-2027-ben",
+          "published": "2026-11-30T10:00:59+00:00",
+          "description": "A széles körben elérhető Otthon Start lakáshitelek 13 hónapos hódítását követően jövőre nyugodtabb, kiszámíthatóbb mederbe térhet vissza a lakáspiac, újabb robbanásszerű drágulástól nem kell tartani.",
+          "image": "https://assets.telex.hu/images/20261127/1795783348-temp-jvohurdhc9977nhnhlo_cimlap-normal.jpg",
+          "category": "Támogatott tartalom",
+          "author": "Bucsky Péter"
+        },
+        {
+          "title": "Leállítja a kulturális válságkezelési támogatási eljárást Tarr Zoltán minisztériuma, új pályázat indul",
+          "url": "https://telex.hu/belfold/2026/11/30/kulturalis-tamogatas-tkkm-tarr-zoltan-miniszterium-valsagkezeles-palyazat-nagy-ervin",
+          "published": "2026-11-30T09:58:14+00:00",
+          "description": "A miniszter szerint az eljárás nem felelt meg azoknak az elveknek, amelyeket a kormány a közpénzek felhasználására vonatkozóan kitűzött.",
+          "image": "https://assets.telex.hu/images/20261130/1796034048-temp-ed57nfkvhmo40pkhaic_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Barnóczki Brigitta"
+        },
+        {
+          "title": "Tisza-frakció Nagy Ervinről: Tiszta szándékok vezették, de a felelősség elől nem fut el",
+          "url": "https://telex.hu/belfold/2026/11/30/tisza-frakcio-nagy-ervin-allamtitkar-lemondas-felajanlotta-politikai-felelosseg",
+          "published": "2026-11-30T09:56:59+00:00",
+          "description": "A kormánypárti frakció szerint a jó szándék vezette az államtitkárt.",
+          "image": "https://assets.telex.hu/images/20261130/1796032148-temp-ui6uk713umj9eabchnd_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "Radnai szerint Nagy Ervin hibázott, de „óriási különbség van a korrupció és a tisztességes szándék mellett elkövetett hiba között”",
+          "url": "https://telex.hu/belfold/2026/11/30/radnai-mark-reakcio-nagy-ervin-lemondas-felajanlas",
+          "published": "2026-11-30T09:55:14+00:00",
+          "description": "A kormánybiztos arra reagált, hogy Nagy Ervin felajánlotta lemondását a független társulatoknak megítélt 3 milliárdos támogatás miatt.",
+          "image": "https://assets.telex.hu/images/20261130/1796031319-temp-e6o0taqm0e766hjebmd_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Visszanyert percek: így egyszerűsíti a SimplePay a mindennapokat (x)",
+          "url": "https://telex.hu/pr-cikk/2026/11/30/visszanyert-percek-igy-egyszerusiti-a-simplepay-a-mindennapokat-x",
+          "published": "2026-11-30T09:55:03+00:00",
+          "description": "Csekk, parkolás, webshopos vásárlás vagy borravaló: a SimplePay szolgáltatásai számtalan fizetési helyzetre kínálnak megoldást, magánembereknek és vállalkozóknak egyaránt.",
+          "image": "https://assets.telex.hu/images/20261126/1795696824-temp-tbd3473375mragbionk_cimlap-normal.jpg",
+          "category": "PR-cikk",
+          "author": "Ez itt egy PR-cikk"
+        },
+        {
+          "title": "Ajándék, ami nem a fiókban végzi: kávé és tea karácsonyra (x)",
+          "url": "https://telex.hu/pr-cikk/2026/11/30/ajandek-ami-nem-a-fiokban-vegzi-kave-es-tea-karacsonyra-x",
+          "published": "2026-11-30T09:55:03+00:00",
+          "description": "Olasz kávécsodák, francia teaköltemények – karácsonyi gasztroajándékok az EspressoShop.hu-tól. Ingyenes kóstoló Óbudán, Black Friday november 30-án éjfélig.",
+          "image": "https://assets.telex.hu/images/20261127/1795763537-temp-4k5593pn1fjl9jkogob_cimlap-normal.jpg",
+          "category": "PR-cikk",
+          "author": "Ez itt egy PR-cikk"
+        },
+        {
+          "title": "A GTA VI zenei albuma is történelmet írt, ilyen még egyetlen videójátéknak sem sikerült",
+          "url": "https://telex.hu/after/2026/11/30/a-gta-vi-hoz-keszult-lemez",
+          "published": "2026-11-30T09:53:15+00:00",
+          "description": "Nemcsak a videójátékok piacát tarolta le a játék, hanem a zeneipart is.",
+          "image": "https://assets.telex.hu/images/20261130/1796032238-temp-4plqkgejuucm7fajokb_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Bányász Dorka"
+        },
+        {
+          "title": "Zelenszkij kész megállni a frontvonalnál, de nem adná fel az oroszok által megszállt területeket",
+          "url": "https://telex.hu/kulfold/2026/11/30/ukrajna-oroszorszag-haboru-zaporizzsja-tamadas-serultek",
+          "published": "2026-11-30T09:47:05+00:00",
+          "description": "Az orosz hadsereg éjjel újabb támadást hajtott végre az ukrán lakosok ellen.",
+          "image": "https://assets.telex.hu/images/20261130/1796028929-temp-cg92rks591gh4dkijdc_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "Először lép fel Magyarországon Ricky Gervais",
+          "url": "https://telex.hu/after/2026/11/30/ricky-gervais-eloszor-magyarorszagon-legend-cimu-musor-budapest-arena",
+          "published": "2026-11-30T09:38:46+00:00",
+          "description": "A humorista márciusban érkezik a Budapest Arénába.",
+          "image": "https://assets.telex.hu/images/20261130/1796030277-temp-usvf9d1pno4k8ifnmnd_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Kersner Máté"
+        },
+        {
+          "title": "Molnár Áron a Nagy Ervin által kiosztott támogatásokról: Öt napjuk volt, hogy transzparensen kommunikáljanak",
+          "url": "https://telex.hu/karakter/kultura/2026/11/30/molnar-aron-nagy-ervin-allamtitkar-tamogatas",
+          "published": "2026-11-30T09:32:50+00:00",
+          "description": "A pályázat nélkül kiosztott támogatások miatt Nagy Ervin felajánlotta a lemondását.",
+          "image": "https://assets.telex.hu/images/20261130/1796030606-temp-85ffcuv9of2j2khpgkn_cimlap-normal.jpg",
+          "category": "Kultúra",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "Magyar Péter Nagy Ervin posztja alatt: Itt, ha valaki hibázik, akkor vállalja a felelősséget",
+          "url": "https://telex.hu/belfold/2026/11/30/nagy-ervin-magyar-peter-radnai-mark-lemondas-felajanlas",
+          "published": "2026-11-30T09:27:06+00:00",
+          "description": "A miniszterelnök arra reagált így, hogy a kulturális államtitkár a független színházaknak szánt támogatások kiosztásáról szóló videóposztjában felajánlotta a lemondását neki és Tarr Zoltán miniszternek.",
+          "image": "https://assets.telex.hu/images/20261130/1796030790-temp-o44q55b2l6vockjnkjn_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Barnóczki Brigitta"
+        },
+        {
+          "title": "Kokaint adnának crackfüggőknek egy kísérleti projekt keretében Svájcban",
+          "url": "https://telex.hu/kulfold/2026/11/30/kokaint-adnanak-crack-fuggoknek-egy-kiserleti-projekt-kereteben-svajcban",
+          "published": "2026-11-30T09:20:12+00:00",
+          "description": "A program résztvevői egy speciális e-cigarettával fogják belélegezni a kokaint, amit egy svájci gyógyszergyártó cég biztosít.",
+          "image": null,
+          "category": "Külföld",
+          "author": "Bakró-Nagy Ferenc"
+        }
+      ]
     },
     {
       "id": "444",
@@ -20,6 +246,33 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Ruff Bálint hirtelen belekacagott a parlamenti ülésbe",
+          "url": "https://444.hu/2026/11/30/ruff-balint-hirtelen-belekacagott-a-parlamenti-ulesbe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "published": "2026-11-30T13:38:43+00:00",
+          "description": "Rétvári Bencének sikerült olyat mondania, hogy a miniszterből reflexszerűen kibukott a reakció.",
+          "image": "https://assets.4cdn.hu/kraken/8Q6aemhDaR6KWGLWs.jpeg",
+          "category": "fidesz-kdnp",
+          "author": "Rovó Attila"
+        },
+        {
+          "title": "Vitézy a mezőkövesdi tragédiáról: A magyar IC-k többségén nincs olyan biztonsági rendszer, ami megakadályozhatta volna a balesetet",
+          "url": "https://444.hu/2026/11/30/vitezy-a-mezokovesdi-tragediarol-a-magyar-ic-k-tobbsegen-nincs-olyan-biztonsagi-rendszer-ami-megakadalyozhatta-volna-a-balesetet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "published": "2026-11-30T13:35:30+00:00",
+          "description": "A közlekedési miniszter új vonatokat és testkamerákat ígér, de azonnali megoldás nincs a hasonló balesetek kiküszöbölésére.",
+          "image": "https://assets.4cdn.hu/kraken/8PnAbFDbsxksmOWHs.jpeg",
+          "category": "mezőkövesdi vonatbaleset",
+          "author": "Zalavári Noémi"
+        },
+        {
+          "title": "Belga egyetem diplomát adott Erdoğan bebörtönzött riválisának, ezzel indulhatna az elnökválasztáson",
+          "url": "https://444.hu/2026/11/30/belga-egyetem-diplomat-adott-erdogan-bebortonzott-rivalisanak-ezzel-indulhatna-az-elnokvalasztason?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "published": "2026-11-30T13:33:18+00:00",
+          "description": "Korábban az Isztambuli Egyetem megsemmisítette İmamoğlu diplomáját. A török törvények szerint az induláshoz érvényes egyetemi diploma szükséges.",
+          "image": "https://assets.4cdn.hu/kraken/8DdL2IErLJwy1eR15Gs.jpeg",
+          "category": "isztambul",
+          "author": "Inkei Bence"
+        },
         {
           "title": "Baka András nem írja alá, hanem az Alkotmánybíróság elé terjeszti a „Lex Kubatovot”",
           "url": "https://444.hu/2026/11/30/baka-andras-nem-irja-ala-hanem-az-alkotmanybirosaghoz-ele-terjeszti-a-lex-kubatovot?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -217,33 +470,6 @@
           "image": "https://assets.4cdn.hu/kraken/8QEkc634eG4NmWWGs.jpeg",
           "category": "atacama-sivatag",
           "author": "Rényi Pál Dániel"
-        },
-        {
-          "title": "Egészséges ellenségkép, vadkapitalista vendéglátás",
-          "url": "https://444.hu/2026/11/30/egeszseges-ellensegkep-vadkapitalista-vendeglatas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "published": "2026-11-30T05:31:23+00:00",
-          "description": "Hogy kerülnek ghánaiak az ukrán frontra? Mire jó a határzár Putyin ellen? Drágább az egészséges étkezés? Itt a 444 napindító hírlevele.",
-          "image": "https://assets.4cdn.hu/kraken/8FXl1zmNN92HfINEs.jpeg",
-          "category": "hírlevél",
-          "author": "Bódog Bálint"
-        },
-        {
-          "title": "A konzervatív Néppárt nyerte az előre hozott parlamenti választásokat Spanyolországban",
-          "url": "https://444.hu/2026/11/30/a-konzervativ-neppart-nyerte-az-elore-hozott-parlamenti-valasztasokat-spanyolorszagban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "published": "2026-11-30T05:16:55+00:00",
-          "description": "Pedro Sánchez elismerte vereségét, „gyanakvás, fenntartások és összeesküvés-elméletek nélkül”.",
-          "image": "https://assets.4cdn.hu/kraken/8QEjpiO0BmeY15ojDs.jpeg",
-          "category": "Alberto Núñez Feijóo",
-          "author": "Diószegi-Horváth Nóra"
-        },
-        {
-          "title": "Bűnügyi nyomozás és pártfogó felügyelet lett a 444 közmédiáról szóló videójából",
-          "url": "https://444.hu/2026/11/30/bunugyi-nyomozas-es-partfogo-felugyelet-lett-a-444-kozmediarol-szolo-videojabol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "published": "2026-11-30T05:00:04+00:00",
-          "description": "Készítettünk egy anyagot a NER közmédiájáról, a köz tájékoztatása érdekében, még 2019-ben. Nagyobb vagyoni hátrányt okozó szerzőijog-sértés miatt indult nyomozás, az ügy 2026 őszéig húzódott. Történet arról, hogy a nyilvánosság elleni fellépés kedvéért a jogot is kicsavarták.",
-          "image": "https://assets.4cdn.hu/kraken/8QAiNy7wgP89zwYqs.jpeg",
-          "category": "szerzői jog",
-          "author": "plankog"
         }
       ]
     },
@@ -256,6 +482,15 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Kerkez Milos játékintelligenciája nagyon alacsony, rettegve nézi őt a pályán a Liverpool legendája",
+          "url": "https://index.hu/sport/futball/2026/11/30/premier-league-liverpool-jamie-carragher-kerkez-milos-nyilatkozat-velemeny/",
+          "published": "2026-11-30T13:36:00+00:00",
+          "description": "Jamie Carragher ezúttal sem finomkodott.",
+          "image": "https://kep.index.hu/1/0/7276/72766/727668/72766855_5360651_43c90d32e97bbf6e583f26e85013911c_wm.jpg",
+          "category": "Futball",
+          "author": null
+        },
         {
           "title": "Bóka János: Nagy Ervin ügyében is hazudtak és lebuktak",
           "url": "https://index.hu/belfold/2026/11/30/orszaggyules-parlament-magyar-peter-nagy-ervin-tisza-part-kormany-fidesz-kdnp-mi-hazank-mozgalom/boka-janos-nagy-ervin-ugyeben-is-hazudtak-es-lebuktak/",
@@ -467,15 +702,6 @@
           "title": "Nagy Ervin megérkezett",
           "url": "https://index.hu/belfold/2026/11/30/orszaggyules-parlament-magyar-peter-nagy-ervin-tisza-part-kormany-fidesz-kdnp-mi-hazank-mozgalom/nagy-ervin-megerkezett/",
           "published": "2026-11-30T11:52:12+00:00",
-          "description": "",
-          "image": null,
-          "category": "Belföld",
-          "author": null
-        },
-        {
-          "title": "Nagy Ervin felajánlotta a lemondását",
-          "url": "https://index.hu/belfold/2026/11/30/orszaggyules-parlament-magyar-peter-nagy-ervin-tisza-part-kormany-fidesz-kdnp-mi-hazank-mozgalom/nagy-ervin-felajanlotta-a-lemondasat/",
-          "published": "2026-11-30T11:51:36+00:00",
           "description": "",
           "image": null,
           "category": "Belföld",
@@ -1004,7 +1230,7 @@
           "title": "Így festett az első szerkesztőségi szafarink – nézz be te is a műhelyeinkbe!",
           "url": "https://24.hu/kultura/2026/11/30/szerkesztosegi-szafari-galeria-studio/",
           "published": "2026-11-30T14:11:00+01:00",
-          "description": "Szerkesztőségi Szafari néven bejárást tartottunk a stúdióinkban és irodáinkban: mutatjuk a péntek kora esti rendezvényt, irodáinkat és stúdiónkat képeken.",
+          "description": "Szerkesztőségi szafari néven bejárást tartottunk a stúdióinkban és irodáinkban: mutatjuk a péntek kora esti rendezvényt, irodáinkat és stúdiónkat képeken.",
           "image": "https://s.24.hu/app/uploads/2026/11/central-1155934820_kiem-320x180.jpg",
           "category": "Kultúra",
           "author": "Farkas Norbert"
@@ -1540,7 +1766,7 @@
         {
           "title": "Előkerült a horribilis összegért épített Budapest–Belgrád-vasútvonal hatástanulmánya: Orbán lesöpörte a miniszterei észérveit",
           "url": "https://kontroll.hu/cikk/belfold/2026/11/30/elokeruelt-a-horribilis-oesszegert-epitett-budapest-belgrad-vasutvonal-hatastanulmanya-orban-lesoepoerte-a-miniszterei-eszerveit",
-          "published": "2026-11-30T14:17:31.065151+01:00",
+          "published": "2026-11-30T14:17:44.813880+01:00",
           "description": null,
           "image": null,
           "category": "Belfold",
@@ -1549,7 +1775,7 @@
         {
           "title": "Molnár Áron Nagy Ervinnek: \"az Önök gesztusai egy régi fideszes reflexre emlékeztetnek\"",
           "url": "https://kontroll.hu/cikk/kultura/2026/11/30/molnar-aron-nagy-ervinnek-az-oenoek-gesztusai-egy-regi-fideszes-reflexre-emlekeztetnek",
-          "published": "2026-11-30T14:11:31.065312+01:00",
+          "published": "2026-11-30T14:11:44.814110+01:00",
           "description": null,
           "image": null,
           "category": "Kultura",
@@ -1620,6 +1846,15 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Baka András aláírta a vagyonadóról szóló törvényt, de a felelősséget a parlamenti többségre hárította",
+          "url": "https://www.origo.hu/belpol/2026/11/vagyonado-baka-andras-alairta-felelosseg-gazdasag-tisza",
+          "published": "2026-11-30T14:33:00+01:00",
+          "description": "Az államfőnek kétségei vannak az új adó működésével kapcsolatban.",
+          "image": "https://cdn.origo.hu/2026/11/nhCeGWL-yIN3hbri2LyGYI4gkj22VihqsBCLmQpDrWg/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8zMC9lYzQwMTcxOWIwODZmMTA1ZTk2YTQzZTE4YTQxMjJhY2RmOTIwOWMwYjM0MjhjZjE5OGNhYjY1Y2MzMWFlNmNj.webp",
+          "category": "baka andrás",
+          "author": null
+        },
         {
           "title": "Újra összeáll a Beugró csapata Kálloy Molnár Péter emlékére: özvegye tette meg a bejelentést",
           "url": "https://www.origo.hu/teve/2026/11/kalloy-molnar-peter-megemlekezes",
@@ -1704,10 +1939,10 @@
         {
           "title": "Kiderült, mennyit költenének a magyarok karácsonyra",
           "url": "https://www.origo.hu/gazdasag/2026/11/karacsonyi-koltes-ajandekvasarlas-2026",
-          "published": "2026-11-30T13:42:00+01:00",
-          "description": "Decemberre marad az ajándékrendelés.",
-          "image": "https://cdn.origo.hu/2026/11/p0naytlThn77g7UNr0cfobIS1_SmEdVoz7CQdX5NSR4/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8xOS9hOGZiNTljNjQ4Njc0MTMyMjAwZDQwYmY5Y2U2NTA3OGNiMjc3ZGJiNWViZmQ2OWRmYjhmMTEzMGM4M2E1MDE3.webp",
-          "category": "karácsonyi költés",
+          "published": "2026-11-30T12:42:13+00:00",
+          "description": null,
+          "image": null,
+          "category": "Gazdaság",
           "author": null
         },
         {
@@ -1831,15 +2066,6 @@
           "title": "Eldugott uniós szabályra hivatkozik az ügyvéd a mezőkövesdi vonatbaleset után – 20 ezer eurót igényelhet a család?",
           "url": "https://www.origo.hu/kek-hirek/2026/11/mezokovesdi-vonatbaleset-20-ezer-euro-karterites",
           "published": "2026-11-30T11:25:51+00:00",
-          "description": null,
-          "image": null,
-          "category": "Kék hírek",
-          "author": null
-        },
-        {
-          "title": "Halálra késeltek egy 18 éves nőt Bács-Kiskunban, a gyanúsított magával is végezni akart",
-          "url": "https://www.origo.hu/kek-hirek/2026/11/keseles-halalos-kunadacs-ferfi-no-elettars",
-          "published": "2026-11-30T11:25:37+00:00",
           "description": null,
           "image": null,
           "category": "Kék hírek",
