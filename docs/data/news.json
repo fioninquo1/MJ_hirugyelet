@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-01T11:01:02.362404+00:00",
+  "scraped_at": "2026-12-01T11:05:39.987740+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "A 4iG-től érkezett a NAV új informatikai vezetője",
+          "url": "https://telex.hu/gazdasag/2026/12/01/a-4ig-tol-erkezett-a-nav-uj-informatikai-vezetoje-galik-janos",
+          "published": "2026-12-01T10:54:46+00:00",
+          "description": "Gálik János december 1-jétől lett az Informatikai Intézet új igazgatója.",
+          "image": "https://assets.telex.hu/images/20261201/1796122169-temp-4qvgvb0khspkbdlcpji_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Az agrárminisztérium szerint Nagy István minisztériumi pénzből fizette a kampánystábját, feljelentést tettek",
+          "url": "https://telex.hu/belfold/2026/12/01/hutlen-kezeles-gyanuja-miatt-tett-feljelentest-az-agrarminiszterium-nagy-istvan-volt-miniszter-fidesz-kampanystab-koltesek",
+          "published": "2026-12-01T10:35:39+00:00",
+          "description": "Az átvilágítás során négy gyanús megbízási szerződést találtak.",
+          "image": "https://assets.telex.hu/images/20261201/1796121118-temp-8ehcse1nvm712fbabfp_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Annyira összeveszett Nagy Ervinen Molnár Áron és Lengyel Tamás, hogy le kellett keverni az élő műsorukat",
+          "url": "https://telex.hu/belfold/2026/12/01/molnar-aron-lengyel-tamas-elo-adas-osszeveszes-nagy-ervin",
+          "published": "2026-12-01T10:34:49+00:00",
+          "description": "Magyarország Kedvenc Reggeli Műsorában is szóba került a kulturális támogatások körüli botrány. Lengyel Tamás megjegyezte, hogy vajon jól tette-e Molnár, hogy kritizálta az ügyben az államtitkárt, aki egyébként a legjobb barátja. A vita odáig fajult, hogy végül leállították az adást.",
+          "image": "https://assets.telex.hu/images/20261201/1796121133-temp-e3eab8d6se904fkbobi_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Az Nvidia-vezér volt szeretőjének korábbi cége 13 milliárd dollár értékben kötött szerződéseket szankcionált csipekre",
+          "url": "https://telex.hu/kulfold/2026/12/01/alice-huang-megaspeed-kina-egyesult-allamok-nvidia",
+          "published": "2026-12-01T10:26:25+00:00",
+          "description": "A szerződő felek között szerepel az Alibaba egyik leányvállalata is.",
+          "image": "https://assets.telex.hu/images/20261201/1796120416-temp-9s1p502k4rn45bgihhb_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "Időre van a legnagyobb szükségünk – a SimplePay ebben is segít (x)",
+          "url": "https://telex.hu/g7/pr-cikk/2026/12/01/idore-van-a-legnagyobb-szuksegunk-a-simplepay-ebben-is-segit-x",
+          "published": "2026-12-01T10:00:09+00:00",
+          "description": "Csekk, parkolás, webshopos vásárlás vagy borravaló: a SimplePay szolgáltatásai számtalan fizetési helyzetre kínálnak megoldást, magánembereknek és vállalkozóknak egyaránt.",
+          "image": "https://assets.telex.hu/images/20261130/1796040872-temp-3gcrgpampgkofidlhog_cimlap-normal.jpg",
+          "category": "PR-cikk",
+          "author": "Ez itt egy PR-cikk"
+        },
+        {
+          "title": "Visszaesés a lakáspiacon, novemberben nagyot csökkent a kereslet",
+          "url": "https://telex.hu/gazdasag/2026/12/01/ingatlanpiac-jelentos-visszaeses-a-keresletben-2026-november-16-25-szazalek-ingatlan-com-zenga-hu",
+          "published": "2026-12-01T09:59:33+00:00",
+          "description": "Az új építésű házakat és lakásokat viszont jobban viszik, amiben szerepe lehet a Wekerle Plusz programnak.",
+          "image": "https://assets.telex.hu/images/20261201/1796117886-temp-7f95mvvn290g0bpmcdf_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Harminc éve a rászorulók karácsonyáért – adománykártyával is segíthetsz! (x)",
+          "url": "https://telex.hu/pr-cikk/2026/12/01/harminc-eve-egyutt-a-raszorulok-karacsonyaert-adomanykartyaval-is-segithetsz-x",
+          "published": "2026-12-01T09:55:03+00:00",
+          "description": "Harminc éve ér célba a segítség a Magyar Máltai Szeretetszolgálat és a SPAR Magyarország közös Adni Öröm! tartósélelmiszer-adománygyűjtő akciójában.",
+          "image": "https://assets.telex.hu/images/20261124/1795527461-temp-7fj0ipauj4r58jblcdg_cimlap-normal.jpg",
+          "category": "PR-cikk",
+          "author": "Ez itt egy PR-cikk"
+        },
+        {
+          "title": "Titkos lift vezet a Mikuláshoz és Télanyóhoz a Camponában (x)",
+          "url": "https://telex.hu/pr-cikk/2026/12/01/titkos-lift-vezet-a-mikulashoz-es-telanyohoz-a-camponaban-x",
+          "published": "2026-12-01T09:55:02+00:00",
+          "description": "Találkozás a Mikulással, postára adott jótettek és saját kézzel készített ünnepi kincsek teszik emlékezetessé a decembert a Camponában.",
+          "image": "https://assets.telex.hu/images/20261124/1795522594-temp-fjmqe6rcig4p9bophbg_cimlap-normal.jpg",
+          "category": "PR-cikk",
+          "author": "Ez itt egy PR-cikk"
+        },
+        {
+          "title": "Nem adja ki az NVVH Seszták Miklósnak és védőjének a kiásott milliárdokról készült videókat",
+          "url": "https://telex.hu/gazdasag/2026/12/01/sesztak-miklos-nyomozas-nyomozati-iratok-vedo-nvvh",
+          "published": "2026-12-01T09:46:06+00:00",
+          "description": "A Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal (NVVH) szerint sértené a nyomozás érdekeit, ha minden felvételt és vallomást megismerhetnének Sesztákék. Az viszont szerintük teljesen rendben volt, hogy egy konferencián levetítették azt a videót, amit a védő nem ismerhet meg.",
+          "image": "https://assets.telex.hu/images/20261130/1796042597-temp-480hlcepscm0fcklghk_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Pintér Luca"
+        },
+        {
+          "title": "Magyar Péter a KDNP-s képviselőnek: Mondja ki nyíltan, önnek baja van a meleg emberekkel?",
+          "url": "https://telex.hu/belfold/2026/12/01/magyar-peter-toroczkai-laszlo-haszabaly-modositas",
+          "published": "2026-12-01T09:27:20+00:00",
+          "description": "A gendertanokra épülő oktatási modell trójai falováról és a Tisza Párt liberális fordulatáról beszélt Máthé Zsuzsanna. A miniszterelnök válaszolt.",
+          "image": "https://assets.telex.hu/images/20261201/1796117156-temp-kqvoohemb3gp4iggggj_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Cseke Balázs"
+        },
+        {
+          "title": "Megszüntethetik a Mi Hazánk európai pártcsaládját",
+          "url": "https://telex.hu/kulfold/2026/12/01/eu-szuveren-nemzetek-europaja-mi-hazank-vizsgalat",
+          "published": "2026-12-01T09:10:16+00:00",
+          "description": "Egy vizsgálat arra jutott, hogy a Szuverén Nemzetek Európájának két tagpártja nyilvánvalóan és súlyosan uniós alapértékeket sért. Eurómilliókat érhet a döntés.",
+          "image": "https://assets.telex.hu/images/20261201/1796116014-temp-nd074od9egka4lkfalb_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Márton Balázs"
+        },
+        {
+          "title": "Kim Dzsongun Kínába ment a páncélvonatával, hogy Hszi Csin-pinggel tárgyaljon",
+          "url": "https://telex.hu/kulfold/2026/12/01/kim-dzsongun-kinaba-ment-a-pancelvonataval-hogy-hszi-csin-pinggel-targyaljon",
+          "published": "2026-12-01T09:06:13+00:00",
+          "description": "Két hónapon belül másodszor látogat Kínába az észak-koreai vezető.",
+          "image": "https://assets.telex.hu/images/20261201/1796114313-temp-itfbk2o5m9127mokffi_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "24.hu: Habony Árpád és az MCC alapítója kiszállnak a francia multiból, 11 milliárddal távozhatnak",
+          "url": "https://telex.hu/gazdasag/2026/12/01/habony-arpad-tombor-andras-veoila-biomassza-eromu-kiszallas-lelepesi-dij",
+          "published": "2026-12-01T08:54:29+00:00",
+          "description": "A biomassza-erőművek piacára az utóbbi években beépült Habony Árpád üzleti köre, a 24.hu szerint a távozásról szóló megállapodást hamarosan aláírhatják.",
+          "image": "https://assets.telex.hu/images/20261201/1796115013-temp-febr3qg5dpbr9pfbhhj_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Madzin Emília"
+        },
+        {
+          "title": "Attól tartanak az uniós vezetők, hogy ha jön Le Pen, megfelezné a francia befizetéseket, és minden felbolydul",
+          "url": "https://telex.hu/video/2026/12/01/eu-s-koltsegvetes-europai-tanacs-kotelhuzas-fukarok-kohezio-baratai-7-es-cikkes-eljaras-tema-musor",
+          "published": "2026-12-01T08:45:01+00:00",
+          "description": "A következő hétéves költségvetésről szóló megállapodáshoz akartak közelebb kerülni, de minden várakozást alulmúlt a múlt heti uniós csúcstalálkozó. Magyar Péter nem arra megy, hogy az EU döntésképtelenségét bizonyítsa be, a valamit valamiért elv alapján gondolkozik. Téma műsorunk adásában Magyari...",
+          "image": "https://assets.telex.hu/images/20261130/1796075068-temp-bjie3j57olsp2olciln_cimlap-normal.jpg",
+          "category": "Videó",
+          "author": "Rédli Balázs"
+        },
+        {
+          "title": "420 ezer eurós bírságot kapott a Netflix, mert Michael Bay filmjében a Dávid-szobor péniszén viccelődtek",
+          "url": "https://telex.hu/kulfold/2026/12/01/420-ezer-euros-birsagot-kapott-a-netflix-mert-michael-bay-filmjeben-a-david-szobor-peniszen-viccelodtek-olaszorszag-firenzei-fellebbviteli-birosag",
+          "published": "2026-12-01T08:34:54+00:00",
+          "description": "A firenzei fellebbviteli bíróság szerint a film sértette az alkotás méltóságát.",
+          "image": "https://assets.telex.hu/images/20261201/1796113949-temp-3m1bch38d47tejmgdep_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Nevet vált az egyik legnagyobb hazai bank",
+          "url": "https://telex.hu/gazdasag/2026/12/01/bank-cib-intesa-bankpiac-kereskedelmi-bank-nagy-marton",
+          "published": "2026-12-01T08:31:02+00:00",
+          "description": "A CIB Bank bejelentette, hogy hamarosan felveszi az anyabankja nevét itthon is. De miért éppen most? Erre kerestük a választ.",
+          "image": "https://assets.telex.hu/images/20261130/1796031587-temp-migtvl4egvkd5pcbehi_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Brückner Gergely"
+        },
+        {
+          "title": "Már lehet jelentkezni az új katába",
+          "url": "https://telex.hu/gazdasag/2026/12/01/nav-kata-egyeni-vallalkozok-jelentkezes-devember",
+          "published": "2026-12-01T08:20:56+00:00",
+          "description": "December elsejétől jelezhetik az egyéni vállalkozók, ha jövőre már az új kata szerint szeretnének adózni.",
+          "image": "https://assets.telex.hu/images/20261201/1796113235-temp-n74l2jmi1mn06cachnm_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Zelenszkij a NATO képviselőjével tárgyalt, és hamarosan Trumppal folytathatja",
+          "url": "https://telex.hu/kulfold/2026/12/01/oroszorszag-ukrajna-tuzszunet-zaporizzsja-donald-trump-nato",
+          "published": "2026-12-01T08:01:33+00:00",
+          "description": "Az Ukrajnának szánt biztonsági garanciákkal kapcsolatban már konkrétumokról is beszéltek.",
+          "image": "https://assets.telex.hu/images/20261201/1796112008-temp-g4n6vaa33j0jajclphd_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "Felfelé módosította a KSH a GDP-becslését, a korábbiaknál jobban teljesített idén a magyar gazdaság",
+          "url": "https://telex.hu/gazdasag/2026/12/01/gdp-becsles-harmadik-negyedev-ksh-gazdasag",
+          "published": "2026-12-01T07:55:55+00:00",
+          "description": "A magyar gazdaság teljesítménye a harmadik negyedévben 0,4 százalékkal haladta meg az előző negyedévit. A mezőgazdaság 28,3 százalékkal esett vissza.",
+          "image": "https://assets.telex.hu/images/20261201/1796111588-temp-plm8obiajba02ecapme_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Madzin Emília"
+        },
+        {
+          "title": "Macron felszólította Trumpot, hogy ne avatkozzon bele a francia elnökválasztásba",
+          "url": "https://telex.hu/kulfold/2026/12/01/macron-felszolitotta-trumpot-hogy-ne-avatkozzon-bele-a-francia-elnokvalasztasba-marine-le-pen",
+          "published": "2026-12-01T07:53:01+00:00",
+          "description": "Az amerikai elnök korábban többször nyíltan méltatta a szélsőjobboldali Marine Le Pent.",
+          "image": "https://assets.telex.hu/images/20261201/1796111526-temp-gmtkq9qbulut7ffidoi_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Az Anthropic mesterséges intelligenciája talált egy új módszert a titkosítások feltörésére, de emiatt még nem kell aggódni",
+          "url": "https://telex.hu/techtud/2026/12/01/anthropic-mesterseges-intelligencia-claude-titkositas-kriptografia-feltores-kvantumszamitogep",
+          "published": "2026-12-01T07:19:13+00:00",
+          "description": "A kvantumszámítógépnek az univerzum jelenlegi koránál is hosszabb időre lenne szüksége a megfelelő számításokhoz.",
+          "image": "https://assets.telex.hu/images/20261201/1796109142-temp-ji4bj3f2s7d55neipli_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "A Sziget Fesztivál és a III. kerület is érintett egy hűtlen kezelés miatti nyomozásban",
+          "url": "https://telex.hu/belfold/2026/12/01/a-sziget-fesztival-es-a-iii-kerulet-is-erintett-egy-hutlen-kezeles-miatti-nyomozasban",
+          "published": "2026-12-01T07:02:12+00:00",
+          "description": "A kerületnek már szóltak a nyomozásról, a céget még nem kereste a rendőrség.",
+          "image": "https://assets.telex.hu/images/20261201/1796108348-temp-6gos5k7q098bbfanifk_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "Szűcs Gábor visszaadta az ajándékba kapott drága karórát, amely miatt bejelentést tettek ellene",
+          "url": "https://telex.hu/belfold/2026/12/01/szucs-gabor-visszaadta-az-ajandekba-kapott-draga-karorat-amely-miatt-vizsgalatot-kezdemenyeztek-ellene",
+          "published": "2026-12-01T06:13:00+00:00",
+          "description": "Még szerződést is írt az ajándékozás megszüntetéséről.",
+          "image": "https://assets.telex.hu/images/20261201/1796105299-temp-fnboeb3ssm1ifcekiaa_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Kovács Pál"
+        },
+        {
+          "title": "5600-nál is többen távoztak a Külügyminisztériumból az elmúlt tizenhat évben",
+          "url": "https://telex.hu/belfold/2026/12/01/5600-nal-is-tobb-munkavallalo-tavozott-a-kulugyminiszteriumbol-az-elmult-16-evben-fidesz-martonyi-szijjarto-fluktuacio",
+          "published": "2026-12-01T06:06:55+00:00",
+          "description": "A miniszterváltások idején volt különösen nagy a fluktuáció.",
+          "image": "https://assets.telex.hu/images/20261201/1796105105-temp-2gpp3q2g74vj8mafcdg_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "2024-ben az induló vonat egy peronra lépő férfi lábát vágta le, Lázár János mégsem jelentette be, hogy lemondana",
+          "url": "https://telex.hu/belfold/2026/12/01/mezokovesd-vonatbaleset-politikai-felelosseg-lemondas-vitezy-david-lazar-janos-2024-tatabanya",
+          "published": "2026-12-01T05:57:22+00:00",
+          "description": "A mezőkövesdi balesethez nagyon hasonló körülmények között vágta le 2024-ben egy induló vonat egy férfi lábát Tatabányán. A baleset jogi következményeit az utasnak kellett viselnie, és Lázár János akkori közlekedési miniszter sem jelentkezett, hogy vállalja a politikai felelősséget. Hétfőre minth...",
+          "image": "https://assets.telex.hu/images/20261130/1796060895-temp-mbba77jp688keghlgpf_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Weiler Vilmos"
+        }
+      ]
     },
     {
       "id": "444",
@@ -1302,6 +1528,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Kiadta a frissítést a Google, mire összeomlott minden – rengetegen jártak pórul",
+          "url": "https://hvg.hu/tudomany/20261201_google-azonosito-hiba-osszeomlas-bejelentkezes-problemak",
+          "published": "2026-12-01T11:03:00+00:00",
+          "description": "Elbaltázta a Google a sokak által használt biztonsági alkalmazás frissítését, emiatt gyakorlatilag lehetetlen volt belépni egy csomó szolgáltatásba.",
+          "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b51cfa4e-e386-4511-b1d4-23d638098769.jpg",
+          "category": "Tech",
+          "author": "szerzo@hvg.hu (HVG)"
+        },
+        {
           "title": "A magyar fazekasságot is felvették az UNESCO szellemi kulturális örökségei közé",
           "url": "https://hvg.hu/kultura/20261201_unesco-szellemi-kulturalis-orokseg-magyar-fazekassag",
           "published": "2026-12-01T10:59:39+00:00",
@@ -1516,15 +1751,6 @@
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ffcf826a-609b-4a93-967a-27419d192cac.jpg",
           "category": "Vállalkozás",
           "author": "szerzo@hvg.hu (HVG)"
-        },
-        {
-          "title": "Rékasi Károly Nemcsák Károly miatt hagyta ott a József Attila Színházat",
-          "url": "https://hvg.hu/elet/20261201_rekasi-karoly-tavozas-baleset-jozsef-attila-szinhaz-nemcsak-karoly",
-          "published": "2026-12-01T08:16:33+00:00",
-          "description": "A színész korábban arról beszélt, hogy a súlyos motorbalesete és az elhúzódó műtétek, rehabilitáció miatt döntött a távozás mellett, most azonban azt állítja, hogy az igazgatóját nem tudta vezetőként elfogadni.",
-          "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f589e62c-4801-49af-a679-9b6ed900620a.jpg",
-          "category": "Élet+Stílus",
-          "author": "szerzo@hvg.hu (HVG)"
         }
       ]
     },
@@ -1540,7 +1766,7 @@
         {
           "title": "Hűtlen kezelés gyanúja miatt nyomoz a rendőrség a Sziget Fesztivál és az óbudai önkormányzat ügyében",
           "url": "https://kontroll.hu/cikk/belfold/2026/12/01/hutlen-kezeles-gyanuja-miatt-nyomoz-a-rendorseg-a-sziget-fesztival-es-az-obudai-oenkormanyzat-uegyeben",
-          "published": "2026-12-01T11:25:02.348384+01:00",
+          "published": "2026-12-01T11:25:39.901826+01:00",
           "description": null,
           "image": null,
           "category": "Belfold",
@@ -1549,7 +1775,7 @@
         {
           "title": "Kevesebb bürokrácia, több szakmai önállóság: átalakul a szociális és gyermekvédelmi intézményrendszer",
           "url": "https://kontroll.hu/cikk/belfold/2026/12/01/kevesebb-buerokracia-toebb-szakmai-oenallosag-atalakul-a-szocialis-es-gyermekvedelmi-intezmenyrendszer",
-          "published": "2026-12-01T11:09:02.348514+01:00",
+          "published": "2026-12-01T11:09:39.902061+01:00",
           "description": null,
           "image": null,
           "category": "Belfold",
@@ -1620,6 +1846,15 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Nem csak az antibiotikumok változtathatják meg tartósan a bélflórát",
+          "url": "https://www.origo.hu/tudomany/2026/12/belflora-nem-csak-az-antibiotikum-valtoztathatja-meg",
+          "published": "2026-12-01T12:00:00+01:00",
+          "description": "Egyes hétköznapi gyógyszerek még évekkel később is hatással lehetnek a bélbaktériumok közösségére.",
+          "image": "https://cdn.origo.hu/2026/12/t8Zx9692dxbiUoaAkvLiM9-VjzPSfjO5zKibVjVlN2Y/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMC8xOS8yMjViZjhiODY3MGEyODU3ZmEzNzUzZWMxNmFkMzZhMDM3YjAyNTk2MTVmZjg3YjYwZDhhOTllNzQyZDFjMzlm.webp",
+          "category": "gyógyszer",
+          "author": null
+        },
         {
           "title": "Kiakadtak a könyvelők az államfőre: „Az adózók jogbiztonsága fabatkát se ér Baka András számára!”",
           "url": "https://www.origo.hu/belpol/2026/12/baka-andras-konyvelok-ado-sportvezetok-kata-vagyonado",
@@ -1704,10 +1939,10 @@
         {
           "title": "Juhász Árpád geológust is elmosta a Tisza áradása",
           "url": "https://www.origo.hu/belpol/2026/12/juhasz-arpad-geologus-tisza-kossuth-radio-kozmedia",
-          "published": "2026-12-01T11:06:00+01:00",
-          "description": "Az idős szakembernek hetven év után nincs műsora a Kossuth Rádióban.",
-          "image": "https://cdn.origo.hu/2026/12/feCQP5fKZve1AjQNyfbREQuXmezTJc2NBR5cnqFJtW8/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMS81NjE0ZmJhOTYxYTgyYjA1YTdiZmQ1MjFjZmFhZDdhYmFhNzQwY2IyZTk1MDA2MTQ0MTIzNTA3NjQ1NzRjNzkw.webp",
-          "category": "kossuth rádió",
+          "published": "2026-12-01T10:06:00+00:00",
+          "description": null,
+          "image": null,
+          "category": "Belpolitika",
           "author": null
         },
         {
@@ -1834,15 +2069,6 @@
           "description": null,
           "image": null,
           "category": "Autó",
-          "author": null
-        },
-        {
-          "title": "Mínusz 16 fokkal indult a december: megint Gagybátorban volt a leghidegebb",
-          "url": "https://www.origo.hu/itthon/2026/12/gagybator-december-elso-reggele",
-          "published": "2026-12-01T08:56:00+00:00",
-          "description": null,
-          "image": null,
-          "category": "Itthon",
           "author": null
         }
       ]
