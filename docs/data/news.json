@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-02T11:50:44.102271+00:00",
+  "scraped_at": "2026-12-02T11:55:34.459187+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Régiós sikersztori: évente több mint 45 millió Fresh Corner hot-dog fogy – videó",
+          "url": "https://telex.hu/tamogatott-tartalom/2026/12/02/regios-sikersztori-evente-tobb-mint-45-millio-fresh-corner-hot-dog-fogy",
+          "published": "2026-12-02T11:51:00+00:00",
+          "description": "Idén már átlépte a 10 milliót a Magyarországon eladott hot-dogok száma, amelyből tavaly itthon 11,5 millió, régiós szinten pedig több mint 45 millió darab fogyott.",
+          "image": "https://assets.telex.hu/images/20261202/1796205063-temp-cb0ij5cdgq1d1klheoa_cimlap-normal.jpg",
+          "category": "Támogatott tartalom",
+          "author": "Támogatott Tartalom"
+        },
+        {
+          "title": "Kós Hubert ezüstérmet szerzett 100 méter háton a rövidpályás úszó-vb-n",
+          "url": "https://telex.hu/sport/2026/12/02/kos-hubert-rovidpalyas-db-ezust",
+          "published": "2026-12-02T11:44:43+00:00",
+          "description": "Ez a második ezüstérme a versenyen, az előzőt 200 méter vegyesen úszta.",
+          "image": "https://assets.telex.hu/images/20261202/1796210735-temp-iruecjgomfjd5pmjfal_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Iván-Nagy Szilvia"
+        },
+        {
+          "title": "Milliókat akart kizsarolni egy vállalkozótól, tetten érték a nagykállói férfit a rendőrök",
+          "url": "https://telex.hu/belfold/2026/12/02/nagykallo-zsarolas-tetteneres-rendorseg-letartoztatas",
+          "published": "2026-12-02T11:40:55+00:00",
+          "description": "Az 57 éves férfit a pénz átadásának megbeszélt helyszínén fogták el a rendőrök.",
+          "image": "https://assets.telex.hu/images/20261202/1796211573-temp-omth90n9sd252aelenp_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Jövő nyáron stadionkoncertet ad DJ Oti, azaz Sebestyén Balázs",
+          "url": "https://telex.hu/after/2026/12/02/dj-oti-sebestyen-balazs-stadionkoncert-nemzeti-atletikai-kozpont",
+          "published": "2026-12-02T11:33:59+00:00",
+          "description": "A Nemzeti Atlétikai Központban fog fellépni a rádiós DJ alteregója augusztusban.",
+          "image": "https://assets.telex.hu/images/20261202/1796211220-temp-be7b8eil20mq8ldgbgj_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Rita 2,3 millió forintért adta el a Peugeot-ját, a vevő beperelte motorhiba miatt, mára 7,5 millióval tartozik",
+          "url": "https://telex.hu/techtud/2026/12/02/peugeot-motorhiba-stellantis-fogyasztovedelem-per-itelet-karterites",
+          "published": "2026-12-02T11:25:35+00:00",
+          "description": "Olvasónk első fokon megnyerte, másodfokon viszont elvesztette az autó ügyében indított pert, ezért végrehajtási jogot jegyeztek be a lakására, számlájáról 825 ezer forintot emeltek le. Pedig létezik módszer, amivel meg lehetett volna előzni a bajt.",
+          "image": "https://assets.telex.hu/images/20261123/1795447558-temp-bvigg5tcsaej9bkaabi_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Zách Dániel"
+        },
+        {
+          "title": "Egy Tesla árát is kifizethetik a Téli berek eredeti kéziratáért",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/02/fekete-istvan-teli-berek-kezirat-aukcio",
+          "published": "2026-12-02T11:21:32+00:00",
+          "description": "Fekete István saját kézzel írta le a Tüskevár folytatását. A szövegnek eddig egy vidéki házaspár volt a tulajdonosa, most 10 millió forint a kikiáltási ára egy budapesti aukción.",
+          "image": "https://assets.telex.hu/images/20261202/1796209228-temp-a5m8ikfslglhfonieic_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Vass Norbert"
+        },
+        {
+          "title": "A fenntartó alapítvány szerint a NAV lefoglalta a Dunaújvárosi Egyetem milliárdos felújításának szinte teljes dokumentációját",
+          "url": "https://telex.hu/belfold/2026/12/02/nav-kiszallt-dunaujvarosi-egyetemert-alapitvany",
+          "published": "2026-12-02T11:16:21+00:00",
+          "description": "A felújítást a Mészáros Lőrinc érdekeltségébe tartozó ZÁÉV végezte.",
+          "image": "https://assets.telex.hu/images/20261202/1796209798-temp-h7u57g2jabpe6ekngnd_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Vida Benjámin"
+        },
+        {
+          "title": "Ülésezik a kormány, elindítják az alkotmányozási folyamatot",
+          "url": "https://telex.hu/belfold/2026/12/02/magyar-peter-kormanyules-alkotmanyozas-orszagfejlesztest-magyar-new-deal",
+          "published": "2026-12-02T10:58:09+00:00",
+          "description": "A kormányfő szerint várhatóan már a héten társadalmi egyeztetésre bocsátják azt a jogszabályjavaslatot, ami meghatározza az alkotmányozás folyamatát és kereteit.",
+          "image": "https://assets.telex.hu/images/20261202/1796209077-temp-avjji1j2cj181palpkk_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "A polgármester sem tudja, mikorra készülhet el a csurgói sporthotel, aminek az állami támogatásai miatt már eljárás is indult",
+          "url": "https://telex.hu/belfold/2026/12/02/csurgo-befejezetlen-sporthotel-eljaras-ilia-csaba",
+          "published": "2026-12-02T10:44:20+00:00",
+          "description": "A dél-somogyi kisvárosban már kilencedik éve épülget a létesítmény, amibe korábban négymilliárdot ölt bele az Orbán-kormány.",
+          "image": "https://assets.telex.hu/images/20261202/1796208183-temp-erq2tf99p5c0fmofaak_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Nincs megállás, megint rendkívüli parlamenti ülést kezdeményez Ruff Bálint",
+          "url": "https://telex.hu/belfold/2026/12/02/nincs-megallas-megint-rendkivuli-parlamenti-ulest-kezdemenyez-ruff-balint",
+          "published": "2026-12-02T10:42:09+00:00",
+          "description": "Jövő hét hétfőre.",
+          "image": "https://assets.telex.hu/images/20261202/1796207556-temp-ssmsrp17b7ga6nhnjoe_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Barnóczki Brigitta"
+        },
+        {
+          "title": "Fulladásveszély miatt hív vissza mágneses gyerekjátékot a fogyasztóvédelem",
+          "url": "https://telex.hu/belfold/2026/12/02/magneses-gyerekjatekot-hivnak-vissza-fulladasveszely-miatt",
+          "published": "2026-12-02T10:24:51+00:00",
+          "description": "Ha egy gyerek egynél több mágnest vagy a mágnes mellé más fémtárgyat nyel le, azok a bélfalakon keresztül egymáshoz vonzódnak, ami akár végzetes belső sérüléseket is okozhat.",
+          "image": "https://assets.telex.hu/images/20261202/1796207019-temp-frm6luoq140o4abjjph_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Vida Benjámin"
+        },
+        {
+          "title": "Válasz Online: Demeter Szilárdék is százmilliókkal támogattak NER-es civileket",
+          "url": "https://telex.hu/belfold/2026/12/02/petofi-kulturalis-ugynokseg-varosi-civil-alap-demeter-szilard",
+          "published": "2026-12-02T10:16:35+00:00",
+          "description": "A Petőfi Kulturális Ügynökség volt vezetője szerint soha nem osztogatott pártpolitikai alapon támogatást. Ha a Fidesz van kormányon, akkor a fideszes politikust hívod el a rendezvényeidre (beszélni, az első sorban ülni), ha a Tisza, akkor a tiszást, magyarázta.",
+          "image": "https://assets.telex.hu/images/20261202/1796206545-temp-ogbqghcj7ca16dggann_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Barnóczki Brigitta"
+        },
+        {
+          "title": "Friss szakvélemény nélkül évekig tartották fogva egy elmegyógyintézetben, Strasbourgban nyert pert a magyar állam ellen",
+          "url": "https://telex.hu/belfold/2026/12/02/emberi-jogok-europai-birosaga-dontes-psziches-beteg-tek-akcio",
+          "published": "2026-12-02T10:00:30+00:00",
+          "description": "A férfi 2021-ben intenzívre került egy TEK-es akció után, majd letartóztatták. Elfogásakor pszichés beteg volt, és gyógyszeres kezelés alatt állt.",
+          "image": "https://assets.telex.hu/images/20261202/1796205751-temp-aj2h2g36ig5sbkmkopo_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Vida Benjámin"
+        },
+        {
+          "title": "Sulyok stábjából több vezető is túlélte a köztársaságielnök-váltást a Sándor-palotában",
+          "url": "https://telex.hu/belfold/2026/12/02/sandor-palota-baka-andras-elnok-emberei-landi-balazs",
+          "published": "2026-12-02T10:00:21+00:00",
+          "description": "A köztársasági elnök novemberben menesztette a hivatal vezetőjét, és azóta Sólyom László egykori titkárságvezetője, Landi Balázs irányítja a Sándor-palotát. Kiderítettük, hogy Baka augusztusi hivatalba lépése óta kik távoztak és érkeztek. Bemutatjuk az elnök embereit.",
+          "image": "https://assets.telex.hu/images/20261201/1796126625-temp-7ckmdud4qdoffbgmhac_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Cseke Balázs"
+        },
+        {
+          "title": "Kicsivel több készpénz érkezett a Magyar Államkincstárba a Seszták-ügyben lefoglaltból, mint amit az NVVH közölt korábban",
+          "url": "https://telex.hu/belfold/2026/12/02/nvvh-mak-sesztak-ugy-lefoglalt-keszpenz-osszeg-elteres",
+          "published": "2026-12-02T09:52:00+00:00",
+          "description": "40 ezer forinttal és 600 euróval többet számolt el a MÁK, mint az NVVH.",
+          "image": "https://assets.telex.hu/images/20261202/1796205023-temp-u0gdvpvl8ubs3cpopoh_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Korlátozott kivétel jön a más EU-tagokba csomagot küldő cégeknek az uniós szabályok alól",
+          "url": "https://telex.hu/gazdasag/2026/12/02/eu-europai-parlament-europai-unio-tanacsa-csomagolas-kivetel",
+          "published": "2026-12-02T09:22:24+00:00",
+          "description": "A Fideszből már megint úgy panaszkodtak az eredeti szabályra, hogy azt az előző kormányból és a pártból is megszavazták.",
+          "image": "https://assets.telex.hu/images/20261202/1796202910-temp-5j7adj7c40js9cadoke_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Márton Balázs"
+        },
+        {
+          "title": "Megszólalt a püspöki konferencia az isztambuli egyezményről: gender",
+          "url": "https://telex.hu/belfold/2026/12/02/magyar-katolikus-puspoki-konferencia-isztambuli-egyezmeny-gender-esemeny-utani-tabletta",
+          "published": "2026-12-02T09:14:15+00:00",
+          "description": "Állásfoglalást tettek közzé a Facebookon, az esemény utáni tabletta vénykötelezettségének feloldását sem támogatják.",
+          "image": "https://assets.telex.hu/images/20261202/1796203786-temp-lo3cjh4d77cn5hgabce_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Barnóczki Brigitta"
+        },
+        {
+          "title": "Drónflottával ellenőrzi majd az M1-es autópálya egyik szakaszát az MKIF, a balesetek esetében is gyorsulna a reakcióidő",
+          "url": "https://telex.hu/belfold/2026/12/02/mkif-dronok-m1-es-autopalya-felugyelet",
+          "published": "2026-12-02T09:03:41+00:00",
+          "description": "Az Európában egyedülálló technológiának hamarosan megkezdődhet a tesztelése.",
+          "image": "https://assets.telex.hu/images/20261202/1796202162-temp-0d7euqjl1s4hcmnjbml_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Kapitány to Orbán: I understand that this hurts",
+          "url": "https://telex.hu/english/2026/12/02/kapitany",
+          "published": "2026-12-02T08:48:20+00:00",
+          "description": "Hungary's Minister of Economy and Energy sent a message to Viktor Orbán after the former PM claimed that the government had begun selling off the country by hosting an Austrian business delegation.",
+          "image": "https://assets.telex.hu/images/20261202/1796200801-temp-lms19eum9aj78nipipp_cimlap-normal.jpg",
+          "category": "English",
+          "author": "Sarkadi Zsolt"
+        },
+        {
+          "title": "A Nyírő új főigazgatója szerint akkora a terhelés a budapesti pszichiátriákon, hogy bármikor meginoghat a rendszer",
+          "url": "https://telex.hu/belfold/2026/12/02/nyiro-uj-foigazgato-hvg-interju",
+          "published": "2026-12-02T08:47:36+00:00",
+          "description": "Váradi Enikő a HVG-nek arról is beszélt, hogy a tavaszi krízis idején felmondott 19 orvos a vezetőváltás után visszavonta a felmondását, és az intézményben maradt.",
+          "image": "https://assets.telex.hu/images/20261202/1796200537-temp-rq27a3g30ltqdkbggda_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Vida Benjámin"
+        },
+        {
+          "title": "Hideg januárt vár a kormány? Külön sort kapott a rezsitöbblet átvállalása a büdzsében",
+          "url": "https://telex.hu/g7/kozelet/2026/12/02/rezsistop-rezsicsokkentes-tel-januar-hideg",
+          "published": "2026-12-02T08:18:12+00:00",
+          "description": "A költségvetésben külön soron szerepel a „januári rezsitöbblet átvállalása”, amire 5,1 milliárd forintot szánnak. A Fidesz-kormány ilyet csak idén fizetett, nem függetlenül a közelgő választásoktól.",
+          "image": "https://assets.telex.hu/images/20261201/1796132237-temp-pq86n0i12vfn5hjcfjc_cimlap-normal.jpg",
+          "category": "Közélet",
+          "author": "Jandó Zoltán"
+        },
+        {
+          "title": "Három megállapodást írt alá az EIB magyar fejlesztésekre, az egyiket az MVM-mel kötötte",
+          "url": "https://telex.hu/gazdasag/2026/12/02/karman-andras-eib-megallapodasok-hitel",
+          "published": "2026-12-02T08:12:59+00:00",
+          "description": "Az északkelet-magyarországi villamosenergia-hálózat fejlesztésére adott hitelt és az MFB-vel közös befektetési megállapodásról szóló szerződést is aláírta Kármán András.",
+          "image": "https://assets.telex.hu/images/20261202/1796199121-temp-dvon1aokujju8ngngmg_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Egyedül, elkülönítve tartják fogva Hankó Balázst a kecskeméti börtönben",
+          "url": "https://telex.hu/belfold/2026/12/02/hanko-balazs-volt-kulturalis-miniszter-nka-ugy-borton-letartoztatas-korulmenyek",
+          "published": "2026-12-02T07:31:36+00:00",
+          "description": "Az NKA-ügyben különösen jelentős vagyoni hátrányt okozó, bűnszövetségben elkövetett hűtlen kezeléssel gyanúsított exminiszter felesége szerint Hankó Balázs a saját papjával levelezik, a híreket a tévében követi.",
+          "image": "https://assets.telex.hu/images/20261202/1796196684-temp-bn7lt76h6ppu1mcbhij_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Barnóczki Brigitta"
+        },
+        {
+          "title": "Elpusztult Pablo, Európa legidősebb szélesszájú orrszarvúja",
+          "url": "https://telex.hu/belfold/2026/12/02/elpusztult-pablo-a-veszpremi-allatkert-49-eves-orrszarvuja",
+          "published": "2026-12-02T07:21:33+00:00",
+          "description": "A Veszprémi Állatkert lakója 49 éves volt.",
+          "image": "https://assets.telex.hu/images/20261202/1796196013-temp-j3elfcevhinc2kmgile_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Vida Benjámin"
+        },
+        {
+          "title": "Tiborcz István testvére 495 millió forintért árulja a budai luxusházát",
+          "url": "https://telex.hu/gazdasag/2026/12/02/tiborcz-istvan-testvere-495-millio-forintert-arulja-a-budai-hazat",
+          "published": "2026-12-02T06:55:34+00:00",
+          "description": "Orbán Viktor vejének testvére, Tiborcz Péter azt írta a HVG-nek, hogy bár sokat van külföldön, nem tervezi véglegesen elhagyni a hazáját.",
+          "image": "https://assets.telex.hu/images/20261202/1796194372-temp-en6hrmq9hnrc9nimblh_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Vida Benjámin"
+        }
+      ]
     },
     {
       "id": "444",
@@ -1320,7 +1546,7 @@
           "author": "szerzo@hvg.hu (MTI)"
         },
         {
-          "title": "Csak részben ismerte el bűnösségét a Váci úton halálos baleset vádlottja",
+          "title": "Csak részben ismerte el bűnösségét a Váci úti halálos baleset vádlottja",
           "url": "https://hvg.hu/itthon/20261202_bunosseg-vaci-ut-halalos-baleset-torok-sofor",
           "published": "2026-12-02T11:40:22+00:00",
           "description": "A férfi áprilisban gyorshajtás közben, szabálytalanul előzve ment neki egy szembejövő autónak egy felüljárón.",
@@ -1540,7 +1766,7 @@
         {
           "title": "Titkosszolgálati átvilágítás: menesztett műveleti igazgatók, száznál több feljelentés",
           "url": "https://kontroll.hu/cikk/belfold/2026/12/02/titkosszolgalati-atvilagitas-menesztett-muveleti-igazgatok-szaznal-toebb-feljelentes",
-          "published": "2026-12-02T12:24:44.099904+01:00",
+          "published": "2026-12-02T12:24:34.457033+01:00",
           "description": null,
           "image": null,
           "category": "Belfold",
@@ -1549,7 +1775,7 @@
         {
           "title": "Magyar Péter szerint akár 2029 előtt is lehet önkormányzati választás",
           "url": "https://kontroll.hu/cikk/belfold/2026/12/02/magyar-peter-szerint-akar-2029-elott-is-lehet-oenkormanyzati-valasztas",
-          "published": "2026-12-02T12:15:44.100156+01:00",
+          "published": "2026-12-02T12:15:34.457249+01:00",
           "description": null,
           "image": null,
           "category": "Belfold",
@@ -1558,7 +1784,7 @@
         {
           "title": "Fillérekért osztogatták az állami erdővagyont, milliárdos kérdőjelek az erdőgazdaságok körül",
           "url": "https://kontroll.hu/cikk/belfold/2026/12/02/fillerekert-osztogattak-az-allami-erdovagyont-milliardos-kerdojelek-az-erdogazdasagok-koeruel",
-          "published": "2026-12-02T12:12:44.100241+01:00",
+          "published": "2026-12-02T12:12:34.457315+01:00",
           "description": null,
           "image": null,
           "category": "Belfold",
@@ -1620,6 +1846,24 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "A Dunaújvárosi Egyetem fenntartójánál tartott kutatást a NAV",
+          "url": "https://www.origo.hu/belpol/2026/12/dunaujvarosi-egyetem-nav-kutatas-felujitas-beruhazas",
+          "published": "2026-12-02T12:53:00+01:00",
+          "description": "Iratokat foglalt le.",
+          "image": "https://cdn.origo.hu/2026/12/vTyDb8gVyGHHLsj3eyqoo-Ed_SkF_T0himn50cNwgVQ/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yMi8zM2JkYWMzODM1NDA1NzJhYTEzMThkYmM5M2FjZTc0MGRkZTk0YjZiNDVmYzljZWU1ZTUwMGJmMjk5NjhlZDYx.webp",
+          "category": "Dunaújvárosi Egyetem",
+          "author": null
+        },
+        {
+          "title": "Nem stimmelnek a számok: eltérő adatokat közölt az NVVH és az államkincstár a lefoglalt milliárdokról",
+          "url": "https://www.origo.hu/belpol/2026/12/nvvh-allamkincstar-sesztak-lefoglalt-milliardok-adatok",
+          "published": "2026-12-02T12:50:00+01:00",
+          "description": "Az euróösszegek közötti eltérés oka továbbra sem ismert.",
+          "image": "https://cdn.origo.hu/2026/12/u44mJigjpckyuELNket9VqXf_EC3bkBjQ0AguIeiEqs/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMi8zNTYzMDg3ZmE1ZDcwZTMwOTliZjBhODZlZDViNTk2YjY5MjM2MmJkZDkwMTk0YWEzM2M1MTM0YjJmNDk1MjU5.webp",
+          "category": "seszták miklós",
+          "author": null
+        },
         {
           "title": "Megszólalt daganatos betegségéről Szekeres Adrien: „Lépésről lépésre haladunk”",
           "url": "https://www.origo.hu/teve/2026/12/szekeres-adrien-daganatos-betegseg-tv2-aktiv",
@@ -1695,19 +1939,19 @@
         {
           "title": "Aggasztó hírek érkeztek a Liverpool sztárjáról, hiába várnak a gólvágóra",
           "url": "https://www.origo.hu/sport/sport-futball/2026/12/liverpool-hugo-ekitike-felepules-ellentmondasos-hirek",
-          "published": "2026-12-02T11:45:00+01:00",
-          "description": "A francia futballista ügynöke cáfolta a híreket.",
-          "image": "https://cdn.origo.hu/2026/12/CeXI7x-UeiC6ibNwl1FDSz-Hg5MESWDlcCk8R_2vVBU/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8wNi8xNy8wMzE3NDhkN2QzNDliMWNkNzE4ZGEyMGNjZmUwMDliYjI3Mjg5YzRjZDQ0MzM1MzMyYjgxZTQ1NDNmMGRhNTI3.webp",
-          "category": "Liverpool FC",
+          "published": "2026-12-02T10:45:58+00:00",
+          "description": null,
+          "image": null,
+          "category": "Sport",
           "author": null
         },
         {
           "title": "Befagyasztja egyes élelmiszerek árát a SPAR az árrésstop kivezetése után",
           "url": "https://www.origo.hu/gazdasag/2026/12/arresstop-kivezetes-spar-husarak-arbefagyasztas-2026",
-          "published": "2026-12-02T11:45:00+01:00",
-          "description": "Az intézkedés az ünnepi időszakra is kiterjed.",
-          "image": "https://cdn.origo.hu/2026/12/oKL_ZE75mDLfvYsGXTmaP-02X0YxxTUUaHuN0az8euw/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMi8wNjBlNmM1MjVjYWJkYmVkYzU3OWE3ODgxYTBkMzhhZmJjYTc1MWFhNGMwMGU2YjUzYTM4ZGMzM2NlZTA1NjIx.webp",
-          "category": "árrésstop",
+          "published": "2026-12-02T10:45:00+00:00",
+          "description": null,
+          "image": null,
+          "category": "Gazdaság",
           "author": null
         },
         {
@@ -1822,24 +2066,6 @@
           "title": "Tündéri vakvezető kutyákkal pózoltak hazánk sztárjai - Galéria",
           "url": "https://www.origo.hu/teve/2026/12/rubint-reka-kollo-babett-vakvezeto-kutyak",
           "published": "2026-12-02T08:45:00+00:00",
-          "description": null,
-          "image": null,
-          "category": "TV",
-          "author": null
-        },
-        {
-          "title": "Baleset miatt nem jár a 4-6-os villamos a Blaha és az Oktogon között",
-          "url": "https://www.origo.hu/itthon/2026/12/villamos-blaha-es-oktogon-kozott-nem-jar-baleset-miatt",
-          "published": "2026-12-02T08:32:07+00:00",
-          "description": null,
-          "image": null,
-          "category": "Itthon",
-          "author": null
-        },
-        {
-          "title": "Csősz Bogi elárulta, miért hagyta hátra a török luxust, és döntött a válás mellett",
-          "url": "https://www.origo.hu/teve/2026/12/csosz-bogi-valas-torokorszag",
-          "published": "2026-12-02T08:30:00+00:00",
           "description": null,
           "image": null,
           "category": "TV",
