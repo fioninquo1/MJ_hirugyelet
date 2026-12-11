@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-11T05:45:37.821482+00:00",
+  "scraped_at": "2026-12-11T05:50:42.046716+00:00",
   "portals": [
     {
       "id": "telex",
@@ -487,7 +487,7 @@
           "url": "https://index.hu/techtud/2026/12/11/dario-amodei-anthropic-vezerigazgato-ev-embere-time-magazin/",
           "published": "2026-12-11T05:42:00+00:00",
           "description": "Dario Amodei egyszerre formálja és fékezi az AI-forradalmat.",
-          "image": null,
+          "image": "https://kep.index.hu/1/0/7290/72909/729096/72909625_5370563_1a3322c135541069cb250b8f3aedfa29_wm.jpg",
           "category": "Tech-tudomány",
           "author": null
         },
@@ -929,6 +929,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Megválasztották az új izraeli kormányt, rekordszámban szerepelnek benne nők",
+          "url": "https://24.hu/kulfold/2026/12/11/izrael-uj-kormany-gadi-eisenkot-miniszterek-nevsor/",
+          "published": "2026-12-11T06:43:00+01:00",
+          "description": "„Nélkületek is meg tudjuk csinálni, de veletek szeretnénk” – mondta Eisenkot az ellenzéki politikusoknak.",
+          "image": "https://s.24.hu/app/uploads/2026/12/izraeli-kormany-e1796967268404-320x180.jpg",
+          "category": "Nagyvilág",
+          "author": "Kovács Barna"
+        },
+        {
           "title": "Sörösdobozokból készült betlehem egy somogyi faluban",
           "url": "https://24.hu/ajandek/2026/12/11/sorosdoboz-betlehem-kisgyalan/",
           "published": "2026-12-11T06:31:00+01:00",
@@ -1073,13 +1082,13 @@
           "author": "Ürmös Dániel"
         },
         {
-          "title": "Buherált karácsonyfatalpakat keresnek a lakosságnál",
-          "url": "https://24.hu/ajandek/2026/12/10/buhera-karacsonyfatalp-kereses/",
-          "published": "2026-12-10T18:59:00+01:00",
-          "description": "A házi készítésű karácsonyfatalpak kiválóan példázzák azt a mindennapi leleményességre épülő gondolkodásmódot, amelyet a kiállítás bemutat.",
-          "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-1864744912-e1796925517818-320x180.jpg",
-          "category": "Advent",
-          "author": "24.hu"
+          "title": "Orbán Viktor is reagált a Fidesz által frissített „ÁVH-listára”",
+          "url": "https://24.hu/belfold/2026/12/10/orban-viktor-uj-hatalom-beavatkozik-igazsagszolgaltatasba/",
+          "published": "2026-12-10T18:54:00+01:00",
+          "description": "Beleállt a Fidesz által közzétett „ÁVH-listába” a volt miniszterelnök.",
+          "image": "https://s.24.hu/app/uploads/2026/12/orban-viktor-e1796924206694-320x180.jpg",
+          "category": "Belföld",
+          "author": "Ürmös Dániel"
         },
         {
           "title": "„Tudjuk, hogy régen ez magyar föld volt” – Szemerey Zsófinak óriási pluszt ad a szeretet, amit az Eb-n kap",
@@ -1143,15 +1152,6 @@
           "image": "https://s.24.hu/app/uploads/2026/12/toth-m-gabor-e1796920500180-320x180.jpg",
           "category": "Belföld",
           "author": "Ürmös Dániel"
-        },
-        {
-          "title": "Semjén Zsolt keresztény emberként megbocsát Bangó Sándornak",
-          "url": "https://24.hu/belfold/2026/12/10/semjen-zsolt-megbocsatas-bango-sandor-valasz-kereszteny-ember/",
-          "published": "2026-12-10T17:22:00+01:00",
-          "description": "A Szőlő utcai javítóintézet korábbi lakója rengeteg szenvedést okozott Orbán Viktor egykori helyettesének.",
-          "image": "https://s.24.hu/app/uploads/2026/12/dszzs20260820116-e1796919731801-320x180.jpg",
-          "category": "Belföld",
-          "author": "Kassai Zsigmond"
         }
       ]
     },
@@ -1497,10 +1497,83 @@
       "name": "Kontroll.hu",
       "url": "https://kontroll.hu",
       "color": "#22c55e",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://kontroll.hu'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 8,
+      "articles": [
+        {
+          "title": "Magyar Péter: Ehhez képest az 1972-es Watergate-botrány semmi",
+          "url": "https://kontroll.hu/cikk/belfold/2026/12/10/magyar-peter-ehhez-kepest-az-1972-es-watergate-botrany-semmi",
+          "published": "2026-12-10T21:14:00+01:00",
+          "description": null,
+          "image": null,
+          "category": "Belfold",
+          "author": null
+        },
+        {
+          "title": "Windisch László fényes beszámolókat látott, Balog Ádámot egy régi levele érte utol az MNB-ügyben",
+          "url": "https://kontroll.hu/cikk/belfold/2026/12/10/windisch-laszlo-fenyes-beszamolokat-latott-balog-adamot-egy-regi-levele-erte-utol-az-mnb-uegyben",
+          "published": "2026-12-10T19:21:00+01:00",
+          "description": null,
+          "image": null,
+          "category": "Belfold",
+          "author": null
+        },
+        {
+          "title": "Hatályon kívül helyezhetik a Pázmány Campus építési engedélyét",
+          "url": "https://kontroll.hu/cikk/belfold/2026/12/10/hatalyon-kivuel-helyezhetik-a-pazmany-campus-epitesi-engedelyet",
+          "published": "2026-12-10T19:20:00+01:00",
+          "description": null,
+          "image": null,
+          "category": "Belfold",
+          "author": null
+        },
+        {
+          "title": "Nyilvános a jelentés az Alkotmányvédelmi Hivatal megfigyeléseiről, Magyar Péterről is gyűjtöttek adatokat",
+          "url": "https://kontroll.hu/cikk/belfold/2026/12/10/nyilvanos-a-jelentes-az-alkotmanyvedelmi-hivatal-megfigyeleseirol-magyar-peterrol-is-gyujtoettek-adatokat",
+          "published": "2026-12-10T17:52:00+01:00",
+          "description": null,
+          "image": null,
+          "category": "Belfold",
+          "author": null
+        },
+        {
+          "title": "Pósfai Gábor: Már jóval több rendőr van az utcákon, és készül az új életpályamodell a belügyi dolgozóknak",
+          "url": "https://kontroll.hu/cikk/belfold/2026/12/10/posfai-gabor-mar-joval-toebb-rendor-van-az-utcakon-es-keszuel-az-uj-eletpalyamodell-a-beluegyi-dolgozoknak-1",
+          "published": "2026-12-10T17:34:00+01:00",
+          "description": null,
+          "image": null,
+          "category": "Belfold",
+          "author": null
+        },
+        {
+          "title": "Magyar Péter a Fidesz ÁVH-figyelős listázásról: Orbán Viktor a józan eszét is elvesztette",
+          "url": "https://kontroll.hu/cikk/belfold/2026/12/10/magyar-peter-a-fidesz-avh-figyelos-listazasrol-orban-viktor-a-jozan-eszet-is-elvesztette",
+          "published": "2026-12-10T17:34:00+01:00",
+          "description": null,
+          "image": null,
+          "category": "Belfold",
+          "author": null
+        },
+        {
+          "title": "A Politico Európa legbefolyásosabb vezetői közé sorolta Magyar Pétert",
+          "url": "https://kontroll.hu/cikk/kulfold/2026/12/10/a-politico-europa-legbefolyasosabb-vezetoi-koeze-sorolta-magyar-petert",
+          "published": "2026-12-10T17:28:00+01:00",
+          "description": null,
+          "image": null,
+          "category": "Kulfold",
+          "author": null
+        },
+        {
+          "title": "Marine Le Pen szerint az Európai Bizottság kettős mércével méri Magyar Pétert",
+          "url": "https://kontroll.hu/cikk/kulfold/2026/12/10/marine-le-pen-szerint-az-europai-bizottsag-kettos-mercevel-meri-magyar-petert",
+          "published": "2026-12-10T16:32:00+01:00",
+          "description": null,
+          "image": null,
+          "category": "Kulfold",
+          "author": null
+        }
+      ]
     },
     {
       "id": "origo",
@@ -1511,6 +1584,15 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Készülsz a Diótörőre? Nézd meg, hogyan készültek az előadók a balettre 65 éve – Galéria",
+          "url": "https://www.origo.hu/eletmod-galeria/2026/12/diotoro-balett-operahaz-retro-fotok-1961",
+          "published": "2026-12-11T06:45:00+01:00",
+          "description": "Harmadik évszázada nyűgözi le a nézőket Csajkovszkij műve.",
+          "image": "https://cdn.origo.hu/2026/12/K9t1o9rhtCqgHXVv1HVWKC2rV__5qtmPpot4dNvDC5A/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wOC81MGZiNTIxMTAxMGI3NTI2ZTYzOTFiMTg2MzIyMjg0ODNjMjEwMDdhOTQzZmQ0ZjJhM2MzODk5MjA3YTYwMjRl.webp",
+          "category": "Diótörő",
+          "author": null
+        },
         {
           "title": "Hamarosan kiderülhet, hogy történt a mezőkövesdi vonatbaleset? Rekonstruálják Viviána utolsó útját",
           "url": "https://www.origo.hu/itthon/2026/12/mezokovesdi-vonatbaleset-rekonstrukcio",
@@ -1595,10 +1677,10 @@
         {
           "title": "Öt évet töltött a világvégét váró szektában, még a felesége sem tudja, milyen borzalmakat élt át",
           "url": "https://www.origo.hu/nagyvilag/2026/12/vilagvege-szekta-tulelo",
-          "published": "2026-12-11T05:15:00+01:00",
-          "description": "Retteg, hogy fény derül a gyerekkorára.",
-          "image": "https://cdn.origo.hu/2026/12/UKEZWg6HbLz9PgbGuv5NkVOBPDC2e3WoROgTSPC1LGk/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xMC9hMDg0ZjUzMzFkYTczMjJiMzBhYzMwY2QzMGU3YmMwMDA4ZTVhNDQxOThlMDgyMWM3Y2I1ZjkyZTcxZTAyOGQw.webp",
-          "category": "szekta",
+          "published": "2026-12-11T04:15:00+00:00",
+          "description": null,
+          "image": null,
+          "category": "Nagyvilág",
           "author": null
         },
         {
@@ -1725,15 +1807,6 @@
           "description": null,
           "image": null,
           "category": "Sport",
-          "author": null
-        },
-        {
-          "title": "Közel öt évtizedet töltött a képernyőn: 67 évesen hunyt el a híres műsorvezető, Eamonn Holmes",
-          "url": "https://www.origo.hu/teve/2026/12/musorvezeto-67-evesen-hunyt-el",
-          "published": "2026-12-10T19:00:00+00:00",
-          "description": null,
-          "image": null,
-          "category": "TV",
           "author": null
         }
       ]
