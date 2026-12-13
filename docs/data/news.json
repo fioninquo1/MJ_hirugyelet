@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-13T05:20:39.724653+00:00",
+  "scraped_at": "2026-12-13T05:25:35.493206+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Még rengeteg szél- és naperőművet kell építeni, de van-e hozzá elég hely Magyarországon?",
+          "url": "https://telex.hu/g7/adat/2026/12/13/szelenergia-napenergia-helyigeny-szabalyok-barnamezo-wwf",
+          "published": "2026-12-13T03:55:02+00:00",
+          "description": "A következő évtizedben a többszörösére nőhet a beépített szél-, és másfélszeresére a napenergia-kapacitás. Most dől el, hogy a fejlesztések a természet rovására vagy vele összhangban mennek-e végbe.",
+          "image": "https://assets.telex.hu/images/20261212/1797103467-temp-1fo7ifm5cssmelfmejh_cimlap-normal.jpg",
+          "category": "Adat",
+          "author": "Csontos Csaba Péter"
+        },
+        {
+          "title": "Női játékos győzte le a 8. kiemeltet a dartsvilágbajnokság első fordulójában",
+          "url": "https://telex.hu/sport/2026/12/13/beau-graves-noi-dartsosn-3-0-gyozelem-james-wade-pdc-vilagbajnoksag-elso-fordulo-meglepetes",
+          "published": "2026-12-12T23:13:49+00:00",
+          "description": "A 22 éves Beau Graves szenzációs játékkal búcsúztatta az elithez tartozó James Wade-et.",
+          "image": "https://assets.telex.hu/images/20261213/1797116864-temp-pddhif9v7uj6bmconoc_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Németország-szerte 130 ezren tüntettek az AfD ellen, a párt betiltását követelik",
+          "url": "https://telex.hu/kulfold/2026/12/12/nemetorszag-afd-elleni-tuntetesek-130-ezer-ember-nagyvarosok-hamburg-berlin-friedrich-merz",
+          "published": "2026-12-12T21:42:22+00:00",
+          "description": "Tömegek vonultak utcára a nagyvárosokban a szász-anhalti szélsőjobboldali kormány megalakulása után.",
+          "image": "https://assets.telex.hu/images/20261212/1797111588-temp-8t1cdbfhqe9v4fjpikd_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Nem ért véget a veszély a szerbiai vegyigyárnál, a kormány szerint újabb robbanások lehetnek",
+          "url": "https://telex.hu/kulfold/2026/12/12/szerbia-robbanas-robbanoanyaggyar",
+          "published": "2026-12-12T21:39:59+00:00",
+          "description": "Drónfelvételeken is látszik a hatalmas pusztítás Belgrád közelében. A katasztrófavédelem vezetője figyelmeztette a több ezer kimenekített lakót, hogy még semmiképp ne térjenek vissza Baričba.",
+          "image": "https://assets.telex.hu/images/20261212/1797106977-temp-r0a7mvsuhnt83lmnkpk_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "A magyar jogállamisági eljárásnál megegyezett a baloldal egy része és a jobbközép egy megszüntetési javaslatban",
+          "url": "https://telex.hu/kulfold/2026/12/12/eu-europai-parlament-hetedik-cikk-jogallamisag-modositok",
+          "published": "2026-12-12T21:09:49+00:00",
+          "description": "Úgy néz ki, az ötből négy európai parlamenti tervezet marad talpon. Csak a második legnagyobb frakció, a szocialisták javaslata folytatná az eljárást, röpködnek a módosítók.",
+          "image": "https://assets.telex.hu/images/20261212/1797109624-temp-o4l78kb7rj2i0lffamg_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Márton Balázs"
+        },
+        {
+          "title": "Csőtörés miatt egy hete nincs meleg víz a Szent János Kórház szülészetén",
+          "url": "https://telex.hu/belfold/2026/12/12/csotores-miatt-egy-hete-nincs-meleg-viz-a-szent-janos-korhaz-szuleszeten",
+          "published": "2026-12-12T20:57:29+00:00",
+          "description": "A javításig konyhai vízforralókkal melegítenek vizet az ápolók.",
+          "image": "https://assets.telex.hu/images/20261212/1797108924-temp-jl69egiv0bdgcpjkihi_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Vissza nem térítendő állami támogatásokról döntött a kormány, a BMW és az Opel is milliárdokat kap",
+          "url": "https://telex.hu/gazdasag/2026/12/12/vissza-nem-teritendo-allami-tamogatas-22-ceg-beruhazas-gazdasagi-es-energetikai-miniszterium-2027-2029",
+          "published": "2026-12-12T20:32:14+00:00",
+          "description": "A Gazdasági és Energetikai Minisztérium jövőre 130 milliárd forinttal ösztönözheti a hazai beruházásokat.",
+          "image": "https://assets.telex.hu/images/20261212/1797107439-temp-r1eir6i1josh9phjbkh_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Az új Büszkeség és balítélet szerelmes levél a családhoz",
+          "url": "https://telex.hu/after/2026/12/12/buszkeseg-es-balitelet-dolly-alderton-netflix-emma-corrin-jack-lowden-kritika",
+          "published": "2026-12-12T20:00:44+00:00",
+          "description": "A Netflix sorozatát majdnem tönkreteszi egy rosszul választott paróka, de megmenti Jack Lowden érzékeny Mr. Darcyja, Olivia Colman Mrs. Bennetje, és a család, ami mindennél fontosabb. A két főszereplő közötti kémia viszont hiányzik az új verzióból.",
+          "image": "https://assets.telex.hu/images/20261210/1796914463-temp-9o5gmti1jta2elgdaop_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Az utolsó pillanatban összeomlott az első szélenergia-tender",
+          "url": "https://telex.hu/gazdasag/2026/12/12/szelenergia-tender-megujulo-energia-gem-elovilag",
+          "published": "2026-12-12T19:13:27+00:00",
+          "description": "Egy nappal az eredményhirdetés előtt módosították az első széltender kiírását, és a beruházóknak a gazdasági és műszaki nehézségek mellett a lakosság ellenállásával is meg kell küzdeniük.",
+          "image": "https://assets.telex.hu/images/20261211/1796998737-temp-ktbpafcnv676fnibdmp_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Brückner Gergely"
+        },
+        {
+          "title": "Ellenzi Forsthoffer a kormány tervét a balatonfüredi légimentő bázis áthelyezéséről",
+          "url": "https://telex.hu/belfold/2026/12/12/forsthoffer-balatonfured-legibazis-megorzese-papa",
+          "published": "2026-12-12T19:08:41+00:00",
+          "description": "A házelnök szerint nem áthelyezni kell a jelenlegit, hanem létrehozni egy újabbat is Pápán.",
+          "image": "https://assets.telex.hu/images/20261212/1797102284-temp-34vs0p13ajkt9aofnig_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "Tüntetést tartottak Hankó Balázsért és Varga-Bajusz Veronikáért",
+          "url": "https://telex.hu/belfold/2026/12/12/varga-bajusz-veronika-hanko-balazs-demonstracio-kiskunhalas-budapest",
+          "published": "2026-12-12T18:38:08+00:00",
+          "description": "Kiskunhalason és Budapesten is volt demonstráció, a Markó utcában Hankó Balázs üzenetét is felolvasta a felesége. Magyar Péter szerint 1300-an voltak.",
+          "image": "https://assets.telex.hu/images/20261212/1797100574-temp-rh0pu5h4r0egdddnhei_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Vorák Anita"
+        },
+        {
+          "title": "Pontokat veszített a Liverpool, hazai pályán nem bírtak a Leeds Uniteddel",
+          "url": "https://telex.hu/sport/2026/12/12/liverpool-leeds-united-0-0-premier-league-angol-futball-bajnoksag-15-fordulo-szoboszlai-kerkez",
+          "published": "2026-12-12T18:19:31+00:00",
+          "description": "Szoboszlai Dominik és Kerkez Milos végigjátszotta a 0-0-s meccset.",
+          "image": "https://assets.telex.hu/images/20261212/1797097015-temp-t5hbvbsfid6c8mjfoie_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Kiütötte Romániát a magyar női kéziválogatott az Eb-n, a 15 gólos sikerrel van esély az elődöntőre",
+          "url": "https://telex.hu/sport/2026/12/12/magyar-roman-kolozsvar-noi-kezilabda-europa-bajnoksag",
+          "published": "2026-12-12T18:03:24+00:00",
+          "description": "Második középdöntős meccsét is magabiztosan nyerte meg a válogatott Kolozsváron, a kulcsemberek átlag felett játszottak, de egyébként sem volt gyenge pontja a csapatnak.",
+          "image": "https://assets.telex.hu/images/20261212/1797095799-temp-ns3prcasevr9bjofbjd_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "Gyertyagyújtást hirdetett Orbán Viktor Gyürk András halálára",
+          "url": "https://telex.hu/belfold/2026/12/12/gyertyagyujtast-hirdetett-orban-viktor-gyurk-andras-halalara",
+          "published": "2026-12-12T17:48:27+00:00",
+          "description": "Vasárnap délután a Pasaréti Ferences templomnál tartanak megemlékezést.",
+          "image": "https://assets.telex.hu/images/20261212/1797097696-temp-tqog9s01ield8gcmiog_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "MNB-ügy: 42 milliárddal fogadtak a mesterséges intelligenciára, de ebből az üzletből sem könnyű kiszállni",
+          "url": "https://telex.hu/gazdasag/2026/12/12/mnb-alapitvany-gtc-irorszag-matolcsy-gyorgy-adatkozpont-mesterseges-intelligencia",
+          "published": "2026-12-12T17:48:21+00:00",
+          "description": "Bár az ír adatközpont értéke a fejlesztő szerint már meghaladja az egymilliárd eurót, az MNB-alapítványok lengyel érdekeltsége, a GTC nincs könnyű helyzetben. Ugyanis nem az ingatlanban szerzett tulajdonrészt: egy sajátos konstrukcióban annak nyereségéből részesülhet.",
+          "image": "https://assets.telex.hu/images/20261208/1796741737-temp-jf0qjmm8veskdcalhkg_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Brückner Gergely"
+        },
+        {
+          "title": "Magyar Péternek a hatvanpusztai Néró, Tanács Zoltánnak a Crazy című dal jutott eszébe Orbán ÁVH-figyelős posztjáról",
+          "url": "https://telex.hu/belfold/2026/12/12/magyar-peter-tanacs-zoltan-reagalt-orban-viktor-avh-figyelo",
+          "published": "2026-12-12T17:18:44+00:00",
+          "description": "Reagált a Tisza-kormány Orbán Viktorra, aki szerint nevetséges az ügyészség nyomozása a bírókat, ügyészeket, újságírókat is listázó fideszes oldal miatt.",
+          "image": "https://assets.telex.hu/images/20261212/1797096044-temp-9gc7pqvn3hmnefhhkkp_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "Hármas karambol volt az M1-es autópályán Győrnél",
+          "url": "https://telex.hu/belfold/2026/12/12/harmas-karambol-volt-az-m1-es-autopalyan-gyornel-utinform-katasztrofavedelem",
+          "published": "2026-12-12T17:12:56+00:00",
+          "description": "4-5 kilométeres a torlódás Budapest felé.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Macron, von der Leyen és Oroszország is segítséget ajánlott Szerbiának a gyárrobbanás után",
+          "url": "https://telex.hu/kulfold/2026/12/12/emanuel-macron-ursula-von-der-leyen-oroszorszag-segitseg-felajanlas-szerbia-robbanas-baric-loszergyar",
+          "published": "2026-12-12T16:44:32+00:00",
+          "description": "Bratislav Gašić ügyvezető védelmi miniszter szerint a szabotázsakciót sem lehet kizárni.",
+          "image": "https://assets.telex.hu/images/20261212/1797093676-temp-8km4c2n7likrfegajml_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "A Pesti Srácok utódjához igazolt Alapjogokért Központ elemzője, aki azon van, hogy „megéljen a piacról”",
+          "url": "https://telex.hu/belfold/2026/12/12/alapjogokert-kozpont-uj-allas-dornfeld-laszlo-revans",
+          "published": "2026-12-12T16:36:38+00:00",
+          "description": "Dornfeld László a Fidesz narratíváját közvetítő intézet után a volt kormánypárthoz közeli Revans külső munkatársa lesz. Korábban Koskovits Zoltán is távozott az Alapjogokért Központtól.",
+          "image": "https://assets.telex.hu/images/20261212/1797093281-temp-lc61tsd6g59bbjjghnc_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "Háromnapos nemzeti gyászt hirdettek Szerbiában",
+          "url": "https://telex.hu/kulfold/2026/12/12/haromnapos-nemzeti-gyaszt-hirdettek-szerbiaban",
+          "published": "2026-12-12T16:31:57+00:00",
+          "description": "A Belgrád közelében történt gyárrobbanásban 11-en meghaltak, több mint 1700-an megsebesültek.",
+          "image": "https://assets.telex.hu/images/20261212/1797093042-temp-ien7opi7u7uvfffplcn_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Felértékelődik a trezorban tartott arany, ha az interneten minden veszélybe kerül",
+          "url": "https://telex.hu/g7/penz/2026/12/12/arany-befektetes-kibervedelem-mesterseges-intelligencia",
+          "published": "2026-12-12T16:31:04+00:00",
+          "description": "A befektetők mintha félteni kezdenék vagyonukat a digitális térben. Bár az arany árfolyama sokat esett az év elejéhez képest, a vagyonos ügyfelek egy része egyre szívesebben birtokol fizikai aranyat.",
+          "image": "https://assets.telex.hu/images/20261211/1796988618-temp-kt84v15b0mpdfmkijde_cimlap-normal.jpg",
+          "category": "Pénz",
+          "author": "Hajdu Miklós"
+        },
+        {
+          "title": "Ruff Bálint tanácsadójának kell gatyába ráznia a Tisza fontos támogatói bázisát",
+          "url": "https://telex.hu/belfold/2026/12/12/tisza-szigetek-orszagos-vezeto-tisza-part-magyar-peter-radnai-mark",
+          "published": "2026-12-12T16:06:49+00:00",
+          "description": "A Tisza a kormányváltás óta nem tudja kitalálni, mit kezdjen a kétharmados választási győzelemben kulcsszerepet játszó Tisza Szigetekkel. Az országos koordinátornak választott Gáspár Kristóf feladata lesz, hogy irányt szabjon ennek a többezres közösségnek. A politológus a Tisza legbefolyásosabb s...",
+          "image": "https://assets.telex.hu/images/20261210/1796921408-temp-qofq3f3nb8pl2copjej_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Mizsur András"
+        },
+        {
+          "title": "ÁVH-figyelő: Orbán Viktor a TASZ-ra hivatkozik, akiket kormányon még lenézett, pedig a jogvédő szervezet most sem azt állítja, amit ő",
+          "url": "https://telex.hu/belfold/2026/12/12/orban-viktor-avh-figyelo",
+          "published": "2026-12-12T15:58:21+00:00",
+          "description": "A volt kormányfő azt is írta, hogy csak nevetni tud az ÁVH-figyelőt kifogásoló ügyészeken. Magyar Péter üzent a poszt után Orbánnak.",
+          "image": "https://assets.telex.hu/images/20261212/1797090957-temp-pd0n7c93hi8d6llncpd_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "Hiába beszél Putyin gazdasági stabilitásról, szinte csak a hadiipar pörög Oroszországban",
+          "url": "https://telex.hu/gazdasag/2026/12/12/vlagyimir-putyin-eves-osszegzes-oroszorszag-gazdasag-allapota-hiany-hadigazdasag",
+          "published": "2026-12-12T15:54:52+00:00",
+          "description": "Az orosz elnök csütörtökön három órán keresztül beszélt magabiztosan az ukrajnai háborúról, Oroszország erejéről és a gazdaság helyzetéről. A háború ára viszont egyre szembeötlőbbé válik, például az üzemanyaghiánnyal és az adóemelésekkel.",
+          "image": "https://assets.telex.hu/images/20261211/1797000639-temp-cfdebm8lpsuh2cliodg_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Bánáti Anna"
+        },
+        {
+          "title": "Nem tudtak megegyezni a költségvetésről, megbukott a belga szövetségi kormány",
+          "url": "https://telex.hu/kulfold/2026/12/12/belgium-kormany-bukas-miniszterelnok-lemondas-koltsegvetes",
+          "published": "2026-12-12T14:57:07+00:00",
+          "description": "Bart De Wever lemondását szombaton fogadta el a belga uralkodó.",
+          "image": "https://assets.telex.hu/images/20261212/1797087379-temp-th5imveuvnup8fblibo_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Aradi Hanga Zsófia"
+        }
+      ]
     },
     {
       "id": "444",
@@ -257,6 +483,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Már csak 11 gólra az ezertől; Ronaldo góllal és gólpasszal hozta vissza a sírból a rijádi derbit",
+          "url": "https://index.hu/sport/futball/2026/12/13/cristiano-ronaldo-989-gol-al-nasszr-al-sabab-rijadi-derbi-szaudi-bajnoksag/",
+          "published": "2026-12-13T05:21:00+00:00",
+          "description": "Ronaldo előkészítőnek sem utolsó, most adta karrierje 330. gólpasszát.",
+          "image": null,
+          "category": "Futball",
+          "author": null
+        },
+        {
           "title": "Rekordméretű fogolycsere jöhet, Volodimir Zelenszkij ismét Ukrajnába hívta Donald Trumpot",
           "url": "https://index.hu/kulfold/2026/12/13/oroszorszag-ukrajna-haboru-volodimir-zelenszkij-vlagyimir-putyin-donald-trump-kijev-moszkva-autorobbantas/",
           "published": "2026-12-13T05:09:00+00:00",
@@ -470,15 +705,6 @@
           "description": "A vezetőségi posztjáról múlt héten lemondó Fata Edina ügyvivő ügyvezetőként több szervezettel is tárgyal.",
           "image": "https://kep.index.hu/1/0/7293/72932/729327/72932709_5372227_24254a0be88fe3a6fe9f59023d915010_wm.jpg",
           "category": "Kézilabda",
-          "author": null
-        },
-        {
-          "title": "„Elment az önbizalma”, „bárcsak tudna beadni” – ledorongolták Szoboszlait és Kerkezt az újabb blamázs után",
-          "url": "https://index.hu/sport/futball/2026/12/12/kerkez-jobbat-kapott-szoboszlainal-liverpool-leeds-premier-league/",
-          "published": "2026-12-12T18:25:00+00:00",
-          "description": "Gyengélkedik a Liverpool, mitől lenne jobb a két magyar?",
-          "image": "https://kep.index.hu/1/0/7293/72932/729328/72932823_5372235_5a393332f32d91bd8879926100ba6124_wm.jpg",
-          "category": "Futball",
           "author": null
         }
       ]
@@ -757,6 +983,15 @@
           "author": "24.hu"
         },
         {
+          "title": "A következő 12 nap megmutathatja, milyen idő lesz 2027-ben",
+          "url": "https://sokszinuvidek.24.hu/eletmod/2026/12/13/luca-napi-idojoslas/",
+          "published": "2026-12-13T06:00:00+01:00",
+          "description": "A székelyeknek is megvolt a saját időjárás-előrejelző módszerük, amelyhez hagymákat használtak.",
+          "image": "https://24.hu/app/uploads/sites/11/2026/12/afp__20130318__dv1442234__v2__highres__hungaryweathersnow-e1796909296965-320x180.jpg",
+          "category": "Életmód",
+          "author": "Sokszínű Vidék"
+        },
+        {
           "title": "Fényárban úszik Kata mama karácsonyi meseháza Varsányban",
           "url": "https://sokszinuvidek.24.hu/kertunk-portank/2026/12/13/varsanyi-karacsonyi-csodahaz-kata-mama-mesehaza/",
           "published": "2026-12-13T05:00:00+01:00",
@@ -953,15 +1188,6 @@
           "image": "https://s.24.hu/app/uploads/2026/12/klujber-1-320x180.jpg",
           "category": "Élő",
           "author": "Pincési László"
-        },
-        {
-          "title": "Megbukott a belga kormány",
-          "url": "https://24.hu/kulfold/2026/12/12/bukas-belgium-kormany-lemondas/",
-          "published": "2026-12-12T16:57:00+01:00",
-          "description": "A koalíció nem tudott megállapodni a következő évekre vonatkozó költségvetésről.",
-          "image": "https://s.24.hu/app/uploads/2026/12/043_111553124-e1738396270259-2048x1152-1-320x180.jpg",
-          "category": "Nagyvilág",
-          "author": "24.hu"
         }
       ]
     },
@@ -1322,6 +1548,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Sikoltozva könyörgött, de hiába: kizárták a dermesztő hidegbe gyermeküket a szülők",
+          "url": "https://www.origo.hu/kek-hirek/2026/12/gyermekbantalmazas-szulok-rendorseg-vad",
+          "published": "2026-12-13T06:15:00+01:00",
+          "description": "A szomszéd figyelt fel az ajtó előtt sikítozó gyerekre.",
+          "image": "https://cdn.origo.hu/2026/12/GsyrkctZJDwDIdv6rjPjPVN8-UQWmFuaYkONhRAyJj0/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8wNC9jZDMxM2Q5MzY4MzZlYzBkNjI4NjM1ZGU3ZTk3MzA0MGI3MWVmOTdjZjZhNzUzYjc4ZmI1MjcyODRkY2QzMWY0.webp",
+          "category": "gyermekbántalmazás",
+          "author": null
+        },
+        {
           "title": "Antonelli csodája, Hamiltonék botránya, Verstappen könnyei – íme az F1-es szezon legnagyobb pillanatai",
           "url": "https://www.origo.hu/sport/f1/2026/12/forma-1-2026-szezon-emlekezetes-tortenetek",
           "published": "2026-12-13T06:00:00+01:00",
@@ -1405,10 +1640,10 @@
         {
           "title": "Hiába fütyültek a románok, a magyar kézisek válaszát nem teszik zsebre",
           "url": "https://www.origo.hu/sport/sport-csapat/2026/12/noi-kezilabda-eb-magyarorszag-romania-nyilatkozatok",
-          "published": null,
-          "description": "Golovin Vlagyimir odaszúrt a kritikusoknak.",
-          "image": "https://cdn.origo.hu/2026/12/VfovMVvQEfLfR_Y6RPgww97xWqpbX6nSVLCRz4kI6og/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xMi82MjgxMzcwYzlhYjMyZGUwYTAwMzQ2YTA5NDEwNGFlNDA0OGMxOTI1NmI5NDRmZmZjYzg0Yjg1ZGMwNjYyYzc3.webp",
-          "category": "női kézilabda Eb",
+          "published": "2026-12-12T20:20:00+00:00",
+          "description": null,
+          "image": null,
+          "category": "Sport",
           "author": null
         },
         {
@@ -1535,15 +1770,6 @@
           "description": null,
           "image": null,
           "category": "Belpolitika",
-          "author": null
-        },
-        {
-          "title": "Különleges galaxist fedeztek fel a csillagászok: már 12,5 milliárd éve sem termelt új csillagokat",
-          "url": "https://www.origo.hu/tudomany/2026/12/galaxis-csillagkepzodes-korai-vilagegyetem",
-          "published": "2026-12-12T18:45:00+00:00",
-          "description": null,
-          "image": null,
-          "category": "Tudomany",
           "author": null
         }
       ]
