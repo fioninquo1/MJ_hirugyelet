@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-15T13:10:43.983328+00:00",
+  "scraped_at": "2026-12-15T13:15:46.792100+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Több embert érintenek idén a leépítések, de nincs munkaerőpiaci összeomlás",
+          "url": "https://telex.hu/g7/adat/2026/12/15/leepitesek-munkaeropiac-csoportos-letszamleepites-allas-flextronics-wkw",
+          "published": "2026-12-15T13:10:42+00:00",
+          "description": "Az év első kilenc hónapjában hatodával több munkavállalót érintettek a nagyobb létszámleépítések, mint tavaly ugyanebben az időszakban. Összességében viszont nőtt a foglalkoztattak létszáma.",
+          "image": "https://assets.telex.hu/images/20261215/1797338110-temp-rss65g7bu7oa3kckkec_cimlap-normal.jpg",
+          "category": "Adat",
+          "author": "Stubnya Bence"
+        },
+        {
+          "title": "Megszavazták: a magyar jogállamisági eljárás befejezését kéri az Európai Parlament",
+          "url": "https://telex.hu/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikk-eljaras-allasfoglalas-jogallamisag",
+          "published": "2026-12-15T13:02:55+00:00",
+          "description": "Az EP több mint nyolc éve kezdeményezte a „hetedik cikkes” eljárást, de azóta nem haladt se előre, se hátra. 293 igennel, 178 nem és 166 tartózkodás mellett fogadták el az állásfoglalást, amely kéri az eljárás megszüntetését.",
+          "image": "https://assets.telex.hu/images/20261215/1797338995-temp-ca9mp41g56714mbbfej_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Márton Balázs"
+        },
+        {
+          "title": "Visszaesés Mészáros tőzsdei cégénél: 28 százalékkal csökkent az adózott eredménye, az építőipari üzletág is bezuhant",
+          "url": "https://telex.hu/gazdasag/2026/12/15/opus-global-nyrt-harmadik-negyedev-beszamolo-visszaeses-meszaros-lorinc",
+          "published": "2026-12-15T12:55:46+00:00",
+          "description": "Megjelent az Opus Global Nyrt. harmadik negyedéves beszámolója.",
+          "image": "https://assets.telex.hu/images/20261215/1797337390-temp-5brponnau51g3lpcbhh_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Az új legfőbb ügyész szerint nem Polt Péter dobta vissza a politikailag érzékeny ügyekben született feljelentéseket",
+          "url": "https://telex.hu/belfold/2026/12/15/legfobb-ugyesz-elios-ugy-polt-peter-aranykonvoj-ugy",
+          "published": "2026-12-15T12:49:43+00:00",
+          "description": "Fejes Péter azt mondta a Telex élő műsorában, hogy szerinte az ügyészség korábban is tisztességesen működött, még ha történtek is hibák. Az aranykonvoj-ügyben indított belső vizsgálat nem tárt fel politikai befolyásolást, de nem kezelték megfelelően a feljelentést.",
+          "image": "https://assets.telex.hu/images/20261215/1797337455-temp-jcfn6lls1699bgbjpgb_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Mizsur András"
+        },
+        {
+          "title": "Takács Péter a Kossuth rádióban: Folyamatosan demagóg és tendenciózus kérdéseket tesz fel",
+          "url": "https://telex.hu/belfold/2026/12/15/takacs-peter-volt-egeszsegugyi-allamtitkar-kossuth-radio-interju-benyo-rita-musorvezeto",
+          "published": "2026-12-15T12:42:45+00:00",
+          "description": "A volt egészségügyi államtitkár először alig hagyta szóhoz jutni a műsorvezetőt, aztán parttalan vita lett a beszélgetésből.",
+          "image": "https://assets.telex.hu/images/20261215/1797338177-temp-ej73mbmh097c7gapbmg_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Egységesítik, mit kell tenniük az iskoláknak, ha fenyegetést kapnak",
+          "url": "https://telex.hu/belfold/2026/12/15/kidolgozzak-mit-kell-tennie-az-iskolaknak-ha-fenyegetest-kapnak",
+          "published": "2026-12-15T12:29:27+00:00",
+          "description": "Az Oktatási és Gyermekügyi Minisztérium a belüggyel közösen dolgozza ki az eljárásrendet.",
+          "image": "https://assets.telex.hu/images/20261215/1797337685-temp-5s35pjvmchee8cpddpf_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Tüdőgyógyászokat vesztegetett meg egy gyógyászati segédeszközöket forgalmazó cég, eljárás indult",
+          "url": "https://telex.hu/gazdasag/2026/12/15/oxigenpalackok-tudogyogyaszok-vesztegetes-nvsz-szabolcs-szatmar-bereg-rendorseg",
+          "published": "2026-12-15T12:09:02+00:00",
+          "description": "A büntetőeljárásban eddig 6 gyanúsítottat hallgattak ki, közülük kettőt őrizetbe vettek.",
+          "image": null,
+          "category": "Gazdaság",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Magyar Péter: Nem olyan alkotmányt kell írni, ami Magyar Péternek tetszik vagy nem tetszik",
+          "url": "https://telex.hu/belfold/2026/12/15/magyar-peter-dull-szabolcs-otpontban-podcast-interju",
+          "published": "2026-12-15T12:07:59+00:00",
+          "description": "A miniszterelnök Dull Szabolcs Ötpontban című műsorában beszélt az elmúlt egy évről, a kormányzás hátteréről, és arról, hogy ki mond majd újévi köszöntőt.",
+          "image": "https://assets.telex.hu/images/20261215/1797336454-temp-hpv997fvbr3d0ncpooe_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Világi Máté"
+        },
+        {
+          "title": "Olcsóbban és több Covid-vakcinát vett az állam",
+          "url": "https://telex.hu/gazdasag/2026/12/15/koronavirus-vakcina-beszerzes-milliard-tipusok-elerheto",
+          "published": "2026-12-15T11:58:02+00:00",
+          "description": "A vakcinák a többi európai országhoz képest jóval később, de végül megérkeztek Magyarországra.",
+          "image": "https://assets.telex.hu/images/20261215/1797335772-temp-vej9oj85rvcofnkdolk_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Angel Marianna"
+        },
+        {
+          "title": "Hegedűs Zsoltnak megfordult a fejében a vétó a költségvetés tervezésekor, de nem élt vele",
+          "url": "https://telex.hu/belfold/2026/12/15/hegedus-zsolt-egeszsegugyi-miniszter-szuperkorhaz-kef-janos-korhaz-ellatas",
+          "published": "2026-12-15T11:50:47+00:00",
+          "description": "Az egészségügyi miniszter szerint egyben kell nézni az egészségügyi mellett a rendvédelmi, a szociális és az oktatási ágazat helyzetét is. Beszélt az új szuperkórházról és a János kórház helyzetéről is.",
+          "image": "https://assets.telex.hu/images/20261215/1797335403-temp-uege2e3ubntb9kllddb_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Barnóczki Brigitta"
+        },
+        {
+          "title": "Az MI-viking és a cuki gyereke szembeszállt az elpuhult világgal, és ezzel tarol a neten",
+          "url": "https://telex.hu/after/2026/12/15/mesterseges-intelligencia-viking-social-media-videok-mem",
+          "published": "2026-12-15T11:35:52+00:00",
+          "description": "A közösségi médiát ellepték a skandináv népzenei motívumokkal, idealizált vikingekkel teli, mesterséges intelligenciával gyártott videók, amikben mindig harcolni kell valami ellen. Leginkább a gonosz woke ellen.",
+          "image": "https://assets.telex.hu/images/20261214/1797255923-temp-ke6ms0eohsmv3mbfleb_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Dévai László"
+        },
+        {
+          "title": "A Fidesz nem fogja támogatni a többségre legesélyesebb állásfoglalást a magyar jogállamisági eljárás lezárására",
+          "url": "https://telex.hu/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikkes-eljaras-fidesz",
+          "published": "2026-12-15T11:31:39+00:00",
+          "description": "László András elfogadhatatlannak tartotta, hogy egy három frakcióból beadott javaslat feltételeket sorol. „Csak olyan előterjesztést szavazunk meg, amely feltétel nélkül zárja le a 7. cikkelyes eljárást” – közölte Dömötör Csaba.",
+          "image": "https://assets.telex.hu/images/20261215/1797332706-temp-v2pv3k0esuu95omnhfa_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Márton Balázs"
+        },
+        {
+          "title": "Puzsér Róbertet és Molnár Áront is felkérte a TV2, hogy Bohár Dániellel szerepeljenek egy műsorban",
+          "url": "https://telex.hu/after/2026/12/15/puzser-robertet-es-molnar-aront-is-felkerte-a-tv2-hogy-bohar-daniellel-szerepeljenek-egy-musorban",
+          "published": "2026-12-15T11:24:20+00:00",
+          "description": "Mindketten nemet mondtak Mészáros Lőrinc csatornájának.",
+          "image": "https://assets.telex.hu/images/20261215/1797333646-temp-cte640v2om0vdagnmgn_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Egy európai helyszín fért bele a világ tíz leglátogatottabb túraútja közé 2026-ban",
+          "url": "https://telex.hu/szepkilatas/2026/12/15/egy-europai-helyszin-fert-bele-a-vilag-tiz-leglatogatottabb-turautja-koze-2026-ban",
+          "published": "2026-12-15T11:19:25+00:00",
+          "description": "A világ legnagyobb, amerikai bázisú túrázós közösségének listáján a Washington állambeli Skyline Loop végzett az első helyen.",
+          "image": "https://assets.telex.hu/images/20261215/1797333166-temp-jphqkmgv0up9cdcppdf_cimlap-normal.jpg",
+          "category": "Szépkilátás",
+          "author": "Tenczer Gábor"
+        },
+        {
+          "title": "Menü Mészárosék magángépein: szív alakú tükörtojás, kókuszos proteingolyó, ehető virágok és kaviár",
+          "url": "https://telex.hu/belfold/2026/12/15/etel-es-italbeszerzes-fogyasztas-meszaros-lorinc-repulogep",
+          "published": "2026-12-15T11:14:08+00:00",
+          "description": "Az Átlátszóhoz eljutott rendelési összefoglalók alapján egy-egy repülés alkalmával 1 millió forintnál is nagyobb összegek mentek el a repülés közben felszolgált enni- és innivalókra.",
+          "image": "https://assets.telex.hu/images/20261215/1797332725-temp-tsp63jou492vammnamb_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Our cooperation with European partners decreased as much as that of British universities after Brexit",
+          "url": "https://telex.hu/english/2026/12/15/our-cooperation-with-european-partners-declined-as-much-as-that-of-british-universities-did-after-brexit",
+          "published": "2026-12-15T10:40:32+00:00",
+          "description": "We asked Eszter Lakos, the head of the Tisza Party’s delegation to the European Parliament about the legislation on the future of the Horizon Europe research and innovation program, as well as whether it was true that her decision to run for the position of vice chair of the EPP had caused tensio...",
+          "image": "https://assets.telex.hu/images/20261215/1797330771-temp-otsr1jiukoq3dhfigia_cimlap-normal.jpg",
+          "category": "English",
+          "author": "Márton Balázs"
+        },
+        {
+          "title": "Három autó ütközött Biatorbágynál, több mint 8 kilométeres a torlódás az M1-esen",
+          "url": "https://telex.hu/belfold/2026/12/15/m1-es-autopalya-harom-auto-utkozott-biatorbagy-torlodas",
+          "published": "2026-12-15T10:21:37+00:00",
+          "description": "Az ellenkező, Hegyeshalom felé vezető oldalon, a balesetnél a belső sávot is lezárták, emiatt az M0-s autóútig torlódnak a gépjárművek.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Nyílt levélben álltak ki Merkely Béla mellett a Városmajori Klinika szakdolgozói",
+          "url": "https://telex.hu/belfold/2026/12/15/semmelweis-egyetem-varosmajori-sziv-es-ergyogyaszati-klinika-nyilt-level-merkely-bela-kiallas",
+          "published": "2026-12-15T10:15:59+00:00",
+          "description": "A klinikát vezető főnővér a Telex megkeresésére azt írta, nem a változások ellen, hanem a szakmai és emberi értékek megőrzése mellett foglalnak állást.",
+          "image": "https://assets.telex.hu/images/20261215/1797326635-temp-d2h1442n5ctg8nlpgmh_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Kulturális minisztérium: Lezárult a közmédia átalakításának első szakasza",
+          "url": "https://telex.hu/belfold/2026/12/15/kozmedia-atalakitas-elso-szakasz-lezarult-tkkm-magyar-radio-es-televizio-mti-uj-vezetok",
+          "published": "2026-12-15T10:15:15+00:00",
+          "description": "A további működés mostantól az új intézményrendszer és annak vezetőinek a felelőssége.",
+          "image": "https://assets.telex.hu/images/20261215/1797329192-temp-mvqqsim2av8n0checda_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Orbán Viktort nem hallgatták meg az Aranykonvoj-ügyben, de ez nem jelenti, hogy nem is fogják",
+          "url": "https://telex.hu/video/2026/12/15/fejes-peter-legfobb-ugyesz-interju-igazsagszolgaltatas",
+          "published": "2026-12-15T10:02:27+00:00",
+          "description": "Fejes Péter november 4. óta Magyarország legfőbb ügyésze. Fő feladatának az ügyészségbe vetett bizalom helyreállítását tekinti, de Polt Péter után nem lesz könnyű dolga. Élőben kérdeztük a stúdióban.",
+          "image": "https://assets.telex.hu/images/20261215/1797324945-temp-l1pvuuiandkn8ahmfgi_cimlap-normal.jpg",
+          "category": "Videó",
+          "author": "Fábián Tamás"
+        },
+        {
+          "title": "Simon Márton, Tóth Réka Ágnes – Messze vagyunk / Volvo novella",
+          "url": "https://telex.hu/tamogatott-tartalom/2026/12/15/simon-marton-toth-reka-agnes-messze-vagyunk-volvo-novella",
+          "published": "2026-12-15T10:01:29+00:00",
+          "description": "",
+          "image": "https://assets.telex.hu/images/20261215/1797327700-temp-h64a7r8s75ve9hobkbj_cimlap-normal.jpg",
+          "category": "Támogatott tartalom",
+          "author": "Támogatott Tartalom"
+        },
+        {
+          "title": "Az euroszkeptikusok megosztottak, a szocialisták tartózkodni fognak a magyar jogállamisági eljárás leállításánál",
+          "url": "https://telex.hu/kulfold/2026/12/15/hetedik-cikkes-eljaras-europai-parlament-zoldek-neppart-szocialistak-weber-stefanauta-garcia-perez-tartozkodas",
+          "published": "2026-12-15T10:01:28+00:00",
+          "description": "Az eljárás megszüntetését támogató zöldek román társelnöke a Telex kérdésére magyarul mondta el, hogy a magyarokkal vannak, az euroszkeptikus ECR kettős mércére panaszkodott.",
+          "image": "https://assets.telex.hu/images/20261215/1797328867-temp-nom64o984j1r2jjfpmc_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "A furbify AI-asszisztense éjjel-nappal válaszol az ügyfeleknek (x)",
+          "url": "https://telex.hu/pr-cikk/2026/12/15/a-furbify-ai-asszisztense-ejjel-nappal-valaszol-az-ugyfeleknek-x",
+          "published": "2026-12-15T10:00:04+00:00",
+          "description": "A furbify Furbee nevű AI-chatbotja és voicebotja munkaidőn túl is segíti az ügyfeleket – egy szorgos méhecske, amely mindig válaszra kész.",
+          "image": "https://assets.telex.hu/images/20261208/1796730608-temp-95q22tdig01o1iippie_cimlap-normal.jpg",
+          "category": "PR-cikk",
+          "author": "Ez itt egy PR-cikk"
+        },
+        {
+          "title": "Vámos Petra zsenialitása is kellett ahhoz, hogy ekkorát forduljon a világ a magyar női kézicsapattal az Eb-n",
+          "url": "https://telex.hu/sport/2026/12/15/magyar-belso-harmas-statok-noi-kezilabda-eb-vamos-klujber-kuczora",
+          "published": "2026-12-15T09:54:59+00:00",
+          "description": "Tizenegy év után győzték le Dániát. Vámos befutott a világelitbe, olyan mutatóban is vezet, amiről nem gondolnánk. Egyetlen más országnak sincs olyan belső hármasa az eddigi adatok alapján, mint a magyaroknak.",
+          "image": "https://assets.telex.hu/images/20261215/1797323572-temp-0mgipg0gcgpf6dmilhk_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "Egyre többen mondanak le a készpénzről Magyarországon",
+          "url": "https://telex.hu/g7/penz/2026/12/15/keszpenz-digitalis-fizetes-felmeres-adatok",
+          "published": "2026-12-15T09:46:48+00:00",
+          "description": "Tovább csökkent tavaly azoknak az aránya, akik a jövedelmüket csak készpénzben kapják, és nőtt azoké, akik banki átutalással kapják, és digitálisan is költik el, azaz nem vesznek fel belőle készpénzt.",
+          "image": "https://assets.telex.hu/images/20261214/1797261647-temp-d96d07ptfeh65okkanj_cimlap-normal.jpg",
+          "category": "Pénz",
+          "author": "Torontáli Zoltán"
+        }
+      ]
     },
     {
       "id": "444",
@@ -257,6 +483,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "A magyarországi jogállamisági eljárás lezárását kéri az Európai Parlament",
+          "url": "https://index.hu/kulfold/2026/12/15/europai-parlament-magyarorszag-hetes-cikk-szerinti-eljaras-szavazas/",
+          "published": "2026-12-15T13:12:00+00:00",
+          "description": "A Magyarország ellen indított hetes cikk szerinti eljárás leállítására tett javaslatot az Európai Parlament.",
+          "image": null,
+          "category": "Külföld",
+          "author": null
+        },
+        {
           "title": "Vérszállítás címén Porschét vásároltak állami támogatásból, Hegedűs Zsolt feljelentést tett Takács Péter ellen",
           "url": "https://index.hu/belfold/2026/12/15/egeszsegugy-hegedus-zsolt-huth-gergely-pesty-laszlo-takacs-peter-feljelentes-verszallitas-nav/",
           "published": "2026-12-15T12:53:00+00:00",
@@ -470,15 +705,6 @@
           "description": "A hatóság az ünnepi időszakban folyamatosan vizsgálja a díszvilágításokat.",
           "image": "https://kep.index.hu/1/0/7296/72960/729602/72960289_5374225_48b5f5db2f9a15d2e9e467ce626194ca_wm.jpg",
           "category": "Gazdaság",
-          "author": null
-        },
-        {
-          "title": "Kényszerleszállást hajtott végre Budapesten a Wizz Air egyik repülőgépe",
-          "url": "https://index.hu/belfold/2026/12/15/wizzair-budapest-ferihegy-kenyszerleszallas/",
-          "published": "2026-12-15T09:44:00+00:00",
-          "description": "Hirtelen süllyedést követően döntött így a pilóta.",
-          "image": "https://kep.index.hu/1/0/4979/49790/497903/49790334_3795758_7801a685942c28825f14773a68894b99_wm.jpg",
-          "category": "Belföld",
           "author": null
         }
       ]
@@ -739,6 +965,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "„Totális szégyen” – Rooney többeket, köztük a csapatkapitányt is kihajítaná a Manchester Unitedből",
+          "url": "https://24.hu/sport/foci/2026/12/15/totalis-szegyen-rooney-tobbeket-koztuk-a-csapatkapitanyt-is-kihajitana-a-manchester-unitedbol/",
+          "published": "2026-12-15T14:06:00+01:00",
+          "description": "A klubikon szerint többeknek nincs már keresnivalójuk a csapatban.",
+          "image": "https://s.24.hu/app/uploads/2026/12/wayne-rooney-afp__20261103__fletcher-manchest261103_nprfg-320x180.jpg",
+          "category": "Foci",
+          "author": "24.hu"
+        },
+        {
           "title": "Több mint négy év börtönt kapott a román férfi, aki 108 kilométeren át menekült a rendőrök elől az M5-ösön",
           "url": "https://24.hu/belfold/2026/12/15/m5-os-roman-amokfuto-itelet/",
           "published": "2026-12-15T14:03:00+01:00",
@@ -953,15 +1188,6 @@
           "image": "https://s.24.hu/app/uploads/2026/12/magyarpete24-e1797327108708-320x180.jpg",
           "category": "Belföld",
           "author": "Vaskor Máté"
-        },
-        {
-          "title": "Schmidt Mária: Meddig eteti még a nagyérdeműt a hülyeségeivel Tóth Ildikó?",
-          "url": "https://24.hu/elet-stilus/2026/12/15/schmidt-maria-toth-ildiko-rtl/",
-          "published": "2026-12-15T10:29:00+01:00",
-          "description": "A Terror Háza Múzeum főigazgatója szerint az üzletasszony tucatnyi csődbe ment üzletet hagyott maga után, a média mégis sztárolja.",
-          "image": "https://s.24.hu/app/uploads/2026/12/central-1137094904-e1797326604880-320x180.jpg",
-          "category": "Kikapcs",
-          "author": "Csontos Kata"
         }
       ]
     },
