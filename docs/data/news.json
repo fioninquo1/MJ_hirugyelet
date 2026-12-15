@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-15T18:05:35.792702+00:00",
+  "scraped_at": "2026-12-15T18:10:44.480516+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Dánia megverte Montenegrót, és Eb-elődöntőbe juttatta a magyar női kéziválogatottat",
+          "url": "https://telex.hu/sport/2026/12/15/dania-montenegro-magyar-tovabbjutas",
+          "published": "2026-12-15T18:05:27+00:00",
+          "description": "A norvégok ellen már tét nélküli meccsen játszanak Klujber Katrinék, mert már mindkét csapat továbbjutott.",
+          "image": "https://assets.telex.hu/images/20261215/1797357242-temp-30raj7tnuu6qadhlkdn_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "A rendezvényszervezők szerint a Lounge Event Kft. alvállalkozóinak már a negyedét kifizették",
+          "url": "https://telex.hu/gazdasag/2026/12/15/a-rendezvenyszervezok-szerint-a-lounge-event-kft-alvallalkozoinak-mar-a-negyedet-kifizettek",
+          "published": "2026-12-15T17:57:09+00:00",
+          "description": "A további teljesítések ellenőrzése és a kifizetések folyamatosan zajlanak.",
+          "image": "https://assets.telex.hu/images/20261215/1797357362-temp-osm6n7d44hn2elahkli_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Újra van magyar üveggyapotgyár, és ez az ukrajnai újjáépítést is segítheti",
+          "url": "https://telex.hu/gazdasag/2026/12/15/uveggyapotgyar-ukrajna-masterplast-szerencs-ujjaepites",
+          "published": "2026-12-15T17:43:09+00:00",
+          "description": "A szerencsi Pimco egyik célja, hogy üveggyapotgyártásával beszálljon az ukrajnai újjáépítésbe – a nagy kérdés az, hogy egy magyar gyárnak lehet-e esélye részt vennie a munkákban.",
+          "image": "https://assets.telex.hu/images/20261204/1796375147-temp-vuhog4h33ehb9nmimak_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Brückner Gergely"
+        },
+        {
+          "title": "Az egész európai hadiipar megérzi a szerbiai gyár felrobbanását",
+          "url": "https://telex.hu/kulfold/2026/12/15/szerbia-vegyigyar-robbanas-baric-europai-fegyvergyartas-oroszorszag-ukrajna",
+          "published": "2026-12-15T17:42:57+00:00",
+          "description": "14 halálos áldozatot és 1800 sérültet követelt a szombati robbanás, a pusztítás mértékéhez hozzájárult, hogy ilyen veszélyes üzemhez ritkán laknak ennyire közel. A robbanás okát egyelőre nem tudni, a szerb vezetés óva int a találgatásoktól, de nem zárja ki a szabotázst. Többen azt is felidézték, ...",
+          "image": "https://assets.telex.hu/images/20261215/1797333940-temp-brofk4q2a2ujegldoai_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "2028-ban kezdődhet a Kiskunfélegyháza és Szeged közötti vasútvonal felújítása",
+          "url": "https://telex.hu/belfold/2026/12/15/kiskunfelegyhaza-szeged-59-kilometer-vasut-szegedi-fovonal",
+          "published": "2026-12-15T17:30:54+00:00",
+          "description": "Eredményes volt a kivitelezési közbeszerzés. Mészáros Lőrincéket kizárták, de amúgy is lényegesen magasabb összegű ajánlatot tettek a nyertesnél.",
+          "image": "https://assets.telex.hu/images/20261215/1797355747-temp-qvchevkqsq2f3mfbicd_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Kilenc lakás lakhatatlanná vált, miután robbanás történt egy újpesti társasházban",
+          "url": "https://telex.hu/belfold/2026/12/15/ujpest-lakas-robbanas-tuzoltok-kilenc-lakas-lakhatatlan",
+          "published": "2026-12-15T17:09:02+00:00",
+          "description": "Huszonkét személyt kellett máshol elhelyezni.",
+          "image": "https://assets.telex.hu/images/20261215/1797354145-temp-2bvtrvp0hds8aoagckn_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Lackfi János: Egyikünk sem mentes az alantas indulatoktól",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/15/lackfi-janos-nyary-krisztian-bukso-eros-idezetek",
+          "published": "2026-12-15T17:03:03+00:00",
+          "description": "A Buksó legutóbbi adásában Lackfi János író, költő és műfordító volt Nyáry Krisztián vendége. Íme a beszélgetés legfontosabb gondolatai.",
+          "image": "https://assets.telex.hu/images/20261215/1797330696-temp-n7rtcpgcf9kqbooldfp_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Regényi Eszter"
+        },
+        {
+          "title": "Lackfi János: Az írónak kutya kötelessége hazudni, de igazat kell hazudnia",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/15/bukso-lackfi-janos-kolto-nyary-krisztian-irodalom",
+          "published": "2026-12-15T17:02:53+00:00",
+          "description": "„Minden írás krimi, és az olvasó a nyomozó” – mondta a Buksó legújabb adásában a márciusban Kossuth-díjjal kitüntetett Lackfi János, akit Nyáry Krisztián a legújabb kötetéről és a Kossuth-díj után kapott kritikákról is kérdezett.",
+          "image": "https://assets.telex.hu/images/20261215/1797332683-temp-opml0dnph6t0bgdkcie_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Nyáry Krisztián"
+        },
+        {
+          "title": "Magyar Péter a jogállamisági eljárás leállítása ellen szavazó Fideszről: Szánalmas",
+          "url": "https://telex.hu/kulfold/2026/12/15/magyar-peter-tisza-part-hetes-cikkely-eljaras-fidesz-dk-mi-hazank-kritika",
+          "published": "2026-12-15T17:01:31+00:00",
+          "description": "A kormányfő szerint a Fidesz a lezárás és Magyarország ellen szavazott az Európai Parlamentben, miközben 8 éve követelik a Magyarország elleni uniós eljárás lezárását.",
+          "image": "https://assets.telex.hu/images/20261215/1797354050-temp-srffju2mmdloelpfcpa_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Nincs elég pénze a VIII. kerületnek, úgyhogy leépítésekbe kezd az önkormányzati cégeknél",
+          "url": "https://telex.hu/belfold/2026/12/15/jozsefvaros-onkormanyzat-elbocsatasok-sajat-cegek",
+          "published": "2026-12-15T16:44:40+00:00",
+          "description": "Pikó Andrásék a jövőben nem akarják ellátni a főváros és az állam feladatait.",
+          "image": "https://assets.telex.hu/images/20261215/1797352868-temp-6fh6d5dlquqa7doljle_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Egy tíz év alatti kislányt is pornográf videó készítésére vett rá a kőszegi férfi, őrizetbe vették",
+          "url": "https://telex.hu/belfold/2026/12/15/egy-tiz-ev-alatti-kislanyt-is-pornograf-video-keszitesere-vett-ra-a-koszegi-ferfi-orizetbe-vettek",
+          "published": "2026-12-15T16:27:20+00:00",
+          "description": "Nyolcvan kiskorútól szerzett be felvételeket, a nyomozók többrendbeli gyermekpornográfiával és szexuális erőszakkal gyanúsítják.",
+          "image": "https://assets.telex.hu/images/20261215/1797351932-temp-ubma32plrpke0nmfbbg_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "500-500 hadifoglyot cserélt ki Oroszország és Ukrajna",
+          "url": "https://telex.hu/kulfold/2026/12/15/oroszorszag-ukrajna-500-hadifoglyot-cserel-ki-a-belarusz-ukran-hataron",
+          "published": "2026-12-15T16:09:16+00:00",
+          "description": "A kedden megkezdődött hadifogolycsere két napig fog tartani, a hazatérő katonák számát a folyamat végén fogják közölni.",
+          "image": "https://assets.telex.hu/images/20261215/1797350876-temp-tdthein5ct2c6hjgibe_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Ki viheti győzelemre a demokratákat 2028-ban, és lesz-e ebből tőzsdei zuhanás?",
+          "url": "https://telex.hu/g7/vilag/2026/12/15/usa-felidos-valasztas-elnokvalasztas-2028-demokratak-tokepiac",
+          "published": "2026-12-15T15:55:55+00:00",
+          "description": "A félidős választás eredményei kirajzolják azokat a vitákat az Egyesült Államokban, amelyek a következő két évben a tőkepiacokat is érinthetik.",
+          "image": "https://assets.telex.hu/images/20261215/1797347612-temp-8jk2hmjs72u5cnmdeec_cimlap-normal.jpg",
+          "category": "Világ",
+          "author": "Tunkli Dániel"
+        },
+        {
+          "title": "Takács Péter: Nem Porschét vett a mentőalapítvány a támogatásból, hanem Skodákat a Porsche Hungáriától",
+          "url": "https://telex.hu/belfold/2026/12/15/takacs-peter-nem-porschet-vett-a-mentoalapitvany-a-tamogatasbol-hanem-skodakat-a-porsche-hungariatol",
+          "published": "2026-12-15T15:41:58+00:00",
+          "description": "„Az öngól is gól, Hegedűs Elvtárs! Természetesen állok a hatóságok rendelkezésére” – írta Takács Péter a feljelentésre reagálva.",
+          "image": "https://assets.telex.hu/images/20261215/1797349137-temp-o6ro3p78g2adbgedkha_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "A kötelező osztálylétszám bevezetése miatt veszélybe kerültek a szlovákiai magyar tannyelvű iskolák",
+          "url": "https://telex.hu/kulfold/2026/12/15/szlovakia-magyar-szovetseg-iskolak-nemzetisegi-oktatas-peticio",
+          "published": "2026-12-15T15:18:51+00:00",
+          "description": "A Magyar Szövetség elnöke leadta az aláírásokat, amelyekkel külön, törvényben rögzített létszámhatárokat szorgalmaznak.",
+          "image": "https://assets.telex.hu/images/20261215/1797347843-temp-dms8ahjjij318nedmpm_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "„A Fidesz garantálom, hogy nem hallgatott le senkit” – ÁVH-figyelő és lehallgatások a parlamentben",
+          "url": "https://telex.hu/video/2026/12/15/parlament-avh-figyelo-ah-jelentes-takacs-peter-paloc-andre-czako-czirbus-pal-velkey-gyorgy",
+          "published": "2026-12-15T15:17:01+00:00",
+          "description": "Takács Péter szerint science fiction a feltételezés, hogy a Fidesz kormányzása alatt visszaéltek volna a titkosszolgálatokkal, míg párttársa, Palóc André azt mondta, a jogtalan lehallgatás nincs rendben.",
+          "image": "https://assets.telex.hu/images/20261215/1797341184-temp-q6h8nnarf3pl8eajche_cimlap-normal.jpg",
+          "category": "Videó",
+          "author": "Strbka Anna"
+        },
+        {
+          "title": "Lakos Eszter: Az a politikai stigma, billog, ami rajtunk volt, már nincsen meg",
+          "url": "https://telex.hu/kulfold/2026/12/15/lakos-eszter-tisza-part-ep-kepviselo-hetes-cikkes-eljaras-epp",
+          "published": "2026-12-15T15:03:05+00:00",
+          "description": "A Tisza Párt képviselője történelminek nevezte, hogy az Európai Parlament a hetedik cikkes jogállamisági eljárás leállítását kérte. Dobrev Klárának is odaszúrt, aki Facebookon írta meg, milyen feltétellel nyomtak volna igent a szocialisták.",
+          "image": "https://assets.telex.hu/images/20261215/1797345408-temp-se7bkc80m2lcekokcdp_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Akár évekig is elhúzódhat Stofa György kiadatási eljárása az igazságügyi tárca szerint",
+          "url": "https://telex.hu/belfold/2026/12/15/akar-evekig-is-elhuzodhat-stofa-gyorgy-kiadatasi-eljarasa-az-igazsagugyi-tarca-szerint",
+          "published": "2026-12-15T14:57:01+00:00",
+          "description": "Az igazságügyi minisztérium az oroszoktól azt kérte, hogy hosszabbítsák meg Stofa letartóztatását.",
+          "image": "https://assets.telex.hu/images/20261215/1797346599-temp-mddm6e68b8o93khgemk_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Dezső András"
+        },
+        {
+          "title": "European Parliament calls for terminating rule-of-law procedure against Hungary",
+          "url": "https://telex.hu/english/2026/12/15/european-parliament-calls-for-terminating-rule-of-law-procedure-against-hungary",
+          "published": "2026-12-15T14:55:04+00:00",
+          "description": "Tuesday's resolution calls for the termination of the procedure on account of the reforms which have been enacted since the April 2026 elections. It was adopted with 293 votes in favour, 178 against, and 166 abstentions.",
+          "image": "https://assets.telex.hu/images/20261215/1797345993-temp-15b3foal9krmdeocdje_cimlap-normal.jpg",
+          "category": "English",
+          "author": "Márton Balázs"
+        },
+        {
+          "title": "Stofa György és Somlai Bálint több cége is közzétette a beszámolóját, ezekből kiderül, mit vett zár alá a hatóság",
+          "url": "https://telex.hu/gazdasag/2026/12/15/stofa-gyorgy-somlai-balint-mnb-ugy-cegek-beszamolo-vagyon-zarolas",
+          "published": "2026-12-15T14:48:58+00:00",
+          "description": "Az MNB-ügyben történt nyomozás részeként több tízmilliárd forintnyi lefoglalt vagyonról lehet szó.",
+          "image": "https://assets.telex.hu/images/20261215/1797346217-temp-i5gart30mi7u5kibhah_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Többször volt szettnyila, de kikapott a darts-vb magyarja, Borbély András",
+          "url": "https://telex.hu/sport/2026/12/15/borbely-andras-gurney-meccs-pdc-darts-vb",
+          "published": "2026-12-15T14:27:08+00:00",
+          "description": "A legfontosabb pillanatokban a rutinosabb, és 31. kiemelt északír Gurney keze nem remegett meg.",
+          "image": "https://assets.telex.hu/images/20261215/1797348538-temp-amt40ed8gmef2iiobml_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "A Fidesz–KDNP nemmel szavazott a magyar jogállamisági eljárás befejezését kérő állásfoglalásra, a DK és a Mi Hazánk tartózkodott",
+          "url": "https://telex.hu/kulfold/2026/12/15/eu-europai-parlament-hetedik-cikk-tisza-part-fidesz-kdnp-dk-mi-hazank",
+          "published": "2026-12-15T14:13:43+00:00",
+          "description": "A Fidesz előre elfogadhatatlannak nevezte, hogy a szövegben feltételek vannak, és a frakciója saját változatot adott be ilyenek nélkül. A szocialisták is jelezték, hogy tartózkodni fognak.",
+          "image": "https://assets.telex.hu/images/20261215/1797343678-temp-va132v9v24j61fjedef_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Márton Balázs"
+        },
+        {
+          "title": "Szabó Bence százados és Zsolti bácsi magasan az élre repítették Magyarországot az adománygyűjtésben",
+          "url": "https://telex.hu/gazdasag/2026/12/15/4fund-adomany-magyarorszag-szabo-bence-zsolti-bacsi",
+          "published": "2026-12-15T13:57:08+00:00",
+          "description": "A 4fund oldalon idén több pénzt gyűjtöttek a magyar szervezők, mint a következő nyolc ország együttvéve. Az élen a Szabó Bence századosnak rendezett gyűjtés áll, mögötte Juhász Péter Ki az a Zsolt bácsi? című gyűjtése.",
+          "image": "https://assets.telex.hu/images/20261215/1797342841-temp-2fa7e2u4u57hagnikgc_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "3,1 helyett 3,6 százalékos inflációt vár jövőre a jegybank",
+          "url": "https://telex.hu/gazdasag/2026/12/15/kamatdontes-monetaris-tanacs-december-jegybanki-alapkamat",
+          "published": "2026-12-15T13:47:27+00:00",
+          "description": "Az alapkamatot ezúttal is változatlanul hagyta az MNB.",
+          "image": "https://assets.telex.hu/images/20261215/1797342405-temp-3fha602lqkpoagppeak_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Közzétette a BKK, hogyan alakítanák át az áruszállítást Budapesten",
+          "url": "https://telex.hu/belfold/2026/12/15/bkk-budapesti-kozlekedesi-kozpont-strategia-aruszallitas-csomagszallitas-rendszer-atalakitas-fovaros-logisztika-tarsadalmi-egyeztetes",
+          "published": "2026-12-15T13:33:56+00:00",
+          "description": "A szabálytalan megállások és rakodások miatt sok a dugó, nő a levegőszennyezés és a zajterhelés.",
+          "image": "https://assets.telex.hu/images/20261215/1797339759-temp-s91ecsv8qhqecopfacn_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pál Tamás"
+        }
+      ]
     },
     {
       "id": "444",
@@ -493,7 +719,16 @@
       "article_count": 25,
       "articles": [
         {
-          "title": "Elképesztő magyar kézilabdasiker: elődöntőbe jutott a magyar válogatott",
+          "title": "Alice Weidelék tarolnak, a tavaly februári választások óta szinte megfordultak az erőviszonyok Németországban",
+          "url": "https://magyarnemzet.hu/kulfold/2026/12/alice-weidelek-tarolnak?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+          "published": "2026-12-15T18:09:42+00:00",
+          "description": "Az AfD egy hét alatt ötről tíz százalékpontra növelte előnyét a CDU/CSU szövetséggel szemben Németországban.",
+          "image": "https://cdn.magyarnemzet.hu/2026/12/yxwcDgnCY6oQX-eDvmf_rUTdg26aw9Sg6qRW9yOFMCk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMTUvNzg4Nzc2MzVkNWJlNjc4ZTE3NTAwYTk4YTQzOWJjZjdkY2NhNDZlN2YyZTg5Yzg1MjYyMWM5OWNjOWJiN2UxNA.jpg",
+          "category": "alapértelmezett",
+          "author": null
+        },
+        {
+          "title": "Elképesztő kézilabdasiker: elődöntőbe jutott a magyar válogatott",
           "url": "https://magyarnemzet.hu/sport/2026/12/dania-montenegro-noi-kezilabda-eb-magyarorszag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
           "published": "2026-12-15T18:03:20+00:00",
           "description": "Dánia legyőzte Montenegrót, ezzel eldőlt, hogy Vlagyimir Golovin csapata pénteken a legjobb négy között folytathatja az Eb-t.",
@@ -707,15 +942,6 @@
           "image": "https://cdn.magyarnemzet.hu/2026/10/JQBPxbPYfVOAoD8VJN-otrz3EquMg0lfxgMw8IQ0CnA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTAvMzEvYmY3MmMyNDc5ZTViYmM5ZDJhZDM4YWZhMmRjY2M5YmZiZDRiZTJiMDU5MzM2NTA2NGU5MTNhYWU0MmI1Zjc3Yw.jpg",
           "category": "gazdaság",
           "author": null
-        },
-        {
-          "title": "Új dallal jelentkezett a híres magyar rockzenekar: ez lesz a következő nagylemezük előfutára",
-          "url": "https://magyarnemzet.hu/kultura/2026/12/mobilmania-rockzenekar-uj-dal-uj-album?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-          "published": "2026-12-15T10:52:17+00:00",
-          "description": "A Fonogram-díjas együttes egy különleges koncertre is készül karácsony után.",
-          "image": "https://cdn.magyarnemzet.hu/2026/12/nh-FN4yybqLZdc8yvhM2Y3DjlLM0eYspQmgeO2IHvh0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMTUvYjg3NjhmZjIzMjQzOTI0ODEzMjcwZGI1ZTNlYmY2MzQ4YzUyOTUxZDE0YTVlNDBjMDkxNWY1NDBjNmMxMjA5ZQ.jpg",
-          "category": "kultúra",
-          "author": null
         }
       ]
     },
@@ -738,6 +964,24 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Feltámadtak a dánok, Eb-elődöntős a magyar kéziválogatott",
+          "url": "https://24.hu/sport/2026/12/15/noi-kezi-eb-dania-montenegro-magyarorszag-elodontos/",
+          "published": "2026-12-15T19:03:00+01:00",
+          "description": "A norvégok elleni meccstől függetlenül a legjobb négyben van a magyar női kézilabda-válogatott az Európa-bajnokságon.",
+          "image": "https://s.24.hu/app/uploads/2026/12/afp__20261215__20261215-182821-l-2__v1__highres__romaniawomenseuropeanhandballchampi-e1797357057574-320x180.jpg",
+          "category": "Sport",
+          "author": "24.hu"
+        },
+        {
+          "title": "Kácsor Zsolt: (Keser)édes bosszú",
+          "url": "https://24.hu/belfold/2026/12/15/kacsor-zsolt-keseredes-bosszu/",
+          "published": "2026-12-15T19:00:00+01:00",
+          "description": "Nekem is megvan a saját kívánságlistám, s újabban már szégyenkezem miatta, mert a bosszúvezérelt gondolkodás nem fér össze azzal, amit magamról gondolok.",
+          "image": "https://s.24.hu/app/uploads/2026/12/central-1109064443_kiemelt-320x180.jpg",
+          "category": "Vélemény",
+          "author": "Kácsor Zsolt"
+        },
         {
           "title": "Nincs elég pénze, ezért jövőre leépítésekbe kezd Józsefváros: az egyik önkormányzati cégtől a dolgozók 35 százalékát elküldik",
           "url": "https://24.hu/belfold/2026/12/15/jozsefvaros-onkormanyzat-leepites-2027/",
@@ -944,24 +1188,6 @@
           "image": "https://s.24.hu/app/uploads/2026/12/central-0988796634-e1797341467849-320x180.jpg",
           "category": "Nagyvilág",
           "author": "Ősze András"
-        },
-        {
-          "title": "Feljelentést tett Hegedűs Zsolt: Porschéra, Pesty Lászlónak és Huth Gergelyéknek is jutott a vérszállításra adott 200 millió forintos támogatásból",
-          "url": "https://24.hu/belfold/2026/12/15/porschet-is-elszamolt-korabban-a-magyar-mentoszolgalat-alapitvany-a-verszallitasra-kapott-tamogatasbol/",
-          "published": "2026-12-15T14:15:00+01:00",
-          "description": "A Porsche mellett Pesty László cégéhez és egy Huth Gergely résztulajdonában álló céghez is jutott a pénzből.",
-          "image": "https://s.24.hu/app/uploads/2026/12/4fff333b-8fac-4587-8509-a5888b1c1971-e1797342399693-320x180.jpg",
-          "category": "Belföld",
-          "author": "Kovács Barna"
-        },
-        {
-          "title": "„Totális szégyen” – Rooney többeket, köztük a csapatkapitányt is kihajítaná a Manchester Unitedből",
-          "url": "https://24.hu/sport/foci/2026/12/15/totalis-szegyen-rooney-tobbeket-koztuk-a-csapatkapitanyt-is-kihajitana-a-manchester-unitedbol/",
-          "published": "2026-12-15T14:06:00+01:00",
-          "description": "A klubikon szerint többeknek nincs már keresnivalójuk a csapatban.",
-          "image": "https://s.24.hu/app/uploads/2026/12/wayne-rooney-afp__20261103__fletcher-manchest261103_nprfg-320x180.jpg",
-          "category": "Foci",
-          "author": "24.hu"
         }
       ]
     },
