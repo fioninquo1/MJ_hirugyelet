@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T09:41:04.446297+00:00",
+  "scraped_at": "2026-12-16T09:45:42.887659+00:00",
   "portals": [
     {
       "id": "telex",
@@ -719,6 +719,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Bóka János: Magyar Péterék politikai gyámság alá helyezik Magyarországot",
+          "url": "https://magyarnemzet.hu/belfold/2026/12/boka-janos-magyar-peterek-politikai-gyamsag-ala-helyezik-magyarorszagot?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+          "published": "2026-12-16T09:43:49+00:00",
+          "description": "A Fidesz frakcióvezetője a migráció és a gyermekvédelem ügyében is válaszokat vár a miniszterelnöktől.",
+          "image": "https://cdn.magyarnemzet.hu/2026/12/K4z8D64lITYZSdVrUEzHqaoL7czB3BNyAzLruyDzGGA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMDQvZWQ3YzM5OWNjNWJjNzFjNzg5OGEzYjA0MzhhODlmNjY5YjA3NzNlNGQ2YTI5ODA0ZDQ0MWM0YzcwMWI2ZWUxNA.jpg",
+          "category": "belföld",
+          "author": null
+        },
+        {
           "title": "Magyarország sokat veszíthet a NOB drámai bejelentése után, Madaras Norbert riadót fújt",
           "url": "https://magyarnemzet.hu/sport/2026/12/madaras-norbert-vizilabda-olimpia-jovo-nob-bejelentes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
           "published": "2026-12-16T09:39:49+00:00",
@@ -933,15 +942,6 @@
           "image": "https://cdn.magyarnemzet.hu/2026/12/17soJ0LVmCthZzdUzAJQoTGwjW9KFKsCngczyP9kvvg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMTUvN2MzM2ViY2ViNDQ2ZjlkMTllZjQ4MDk2MTEzYmU3NmQ2YmFjYzAzNjNlYWJiNGRiMDQwZjNlYTUyZmZmYjMzMA.jpg",
           "category": "alapértelmezett",
           "author": null
-        },
-        {
-          "title": "Gyürk Andrástól szombaton vesznek végső búcsút",
-          "url": "https://magyarnemzet.hu/belfold/2026/12/gyurk-andrastol-szombaton-vesznek-vegso-bucsut?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-          "published": "2026-12-15T18:43:32+00:00",
-          "description": "December 19-én Szentendrén temetik a Fidesz tragikus hirtelenséggel elhunyt európai parlamenti képviselőjét.",
-          "image": "https://cdn.magyarnemzet.hu/2026/12/gQg4fPvzEmRysuICbClQ6jErTLYfCwhzV2t5rnkbKEk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjYvMTIvMTUvMGNjYTViYWE0YjBmZjNhNGYwZGMzNGZjNzAyYmIxYmIyOThhMDQ2Mjk5NzlkM2I4MGZlZjQ3MmNkZmI5YjIxNA.jpg",
-          "category": "belföld",
-          "author": null
         }
       ]
     },
@@ -951,7 +951,7 @@
       "url": "https://mandiner.hu",
       "color": "#c46a2f",
       "status": "error",
-      "error": "TimeoutError: ",
+      "error": "ClientResponseError: 404, message='Not Found', url='https://mandiner.hu/rss'",
       "article_count": 0,
       "articles": []
     },
@@ -964,6 +964,15 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Mosómedve marcangolt halálra egy csecsemőt egy floridai magánbölcsődében",
+          "url": "https://24.hu/kulfold/2026/12/16/mosomedve-marcangolt-halalra-csecsemot-florida/",
+          "published": "2026-12-16T10:37:00+01:00",
+          "description": "A vizsgálat szerint a csecsemőt hosszabb időre egyedül hagyták az állattal, amely egyébként szabadon csavaroghatott az intézményben.",
+          "image": "https://s.24.hu/app/uploads/2026/12/mosomedve-e1797413811385-320x180.jpg",
+          "category": "Nagyvilág",
+          "author": "Török László"
+        },
         {
           "title": "Bedrogozva rohant fékezés nélkül egy buszba a 23 éves sofőr Győrben: két utasa meghalt",
           "url": "https://24.hu/belfold/2026/12/16/gyor-frontalis-baleset-ketten-meghaltak/",
@@ -1091,13 +1100,13 @@
           "author": "Csontos Kata"
         },
         {
-          "title": "„Itt az ideje, hogy mindenki összefogjon” – Madaras Norbert egységes fellépésre buzdít a vízilabda megmentése miatt",
-          "url": "https://24.hu/sport/2026/12/16/madaras-norbert-vizilabda-brsibane-2032/",
-          "published": "2026-12-16T08:19:00+01:00",
-          "description": "Jelenleg nem biztosított a helye a vízilabdának a 2032-es olimpia programjában.",
-          "image": "https://s.24.hu/app/uploads/2026/12/madaras-norbert-dlape20260626029-320x180.jpg",
-          "category": "Sport",
-          "author": "24.hu"
+          "title": "Magyar Péter: Orbán Viktor páncélszekrényében valószínűleg mindenkiről volt valamilyen anyag",
+          "url": "https://24.hu/belfold/2026/12/16/magyar-peter-orban-viktor-pancelszekreny/",
+          "published": "2026-12-16T08:17:00+01:00",
+          "description": "Szerinte a társadalmi megbékéléshez szükséges, hogy azok, akiknek van felelősségük az ország kirablásában, elnézést kérnek és vállalják a felelősséget.",
+          "image": "https://s.24.hu/app/uploads/2026/12/mp_hvg_central-1153956691-e1797405392415-320x180.jpg",
+          "category": "Belföld",
+          "author": "Török László"
         },
         {
           "title": "Direkt36: a választási vereség után olyan média építésébe kezdett a Fidesz, amit a tiszások is olvasnak",
@@ -1179,15 +1188,6 @@
           "image": "https://24.hu/app/uploads/sites/11/2026/12/dickdaniels-e1782126904545-320x180.jpg",
           "category": "Virágzó vidékünk",
           "author": "Sokszínű Vidék"
-        },
-        {
-          "title": "Magyar Péter: Orbán Viktor páncélszekrényében valószínűleg mindenkiről volt valamilyen anyag",
-          "url": "https://24.hu/belfold/2026/12/16/magyar-peter-orban-viktor-pancelszekreny/",
-          "published": "2026-12-16T08:17:00+01:00",
-          "description": "Szerinte a társadalmi megbékéléshez szükséges, hogy azok, akiknek van felelősségük az ország kirablásában, elnézést kérnek és vállalják a felelősséget.",
-          "image": "https://s.24.hu/app/uploads/2026/12/mp_hvg_central-1153956691-e1797405392415-320x180.jpg",
-          "category": "Belföld",
-          "author": "Török László"
         }
       ]
     },
@@ -1301,6 +1301,15 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Engedélyezte az EU a Tesla vezetéstámogató technológiáját",
+          "url": "https://hvg.hu/eurologus/20261216_tesla-vezetestamogato-technologia-europai-bizottsag",
+          "published": "2026-12-16T09:42:10+00:00",
+          "description": "Az uniós tagállamok december 15-én Brüsszelben támogatták a Tesla vezetéstámogató rendszerének egész Európai Unióra kiterjedő engedélyezését. A technológia képes átvenni az autó kormányzását, gyorsítását és fékezését, de a sofőrnek továbbra is folyamatosan figyelnie kell. A döntés jelentős piaci ...",
+          "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/eecb1d4f-748d-44ea-bd2c-ff9940b841db.png",
+          "category": "EUrologus",
+          "author": "szerzo@hvg.hu (EUrologus)"
+        },
         {
           "title": "Háziállatként tartott mosómedve marcangolt halálra egy csecsemőt Floridában",
           "url": "https://hvg.hu/elet/20261216_haziallatkent-tartott-mosomedve-marcangolt-halalra-egy-csecsemot-floridaban",
@@ -1516,15 +1525,6 @@
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8f768854-6e20-4d52-bd3a-209c6af14885.jpg",
           "category": "hvg360",
           "author": "szerzo@hvg.hu (HVG)"
-        },
-        {
-          "title": "680 lóerővel és kamu 6 hengeres hanggal támad a legújabb villanyos Mercedes-AMG",
-          "url": "https://hvg.hu/cegauto/20261216_680-loero-kamu-6-hengeres-hang-legujabb-villanyos-mercedes-amg-glc-53",
-          "published": "2026-12-16T06:21:00+00:00",
-          "description": "A teljesen elektromos Mercedes-AMG GLC 53 alig több mint 3 másodperc alatt lő ki 0-ról 100 km/h-ra.",
-          "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/0dda7a09-3b88-459c-91ce-c162c8eaca7e.jpg",
-          "category": "Autó",
-          "author": "szerzo@hvg.hu (HVG)"
         }
       ]
     },
@@ -1638,7 +1638,7 @@
           "author": null
         },
         {
-          "title": "Magyar Péter napirend előtti felszólalásával indult az Országgyűlés rendkívüli ülése – élőben az Origón!",
+          "title": "Rétvári Bence Magyar Péternek: Ön sok tekintetben halad Gyurcsány Ferenc nyomdokain – a parlament ülése élőben az Origón!",
           "url": "https://www.origo.hu/belpol/2026/12/orszaggyules-rendkivuli-ules-koltsegvetes-elo",
           "published": "2026-12-16T08:07:05+00:00",
           "description": null,
