@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-16T05:50:41.925132+00:00",
+  "scraped_at": "2026-12-16T05:55:34.637498+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Uniós díjat kapott a Nemzetközi Büntetőbíróság, amelyből az előző kormány megpróbált kilépni",
+          "url": "https://telex.hu/kulfold/2026/12/16/eu-europai-parlament-szaharov-dij-atadas",
+          "published": "2026-12-16T05:31:53+00:00",
+          "description": "A díjat átvevő testületből védelmet és segítséget kértek Donald Trump szankciói miatt.",
+          "image": "https://assets.telex.hu/images/20261216/1797398994-temp-fs4ap67vh3uacnkndpk_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Márton Balázs"
+        },
+        {
+          "title": "Schadl a házi őrizetet elhagyva, Völner hosszú hallgatását megtörve szólal meg ma a parlamentben",
+          "url": "https://telex.hu/belfold/2026/12/16/schadl-gyorgy-volner-pal-meghallgatas-vegrehajtasi-vizsgalobizottsag",
+          "published": "2026-12-16T05:16:33+00:00",
+          "description": "A legendás korrupciós ügy két névadó főszereplőjét hallgatja meg ma a parlament végrehajtási vizsgálóbizottsága, összeszedtük, miről kérdezhetik őket.",
+          "image": "https://assets.telex.hu/images/20261214/1797240300-temp-2hp3i3ais53u8jmnomm_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Pesty László is reagált a mentőalapítvány Porsche vásárlására, bocsánatkérést vár Hegedűs Zsolttól",
+          "url": "https://telex.hu/belfold/2026/12/16/pesty-laszlo-hegedus-zsolt-takacs-peter-huth-gergely-porsche-verlovagok",
+          "published": "2026-12-16T05:01:46+00:00",
+          "description": "„Legyenek szívesek, ne öntsék ki a gyereket a fürdővízzel együtt”, írta a dokumentumfilmes.",
+          "image": "https://assets.telex.hu/images/20261216/1797396558-temp-30vpvssdqr2tdnbaaaj_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Barnóczki Brigitta"
+        },
+        {
+          "title": "Egy katona találta ki a módszert, amitől nyugodt lesz a főzés – még karácsonykor is",
+          "url": "https://telex.hu/eszkombajn/2026/12/16/a-katonasagbol-szarmazo-modszer-amitol-nyugodt-lesz-a-fozes",
+          "published": "2026-12-16T04:23:27+00:00",
+          "description": "Auguste Escoffier a katonaságnál kezdte a karrierjét, ezért a konyhákat is úgy szervezte át, hogy rend, fegyelem, hierarchia és ami a legfontosabb: haditerv legyen. De mit hasznosíthatunk ebből a karácsonyi főzésekkor?",
+          "image": "https://assets.telex.hu/images/20261215/1797347781-temp-3q1ngvrk1oht2epkbgj_cimlap-normal.jpg",
+          "category": "Észkombájn",
+          "author": "Ács Bori"
+        },
+        {
+          "title": "Wáberer György: Elégedett akkor leszek, ha a maffia fel lesz számolva",
+          "url": "https://telex.hu/g7/vallalat/2026/12/16/waberer-gyorgy-interju-kormanyvaltas-szerepvallalas-vagyonado-maganegeszsegugy",
+          "published": "2026-12-16T03:50:04+00:00",
+          "description": "Sokakat meglepett a korábban csak az üzleti életben mozgó Wáberer György, amikor a választás előtt kiállt a Tisza Párt mellett. Az új kormány megalakulása után viszont már nem nyilvánult meg közéleti kérdésekben, és az államhoz kötődő pozíciói is megszűntek. Megkérdeztük tőle, hogy miért.",
+          "image": "https://assets.telex.hu/images/20261215/1797335315-temp-82hhu8ie55ej5bjjhek_cimlap-normal.jpg",
+          "category": "Vállalat",
+          "author": "Váczi István"
+        },
+        {
+          "title": "Drónberepülésről szóló jelzést kaptak a telefonjaikra több erdélyi megye lakói",
+          "url": "https://telex.hu/kulfold/2026/12/15/dronbehatolas-figyelmeztetes-erdelyi-megyek",
+          "published": "2026-12-15T22:54:37+00:00",
+          "description": "A figyelmeztetésben arra kérték az embereket, hogy ha lehet, menjenek óvóhelyre. Később kiderült, hogy meteorológiai ballonnak látszó tárgyakról volt szó.",
+          "image": "https://assets.telex.hu/images/20261215/1797375250-temp-eo4mqqu288pr3jgfjjn_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Előkerült egy nyilatkozat, amely szerint Magyar Márton két és fél millió forintot adott kölcsön Bangó Sándornak",
+          "url": "https://telex.hu/belfold/2026/12/15/bango-sandor-magyar-marton-kolcson",
+          "published": "2026-12-15T22:29:50+00:00",
+          "description": "Volt ügyvédje megerősítette, hogy Bangó pénzt kérhetett kölcsön a miniszterelnök testvérétől, mert Máltára akart utazni, de nem fért hozzá a neki gyűjtött pénzadományokhoz.",
+          "image": "https://assets.telex.hu/images/20261215/1797370661-temp-musphorkp15o2allegg_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Kikapott a norvégoktól, de csoportmásodikként Eb-elődöntős a magyar női kéziválogatott",
+          "url": "https://telex.hu/sport/2026/12/15/kezilabda-europa-bajnoksag-magyar-valogatott-norveg-csapat",
+          "published": "2026-12-15T21:37:18+00:00",
+          "description": "Harminc perccel a meccskezdés előtt lehetséges drónbehatolásról érkezett riasztás a telefonokra, de aztán a hatóságok a találkozó elején lezárták a riasztást.",
+          "image": "https://assets.telex.hu/images/20261215/1797370622-temp-njvu2jpjtspfbhpjlpm_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Iván-Nagy Szilvia"
+        },
+        {
+          "title": "Milorad Dodik fia, Igor Dodik lett a boszniai Szerb Köztársaság miniszterelnöke",
+          "url": "https://telex.hu/kulfold/2026/12/15/milorad-dodik-fia-igor-dodik-lett-a-boszniai-szerb-koztarsasag-miniszterelnoke",
+          "published": "2026-12-15T21:06:21+00:00",
+          "description": "Igor Dodik kormányprogramjának ismertetésekor egyértelművé tette, hogy folytatni kívánja apja politikáját.",
+          "image": "https://assets.telex.hu/images/20261215/1797368730-temp-998db5ee2jd89kodpfa_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Iván-Nagy Szilvia"
+        },
+        {
+          "title": "Az azbesztes utak lefedése után egy mérést kér a minisztérium az azbesztpályázaton induló önkormányzatoktól",
+          "url": "https://telex.hu/belfold/2026/12/15/palyazat-azbeszt-rendeletmodositas",
+          "published": "2026-12-15T20:52:03+00:00",
+          "description": "Változtattak a rendelet szövegén, korábban azt kérték, hogy a fenntartási időszak végéig háromhavonta készítsenek jelentést az akkreditált szervetlen szállórost vizsgálatok eredményeiről.",
+          "image": "https://assets.telex.hu/images/20261215/1797367887-temp-0lqof9rec18u1adhopb_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Iván-Nagy Szilvia"
+        },
+        {
+          "title": "Trump teret adott Putyinnak, aki letagadta az inváziót, az európai vezetőket pedig már nem hallgatta meg",
+          "url": "https://telex.hu/kulfold/2026/12/15/g20-miami-putyin-beszed-orosz-ukran-haboru-europai-unio-macron-merz-meloni",
+          "published": "2026-12-15T20:39:55+00:00",
+          "description": "Az orosz elnök videón jelentkezett be a Miami melletti G20-csúcsra, majd a beszéde végén kilépett, pedig utána jöttek a kemény bírálatok. Putyin ukrajnai háborúja mellett a legtöbb kritika a házigazda Trump vámjait érte, ami önmagában mutatja az amerikai elnök gyengülését a félidős választás után.",
+          "image": "https://assets.telex.hu/images/20261215/1797347445-temp-7rc6vs0pege4fggnbkd_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "Putyin hosszas töprengés után elárulta, szerénységből blokkolt le az élő műsorban, mert ott mégsem akarta elmondani, hogy ő valójában a himnusz társszerzője",
+          "url": "https://telex.hu/zacc/2026/12/15/putyin-orosz-himnusz-tarsszerzonek-mondja-magat",
+          "published": "2026-12-15T20:37:03+00:00",
+          "description": "A néppel való párbeszéd éves tévés műsorának végén Putyin megakadt, amikor a himnuszt idézte volna, most az ott kissé zavarba ejtő lebénulásra váratlan magyarázattal állt elő.",
+          "image": "https://assets.telex.hu/images/20261215/1797366746-temp-nt70nspb0sat9bjggnd_cimlap-normal.jpg",
+          "category": "Zacc",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "Közölte a NOB a 2032-es olimpiai számok tervezetét, a vízilabdának és az öttusának sincs biztos helye",
+          "url": "https://telex.hu/sport/2026/12/15/nemzetkozi-olimpiai-bizottsag-2028-versenyszamok",
+          "published": "2026-12-15T19:34:40+00:00",
+          "description": "Az olimpiák történetében a magyarok öttusában és a vízilabdázóknál is a legeredményesebbnek számítanak.",
+          "image": "https://assets.telex.hu/images/20261215/1797363104-temp-6c5ln1g1hheuaeccgph_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Amerika legrosszabb lánya kendőzetlen őszinteségének köszönheti a berobbanását",
+          "url": "https://telex.hu/after/2026/12/15/slayyyter-enekesno-portre-worst-girl-in-america",
+          "published": "2026-12-15T19:22:27+00:00",
+          "description": "Slayyyter látszólag szinte egyik napról a másikra futott be egy olyan lemezzel, amit az utolsó anyagának szánt. Ezen az albumon azt az oldalát is megmutatta dalaiban, amit addig szégyellt, végül ez vezetett a Grammy-jelölésekhez és a több milliós lejátszásokhoz.",
+          "image": "https://assets.telex.hu/images/20261212/1797063258-temp-16npvaneuma23pllifp_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Bányász Dorka"
+        },
+        {
+          "title": "A NAIH figyelmeztette a Lechner Tudásközpontot, hogy ne adja át a teljes ingatlannyilvántartást a NAV-nak",
+          "url": "https://telex.hu/belfold/2026/12/15/naih-lechner-tudaskozpont",
+          "published": "2026-12-15T19:07:57+00:00",
+          "description": "A politikusok vagyonosodásáról szóló törvény szerint az egész adatbázist át kell adni, a NAIH szerint ez jogsértő.",
+          "image": "https://assets.telex.hu/images/20261215/1797361575-temp-a2kdlsig5lqc5kimjel_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Trump a mesterséges intelligencia szigorúbb szabályozásáról tárgyalna Hszi Csin-pinggel",
+          "url": "https://telex.hu/kulfold/2026/12/15/trump-a-mesterseges-intelligencia-szigorubb-szabalyozasarol-targyalna-hszi-csin-pinggel",
+          "published": "2026-12-15T18:21:45+00:00",
+          "description": "Az amerikai elnök eddig ellenezte a szigorítást, az Egyesült Államok technológiai előnyét féltve.",
+          "image": "https://assets.telex.hu/images/20261215/1797358858-temp-h6jobupdt59hbeimmeh_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "A Waberer's visszafizeti a Magyar Fejlesztési Banktól a választások előtt kölcsönkapott pénzt",
+          "url": "https://telex.hu/gazdasag/2026/12/15/waberer-s-magyar-fejlesztesi-bank",
+          "published": "2026-12-15T18:20:18+00:00",
+          "description": "Kapitány István korábban feljelentést tett 100 millió eurós kötvényjegyzés ügyében.",
+          "image": "https://assets.telex.hu/images/20261215/1797358781-temp-jaak5dqo2gnu2gaedoi_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Dánia megverte Montenegrót, és Eb-elődöntőbe juttatta a magyar női kéziválogatottat",
+          "url": "https://telex.hu/sport/2026/12/15/dania-montenegro-magyar-tovabbjutas",
+          "published": "2026-12-15T18:05:27+00:00",
+          "description": "A norvégok ellen már tét nélküli meccsen játszanak Klujber Katrinék, mert már mindkét csapat továbbjutott.",
+          "image": "https://assets.telex.hu/images/20261215/1797357242-temp-30raj7tnuu6qadhlkdn_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "A rendezvényszervezők szerint a Lounge Event Kft. alvállalkozóinak már a negyedét kifizették",
+          "url": "https://telex.hu/gazdasag/2026/12/15/a-rendezvenyszervezok-szerint-a-lounge-event-kft-alvallalkozoinak-mar-a-negyedet-kifizettek",
+          "published": "2026-12-15T17:57:09+00:00",
+          "description": "A további teljesítések ellenőrzése és a kifizetések folyamatosan zajlanak.",
+          "image": "https://assets.telex.hu/images/20261215/1797357362-temp-osm6n7d44hn2elahkli_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Újra van magyar üveggyapotgyár, és ez az ukrajnai újjáépítést is segítheti",
+          "url": "https://telex.hu/gazdasag/2026/12/15/uveggyapotgyar-ukrajna-masterplast-szerencs-ujjaepites",
+          "published": "2026-12-15T17:43:09+00:00",
+          "description": "A szerencsi Pimco egyik célja, hogy üveggyapotgyártásával beszálljon az ukrajnai újjáépítésbe – a nagy kérdés az, hogy egy magyar gyárnak lehet-e esélye részt vennie a munkákban.",
+          "image": "https://assets.telex.hu/images/20261204/1796375147-temp-vuhog4h33ehb9nmimak_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Brückner Gergely"
+        },
+        {
+          "title": "Az egész európai hadiipar megérzi a szerbiai gyár felrobbanását",
+          "url": "https://telex.hu/kulfold/2026/12/15/szerbia-vegyigyar-robbanas-baric-europai-fegyvergyartas-oroszorszag-ukrajna",
+          "published": "2026-12-15T17:42:57+00:00",
+          "description": "14 halálos áldozatot és 1800 sérültet követelt a szombati robbanás, a pusztítás mértékéhez hozzájárult, hogy ilyen veszélyes üzemhez ritkán laknak ennyire közel. A robbanás okát egyelőre nem tudni, a szerb vezetés óva int a találgatásoktól, de nem zárja ki a szabotázst. Többen azt is felidézték, ...",
+          "image": "https://assets.telex.hu/images/20261215/1797333940-temp-brofk4q2a2ujegldoai_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "2028-ban kezdődhet a Kiskunfélegyháza és Szeged közötti vasútvonal felújítása",
+          "url": "https://telex.hu/belfold/2026/12/15/kiskunfelegyhaza-szeged-59-kilometer-vasut-szegedi-fovonal",
+          "published": "2026-12-15T17:30:54+00:00",
+          "description": "Eredményes volt a kivitelezési közbeszerzés. Mészáros Lőrincéket kizárták, de amúgy is lényegesen magasabb összegű ajánlatot tettek a nyertesnél.",
+          "image": "https://assets.telex.hu/images/20261215/1797355747-temp-qvchevkqsq2f3mfbicd_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Kilenc lakás lakhatatlanná vált, miután robbanás történt egy újpesti társasházban",
+          "url": "https://telex.hu/belfold/2026/12/15/ujpest-lakas-robbanas-tuzoltok-kilenc-lakas-lakhatatlan",
+          "published": "2026-12-15T17:09:02+00:00",
+          "description": "Huszonkét személyt kellett máshol elhelyezni.",
+          "image": "https://assets.telex.hu/images/20261215/1797354145-temp-2bvtrvp0hds8aoagckn_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Lackfi János: Egyikünk sem mentes az alantas indulatoktól",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/15/lackfi-janos-nyary-krisztian-bukso-eros-idezetek",
+          "published": "2026-12-15T17:03:03+00:00",
+          "description": "A Buksó legutóbbi adásában Lackfi János író, költő és műfordító volt Nyáry Krisztián vendége. Íme a beszélgetés legfontosabb gondolatai.",
+          "image": "https://assets.telex.hu/images/20261215/1797330696-temp-n7rtcpgcf9kqbooldfp_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Regényi Eszter"
+        },
+        {
+          "title": "Lackfi János: Az írónak kutya kötelessége hazudni, de igazat kell hazudnia",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/15/bukso-lackfi-janos-kolto-nyary-krisztian-irodalom",
+          "published": "2026-12-15T17:02:53+00:00",
+          "description": "„Minden írás krimi, és az olvasó a nyomozó” – mondta a Buksó legújabb adásában a márciusban Kossuth-díjjal kitüntetett Lackfi János, akit Nyáry Krisztián a legújabb kötetéről és a Kossuth-díj után kapott kritikákról is kérdezett.",
+          "image": "https://assets.telex.hu/images/20261215/1797332683-temp-opml0dnph6t0bgdkcie_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Nyáry Krisztián"
+        }
+      ]
     },
     {
       "id": "444",
@@ -739,6 +965,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Zelenszkij hajlandó lemondani, ha Putyin véget vet a háborúnak",
+          "url": "https://24.hu/kulfold/2026/12/16/zelenszkij-putyin-trump-g20/",
+          "published": "2026-12-16T06:45:00+01:00",
+          "description": "Zelenszkij szerint Trump arról győzködte, hogy utazzon Moszkvába tárgyalni Putyinnal.",
+          "image": "https://s.24.hu/app/uploads/2026/12/afp__20261125__ukrinform-jointnew261124_np2ai__v1__highres__jointnewsconferenceofukr-e1797399853632-320x180.jpg",
+          "category": "Nagyvilág",
+          "author": "Papp Atilla"
+        },
+        {
           "title": "13 ezer ajándékcsomagot gyűjtöttek karácsonyra a MosolyManók",
           "url": "https://24.hu/ajandek/2026/12/16/mosolymanok-karacsonyi-ajandekgyujtes/",
           "published": "2026-12-16T06:31:00+01:00",
@@ -883,13 +1118,13 @@
           "author": "24.hu"
         },
         {
-          "title": "Feltámadtak a dánok, Eb-elődöntős a magyar kéziválogatott",
-          "url": "https://24.hu/sport/2026/12/15/noi-kezi-eb-dania-montenegro-magyarorszag-elodontos/",
-          "published": "2026-12-15T19:03:00+01:00",
-          "description": "A norvégok elleni meccstől függetlenül a legjobb négyben van a magyar női kézilabda-válogatott az Európa-bajnokságon.",
-          "image": "https://s.24.hu/app/uploads/2026/12/afp__20261215__20261215-182821-l-2__v1__highres__romaniawomenseuropeanhandballchampi-e1797357057574-320x180.jpg",
-          "category": "Sport",
-          "author": "24.hu"
+          "title": "Kácsor Zsolt: (Keser)édes bosszú",
+          "url": "https://24.hu/belfold/2026/12/15/kacsor-zsolt-keseredes-bosszu/",
+          "published": "2026-12-15T19:00:00+01:00",
+          "description": "Nekem is megvan a saját kívánságlistám, s újabban már szégyenkezem miatta, mert a bosszúvezérelt gondolkodás nem fér össze azzal, amit magamról gondolok.",
+          "image": "https://s.24.hu/app/uploads/2026/12/central-1109064443_kiemelt-320x180.jpg",
+          "category": "Vélemény",
+          "author": "Kácsor Zsolt"
         },
         {
           "title": "Nincs elég pénze, ezért jövőre leépítésekbe kezd Józsefváros: az egyik önkormányzati cégtől a dolgozók 35 százalékát elküldik",
@@ -953,15 +1188,6 @@
           "image": "https://s.24.hu/app/uploads/2026/12/vlcsnap-2026-12-15-10h40m15s966-320x180.png",
           "category": "Tech",
           "author": "Szponzorált tartalom"
-        },
-        {
-          "title": "Telex: Nem kell agyonaggódnia magát Stofa Györgynek, amiért Moszkvában elfogták",
-          "url": "https://24.hu/belfold/2026/12/15/stofa-gyorgy-kiadatas-moszkva-magyarorszag/",
-          "published": "2026-12-15T17:26:00+01:00",
-          "description": "Kicsi arra az esély, hogy belátható időn belül kiadják Matolcsy Ádám barátját Magyarországnak. Akár évekig is elhúzódhat a kiadatás.",
-          "image": "https://s.24.hu/app/uploads/2026/12/images-2-1-320x182.jpg",
-          "category": "Belföld",
-          "author": "24.hu"
         }
       ]
     },
@@ -1322,6 +1548,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Begipszelt kézzel műtötte Magdolnát a fogorvosa, végül már az asszony élete is veszélybe került",
+          "url": "https://www.origo.hu/itthon/2026/12/fogorvos-orvosi-muhiba-dontes",
+          "published": "2026-12-16T06:50:00+01:00",
+          "description": "Súlyos hibát vétett a szakember, ami az asszony egészségébe, és majdnem az életébe is került.",
+          "image": "https://cdn.origo.hu/2026/12/IwPlolbGwuH_So0110HdXEAuZt9Bp5TByKfuvExdwkw/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNi9mMTI1MGFmZDc3OGY3ZTMzZTdkNWU5ZGRlMWJmNzIyYmRlM2QxMTcwNzhkY2VkNGU0NmIzZWM3ZWUzMzNiYzI1.webp",
+          "category": "műhibaper",
+          "author": null
+        },
+        {
           "title": "Amikor még a játékvasút volt a karácsony slágere: így ajándékoztunk a Kádár-korszakban – galéria",
           "url": "https://www.origo.hu/eletmod/2026/12/karacsonyi-ajandekok-retro-jatekok",
           "published": "2026-12-16T06:45:00+01:00",
@@ -1405,10 +1640,10 @@
         {
           "title": "Több mint 200 éve nem volt ilyen: szuperhold ragyogja be az eget szenteste",
           "url": "https://www.origo.hu/tudomany/2026/12/szuperhold-ragyogja-be-az-eget-szenteste",
-          "published": null,
-          "description": "Különleges égi jelenség teszi egyedivé az idei karácsonyt.",
-          "image": "https://cdn.origo.hu/2026/12/jdr1XhT5_MBM1esk7ZqZYkJH7m9uJmdTHMGU6wr0ZD0/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMC8wNS83YmRlZTZkMTM5OWZjZDk4MWRhMWZjZmIwMWM4ZjgzMzJjOTUyNDczNDIyZTcxNzhmMmVmNDI4ODhkZmY4YjU5.webp",
-          "category": "telihold",
+          "published": "2026-12-15T20:50:00+00:00",
+          "description": null,
+          "image": null,
+          "category": "Tudomany",
           "author": null
         },
         {
@@ -1535,15 +1770,6 @@
           "description": null,
           "image": null,
           "category": "Belpolitika",
-          "author": null
-        },
-        {
-          "title": "Tíz percig fuldoklott a kisfiú Kőbányán, miközben az édesanyja a barátnőjével beszélgetett",
-          "url": "https://www.origo.hu/itthon/2026/12/kobanya-strand-tragedia-birosag",
-          "published": "2026-12-15T18:50:00+00:00",
-          "description": null,
-          "image": null,
-          "category": "Itthon",
           "author": null
         }
       ]
