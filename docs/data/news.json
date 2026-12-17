@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T09:35:41.884155+00:00",
+  "scraped_at": "2026-12-17T09:40:56.412944+00:00",
   "portals": [
     {
       "id": "telex",
@@ -951,7 +951,7 @@
       "url": "https://mandiner.hu",
       "color": "#c46a2f",
       "status": "error",
-      "error": "ClientResponseError: 404, message='Not Found', url='https://mandiner.hu/rss'",
+      "error": "TimeoutError: ",
       "article_count": 0,
       "articles": []
     },
@@ -1302,6 +1302,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "A szülő is igazolhat 5 napot enyhe betegség esetén – átalakul az óvodai és iskolai hiányzások igazolásának rendszere",
+          "url": "https://hvg.hu/itthon/20261217_atalakul-az-ovodai-es-iskolai-hianyzasok-igazolasanak-rendszere",
+          "published": "2026-12-17T09:38:22+00:00",
+          "description": "Az új modellhez egy jelzőrendszer is kapcsolódik a jövőben, amely szokatlan, ismétlődő és gyakori hiányzásokat figyeli.",
+          "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/238c8dd5-9aaf-4b38-bce6-17c142dca757.jpg",
+          "category": "Itthon",
+          "author": "szerzo@hvg.hu (HVG)"
+        },
+        {
           "title": "Súlyos rollerbalesetet szenvedett a Dancing With the Stars táncosa, hónapok óta éber kómában fekszik",
           "url": "https://hvg.hu/elet/20261217_sulyos-rollerbalesetet-szenvedett-a-dancing-with-the-stars-tancosa-honapok-ota-eber-komaban-fekszik",
           "published": "2026-12-17T09:31:58+00:00",
@@ -1516,15 +1525,6 @@
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/68dd90e2-56a7-46c4-83d4-86fa85a349db.jpg",
           "category": "Autó",
           "author": "szerzo@hvg.hu (HVG)"
-        },
-        {
-          "title": "Az MTA szerint doktori eljárásban nem vizsgálható Koltay András közéleti vagy kormányzati tevékenysége",
-          "url": "https://hvg.hu/itthon/20261217_mta-doktori-eljaras-vizsgalat-koltay-andras-sajtoszabadsag",
-          "published": "2026-12-17T06:56:29+00:00",
-          "description": "Az Akadémia elismerte, hogy az NMHH és a Médiatanács volt elnökének súlyos felelőssége van a sajtószabadság meggyengülésében. Koltay András publikációs tevékenységének tudományetikai vizsgálatát Hammer Ferenc és Sükösd Miklós médiakutató kezdeményezte.",
-          "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1fd5b7f4-473e-4617-8868-413ff51f438d.jpg",
-          "category": "Itthon",
-          "author": "HVG (szerzo@hvg.hu (MTI))"
         }
       ]
     },
@@ -1547,6 +1547,15 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Orbán Viktor figyelmeztetett: a Tisza ukránbarát kormányt akart",
+          "url": "https://www.origo.hu/belpol/2026/12/orban-viktor-ukranbarat-kormany",
+          "published": "2026-12-17T10:39:00+01:00",
+          "description": "Az ukránok szekerét toljátok, ukránbarát kormányt akartok és el akarjátok vinni a magyarok pénzét Ukrajnába – mondta a volt kormányfő.",
+          "image": "https://cdn.origo.hu/2026/12/cvIkuzhysPofwk5GtN3RcbqAMAO-BVLBMxwr4yKGnu8/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8wMy8xNy83YWNiNmM1ZjFjMDY5NTc5YWM5NTNlMTgyZDA1MWE2NzBhNzhlMjI2NWM5MTU3N2ViYWNiYmJkYmY1MWVmODQ5.webp",
+          "category": "ukrajna",
+          "author": null
+        },
         {
           "title": "Változik az óvodai és iskolai hiányzások igazolásának rendszere, ennyit igazolhatnak a szülők",
           "url": "https://www.origo.hu/itthon/2026/12/iskola-ovoda-hianyzas-igazolas",
@@ -1631,10 +1640,10 @@
         {
           "title": "Magyarország és Szlovákia feloldotta az ukrán EU-csatlakozás blokkolását",
           "url": "https://www.origo.hu/kulpol/2026/12/magyarorszag-szlovakia-feloldotta-ukran-eu-csatlakozas-blokkolasat",
-          "published": "2026-12-17T09:44:00+01:00",
-          "description": "Újabb akadály hárult el Ukrajna uniós csatlakozási tárgyalásainak folytatása elől.",
-          "image": "https://cdn.origo.hu/2026/12/pE58cfjRl5kTwzfJhxvtw58swzjObPzE-YxoDwa2UKA/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNy80ZjQxMThkYzFkMGEyMzc2MWM1ZTc1YjJlNDFhYmRlOTNkZDBmODgxNjQwZDYzM2Y0OWEyNGFmNWFlYWZhZTkw.webp",
-          "category": "ukrajna",
+          "published": "2026-12-17T08:44:05+00:00",
+          "description": null,
+          "image": null,
+          "category": "Külpolitika",
           "author": null
         },
         {
@@ -1761,15 +1770,6 @@
           "description": null,
           "image": null,
           "category": "Itthon",
-          "author": null
-        },
-        {
-          "title": "Két ember halt meg a főúton, Vác és Verőce között történt súlyos baleset",
-          "url": "https://www.origo.hu/kek-hirek/2026/12/vac-es-veroce-kozott-ket-aldozat-baleset",
-          "published": "2026-12-17T06:07:13+00:00",
-          "description": null,
-          "image": null,
-          "category": "Kék hírek",
           "author": null
         }
       ]
