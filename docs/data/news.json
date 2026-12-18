@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-18T23:20:57.540101+00:00",
+  "scraped_at": "2026-12-18T23:25:39.041526+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Vizsgálni fogja a Bundesrat, hogy be lehet-e tiltani az AfD-t",
+          "url": "https://telex.hu/kulfold/2026/12/18/afd-nemetorszag-szelsojobboldal-betiltas-bundesrat",
+          "published": "2026-12-18T22:51:25+00:00",
+          "description": "Szász-Anhalt új, AfD-s vezetője szerint a döntés a demokrácia elleni támadásnak számít.",
+          "image": "https://assets.telex.hu/images/20261218/1797634107-temp-tsu1dr9ccfi92jkclok_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Csurgó Dénes"
+        },
+        {
+          "title": "Több mint 35 évre ítélték Luigi Mangionét, aki 2024-ben meggyilkolta egy egészségbiztosító cég vezetőjét",
+          "url": "https://telex.hu/kulfold/2026/12/18/luigi-mangione-brian-thompson-gyilkossag-birosagi-itelet",
+          "published": "2026-12-18T21:45:53+00:00",
+          "description": "Az ügyészség előzőleg életfogytiglani börtönbüntetést kért a vádlottra, védői maximum 25 évet tartottak elfogadhatónak.",
+          "image": "https://assets.telex.hu/images/20261218/1797613403-temp-vkbdi2erkrru7miodoh_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Több mint 100 magyar településen a Revolutnak kell majd bankautomatát telepítenie",
+          "url": "https://telex.hu/gazdasag/2026/12/18/mnb-revolut-atm-automata-keszpenz",
+          "published": "2026-12-18T21:22:49+00:00",
+          "description": "Csomádra, Karmacsra és Penészlekre is a Revolut magyarországi fióktelepe vihet majd automatát.",
+          "image": "https://assets.telex.hu/images/20261218/1797628941-temp-8te5ftukeooubpcnpji_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Csurgó Dénes"
+        },
+        {
+          "title": "Justin Timberlake a világ egyik legnagyobb popsztárja lett, de a gyerekkori traumái elől nem tudott elmenekülni",
+          "url": "https://telex.hu/after/2026/12/18/apple-tv-justin-timberlake-dokumentumfilm-kritika",
+          "published": "2026-12-18T21:11:33+00:00",
+          "description": "A Britney Spearsről, az apasági félelmeiről és egy évtizedekig titkolt gyerekkori traumájáról is beszél a róla készült, imázsépítő sorozatban. A személyes vallomásaiból az is kirajzolódik, miért hajszolta már egészen kisgyerekkorától a sikert, és miért nem volt elég, hogy milliók rajonganak érte.",
+          "image": "https://assets.telex.hu/images/20261214/1797261944-temp-msf03uvvdfh0cohbndg_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Dévai László"
+        },
+        {
+          "title": "Új vezetőt neveztek ki Magyarország belgrádi nagykövetségének élére",
+          "url": "https://telex.hu/belfold/2026/12/18/belgradi-nagykovetseg-pandur-jozsef-istvan-nagykovet-konkoly-norbert-ljubljana-guba-peter-gabor",
+          "published": "2026-12-18T20:46:12+00:00",
+          "description": "Az előző vezető ellen vizsgálat folyik, mivel rajta keresztül többek között Kapitány István lejáratását célzó anyagok érkezhettek Moszkvából Budapestre a választás előtt.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Hivatalosan is visszavette az állam az autópályákat Mészároséktól",
+          "url": "https://telex.hu/gazdasag/2026/12/18/magyar-peter-meszaros-lorinc-szijj-laszlo-autopalya-koncesszio",
+          "published": "2026-12-18T20:30:33+00:00",
+          "description": "„Már nem árad a Mészáros-csoport” – így jelentette be a lépést Facebook-bejegyzésében a Magyar Péter.",
+          "image": "https://assets.telex.hu/images/20261218/1797625801-temp-16ioku0ra4h74hceaap_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Csurgó Dénes"
+        },
+        {
+          "title": "Tiltott vágyak, kiszolgáltatott gyerekek",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/18/karin-smirnoff-cukorkigyo-kritika",
+          "published": "2026-12-18T19:30:22+00:00",
+          "description": "A legnagyobb tabut érinti Karin Smirnoff új könyve. Kritika.",
+          "image": "https://assets.telex.hu/images/20261215/1797345586-temp-ufoctstc9tjqcgiaaee_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Kolozsi Orsolya"
+        },
+        {
+          "title": "Meghalt Mészáros Márta filmrendező",
+          "url": "https://telex.hu/karakter/kultura/2026/12/18/meghalt-meszaros-marta-filmrendezo",
+          "published": "2026-12-18T19:24:28+00:00",
+          "description": "95 éves volt.",
+          "image": "https://assets.telex.hu/images/20261218/1797621497-temp-0kis554hsjet9ifmpoc_cimlap-normal.jpg",
+          "category": "Kultúra",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Trump házhoz ment a pofonért, ami nagyot csattant",
+          "url": "https://telex.hu/kulfold/2026/12/18/jeffrey-epstein-donald-trump-kongresszus-torveny-veto",
+          "published": "2026-12-18T18:59:22+00:00",
+          "description": "Az amerikai elnök politikailag és jogilag is nehezen érthető döntést hozott, amikor megvétózta az Epstein-iratok közzétételét megkövetelő újabb törvényt. A kongresszus szinte teljes demokrata és republikánus egyetértésben azonnal felülírta a vétóját. Ez rávilágított csökkenő hatalmára, és kelleme...",
+          "image": "https://assets.telex.hu/images/20261218/1797609990-temp-607ju2oifhfi0nfdomc_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Ignácz Péter"
+        },
+        {
+          "title": "Dróncsapás érhetett egy hajót a román partoknál, nincs nyoma a török kapitánynak",
+          "url": "https://telex.hu/kulfold/2026/12/18/fekete-tenger-romania-sulina-hajo-dron-talalat",
+          "published": "2026-12-18T18:27:37+00:00",
+          "description": "A hajó kigyulladt, a legénységet a román parti őrség partra vitte.",
+          "image": "https://assets.telex.hu/images/20261218/1797618080-temp-joumh91l7nq92alfpli_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "A németek tempója sok volt, nem jutott Eb-döntőbe a magyar női kéziválogatott",
+          "url": "https://telex.hu/sport/2026/12/18/noi-kezi-eb-elodonto-magyar-nemet",
+          "published": "2026-12-18T18:18:00+00:00",
+          "description": "12-12 után Németország ritmust váltott, előbb három, majd hét góllal lépett el, és erre nem volt válasza a magyar csapatnak, Németország 29-25-re győzött. Vasárnap jön a bronzmérkőzés Norvégia ellen.",
+          "image": "https://assets.telex.hu/images/20261218/1797615721-temp-3n0a6ou52eiveknifli_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "CNN: Kubai beavatkozásról egyeztet az amerikai katonai vezetés",
+          "url": "https://telex.hu/kulfold/2026/12/18/kuba-amerikai-akcio-lehetosege-cnn-castro",
+          "published": "2026-12-18T18:00:46+00:00",
+          "description": "Egyelőre ha csak homályosan is, de egy különleges egységekkel végrehajtott akcióval, kvázi Venezuela 2.0-val számolnak.",
+          "image": "https://assets.telex.hu/images/20261218/1797616271-temp-rjdp980k03ojfngpcjh_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Nehogy már egy véreskezű diktátor szimpatikus hős legyen",
+          "url": "https://telex.hu/after/2026/12/18/dune-harmadik-resz-villeneuve-zendaya-pattinson-chalamet-kibeszelo",
+          "published": "2026-12-18T17:52:26+00:00",
+          "description": "Denis Villeneuve-nek lehet jobban menne egy Star Wars-film rendezése, ha ennyi karakterrel sem igazán tud mit kezdeni a Dűnében. A trilógia utolsó darabja tele van emlékezetes akciójelenettel, de mintha ezúttal a látvány mögött elveszett volna a tartalom.",
+          "image": "https://assets.telex.hu/images/20261217/1797506269-temp-osm93guq5gvbaakhpbf_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Bicsérdi-Fülöp Ádám"
+        },
+        {
+          "title": "Zárt kapus meccsel és bírsággal bünteti az MLSZ szurkolói miatt a Ferencvárost",
+          "url": "https://telex.hu/sport/2026/12/18/ferencvaros-kispest-mlsz-zart-kapus-meccs",
+          "published": "2026-12-18T17:23:19+00:00",
+          "description": "A zárt kapus büntetést 6 hónapra felfüggesztették.",
+          "image": "https://assets.telex.hu/images/20261218/1797614337-temp-fb6reda7sic0eahkndc_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Csurgó Dénes"
+        },
+        {
+          "title": "Jogerősen felmentették a kényszervallatás vádja alól a Till Tamás ügyében nyomozó rendőröket",
+          "url": "https://telex.hu/belfold/2026/12/18/jogerosen-felmentettek-a-kenyszervallatas-vadja-alol-a-till-tamas-ugyeben-nyomozo-rendoroket",
+          "published": "2026-12-18T17:20:38+00:00",
+          "description": "A bajai fiú meggyilkolásával megvádolt férfi azt állította, hogy fenyegetéssel, kényszerítéssel vették rá a bűncselekmény elkövetésének beismerésére.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Megszavazta a 20 milliárd forintos megszorítást a Fővárosi Közgyűlés",
+          "url": "https://telex.hu/belfold/2026/12/18/fovarosi-kozgyules-december-18-sporolas-koltsegvetes-karacsony-gergely-varoshaza",
+          "published": "2026-12-18T17:18:26+00:00",
+          "description": "A kormánnyal kötött megállapodás miatt hozták a döntést. A BKK és a BKV működésén spórolnak, megemelik az idősotthonok térítési díját és a közétkeztetés díját is.",
+          "image": "https://assets.telex.hu/images/20261218/1797608006-temp-u0s5cct7ohgo1ligead_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nádor András"
+        },
+        {
+          "title": "Balog Zoltán: Minden ember kegyelemre szorul, én is",
+          "url": "https://telex.hu/video/2026/12/18/balog-zoltan-meghallgatas-kegyelmi-ugy-vizsgalobizottsag",
+          "published": "2026-12-18T16:55:47+00:00",
+          "description": "„Ha azt a látszatot akarja kelteni, hogy nekem a szoros emberi, szakmai kapcsolaton túl, bármifajta más kapcsolatom volt Novák Katalinnal, azt mondja a szemembe” – a kegyelmi ügyet vizsgáló parlamenti bizottság meghallgatta Balog Zoltánt. Videós összefoglaló.",
+          "image": "https://assets.telex.hu/images/20261218/1797607960-temp-1prblhkas6rp0jkhjll_cimlap-normal.jpg",
+          "category": "Videó",
+          "author": "Strbka Anna"
+        },
+        {
+          "title": "Január 8-nál is tovább nyújtaná, a tengerre is kiterjesztené az orosz–ukrán tűzszünetet Zelenszkij",
+          "url": "https://telex.hu/kulfold/2026/12/18/zelenszkij-trump-karacsonyi-tuzszunet-orosz-ukran-haboru-fekete-tenger",
+          "published": "2026-12-18T16:55:37+00:00",
+          "description": "A katolikus és ortodox karácsonyra, valamint az újévre kötöttek fegyvernyugvást a felek.",
+          "image": "https://assets.telex.hu/images/20261218/1797612819-temp-mhcev1k8a5fsagcnjfb_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Egy nyomozás során megvizsgáltak egy Picasso-kiállítást, szinte minden műtárgy hamis volt",
+          "url": "https://telex.hu/kulfold/2026/12/18/picasso-kiallitas-hamis-muvek-franciaorszag",
+          "published": "2026-12-18T16:50:05+00:00",
+          "description": "A nemzetközi hálózattól több országban közel 6500 műalkotást foglaltak le, a fő gyanúsított öngyilkos lett.",
+          "image": "https://assets.telex.hu/images/20261218/1797612063-temp-mld2jh2i9cjeblnnmic_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Annyit habzsoltak rovarok és gombák a szekszárdi kilátóból, hogy el kellett bontani",
+          "url": "https://telex.hu/szepkilatas/2026/12/18/szekszard-bati-kereszt-kilato-bontasa",
+          "published": "2026-12-18T16:06:37+00:00",
+          "description": "Sokan az üzemeltető Gemenc Zrt.-t hibáztatják az állagromlásért, de a cég szerint nem az üzemeltető a hibás.",
+          "image": "https://assets.telex.hu/images/20261218/1797609882-temp-1oq4oaj0nfl31ciejea_cimlap-normal.jpg",
+          "category": "Szépkilátás",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "A SuperTV2-n mutatják be a 120 millió forint állami támogatásból is készült Curtis-dokumentumfilmet",
+          "url": "https://telex.hu/after/2026/12/18/curtis-dokumentumfilm-supertv2-bemutato-120-millio-allami-tamogatas",
+          "published": "2026-12-18T15:48:05+00:00",
+          "description": "Este 11 óra után.",
+          "image": "https://assets.telex.hu/images/20261218/1797608604-temp-6eddr00pbjum3pbjfbd_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Szántó-Nagy Bálint"
+        },
+        {
+          "title": "Hétmilliárdos kormányzati kölcsönt kap Miskolc, 4,5-et Dunaújváros",
+          "url": "https://telex.hu/belfold/2026/12/18/miskolc-kolcson-felugyelobiztos-diosgyori-acelmuvek-diosgyori-var-barlangfurdo",
+          "published": "2026-12-18T15:24:48+00:00",
+          "description": "Miskolcon alaposan átvizsgálják a leégett Barlangfürdő és a Diósgyőri vár rekonstrukciójának részleteit, illetve a Dunaújvárosi Vasmű helyzetét.",
+          "image": "https://assets.telex.hu/images/20261218/1797607203-temp-ruhrnghskr83aehbfnf_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Több pénz jut a Nagykörút felújítására, amit szélesebb járdákra és a fasorok helyreállítására költenek",
+          "url": "https://telex.hu/belfold/2026/12/18/nagykorut-felujitas-forras-10-milliard-forint-zoldfeluletek-jardak",
+          "published": "2026-12-18T14:58:00+00:00",
+          "description": "A körúti bringasztrádára korábban már sikeresen pályázott a főváros, ehhez jön most még 5,4 milliárd forint.",
+          "image": "https://assets.telex.hu/images/20261218/1797605397-temp-icrjqh93c6be6ocanbo_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Szántó-Nagy Bálint"
+        },
+        {
+          "title": "Róna Dániel: Magyar Péternek az oxigén a szavazat, a figyelem, a lájk",
+          "url": "https://telex.hu/belfold/2026/12/18/rona-daniel-21-kutatokozpont-tisza-fidesz-evvegi-elemzes",
+          "published": "2026-12-18T14:38:52+00:00",
+          "description": "Miért van Magyar nehezebb helyzetben a saját szavazóknál, mint Orbán? Milyen szerepe van a közvéleménynek Magyar Péter korlátozásában? A legfontosabb állítások Róna Dániel videós elemzéséből.",
+          "image": "https://assets.telex.hu/images/20261218/1797590084-temp-2jsmk4sj8kgg9gpoacg_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Háberman Dávid"
+        },
+        {
+          "title": "Megnyithatják az utat Putyinék az OTP oroszországi kivonulása előtt",
+          "url": "https://telex.hu/g7/vallalat/2026/12/18/otp-oroszorszag-szankciok-felvasarlas-leanyvallalat-luminor-raiffeisen",
+          "published": "2026-12-18T14:36:04+00:00",
+          "description": "Sajtóértesülések szerint a Kreml nyitott lett arra, hogy a külföldi bankok eladják az oroszországi vállalataikat. Az OTP korábban mérlegelte a kivonulást.",
+          "image": "https://assets.telex.hu/images/20261217/1797527732-temp-jqortflfllv02jjdaba_cimlap-normal.jpg",
+          "category": "Vállalat",
+          "author": "Szabó Milán"
+        }
+      ]
     },
     {
       "id": "444",
