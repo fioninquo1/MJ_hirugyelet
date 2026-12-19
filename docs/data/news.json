@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-19T12:40:46.717853+00:00",
+  "scraped_at": "2026-12-19T12:45:49.256132+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Magyar Péter katonai géppel utazik Koszovóba és Szarajevóba vasárnap",
+          "url": "https://telex.hu/kulfold/2026/12/19/magyar-peter-koszovoba-es-szarajevoba-utazik-vasarnap",
+          "published": "2026-12-19T12:35:49+00:00",
+          "description": "Magyar békefenntartókkal fog találkozni a miniszterelnök.",
+          "image": "https://assets.telex.hu/images/20261219/1797683666-temp-mk42ghrlfi014gicdid_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Gulyás Ádám"
+        },
+        {
+          "title": "Látszik a fény az alagút végén, de még odébb van a hazai beruházási fordulat",
+          "url": "https://telex.hu/g7/vallalat/2026/12/19/beruhazas-visszaeses-konjunktura-inflacios-jelentes",
+          "published": "2026-12-19T12:25:15+00:00",
+          "description": "Az elmúlt évek gyárépítéseinek hatása a beruházásokra kifulladóban van, az új gazdaságpolitika és az uniós forrásokból induló fejlesztések léphetnek a helyükbe.",
+          "image": "https://assets.telex.hu/images/20261219/1797683025-temp-ljhnh5lrjnujeblmljn_cimlap-normal.jpg",
+          "category": "Vállalat",
+          "author": "Hajdu Miklós"
+        },
+        {
+          "title": "Nagyon messze vagyok attól, hogy begyógyuljanak a sebeim – mondja a 10 évvel ezelőtti berlini terrortámadás egyik túlélője",
+          "url": "https://telex.hu/kulfold/2026/12/19/berlin-karacsonyi-vasar-terrortamadas-10-ev-evfordulo",
+          "published": "2026-12-19T11:58:12+00:00",
+          "description": "Tíz év telt el a berlini Breitscheidplatzon elkövetett terrortámadás óta, amiben 13 ember vesztette életét, és legalább 65-en megsérültek. A Deutsche Welle riportja.",
+          "image": "https://assets.telex.hu/images/20261219/1797681956-temp-5t1l668psjml6bmdfmj_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Thüringer Barbara"
+        },
+        {
+          "title": "Bűnösnek találták az amerikai katonát, aki óriásit kaszált azzal, hogy tudott a venezuelai elnök elleni titkos akcióról, és Maduro bukására fogadott",
+          "url": "https://telex.hu/kulfold/2026/12/19/bunosnek-talaltak-az-amerikai-katonat-aki-oriasit-kaszalt-azzal-hogy-tudott-a-venezuelai-elnok-elleni-titkos-akciorol-es-maduro-bukasara-fogadott",
+          "published": "2026-12-19T11:15:30+00:00",
+          "description": "Van Dyke 400 ezer dollárt keresett azzal, hogy még az információ nyilvánosságra kerülése előtt fogadást kötött a Polymarketen arra, hogy eltávolítják a venezuelai vezetőt.",
+          "image": "https://assets.telex.hu/images/20261219/1797678791-temp-161q6anrntah3joeiil_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Gulyás Ádám"
+        },
+        {
+          "title": "Havasi Bertalan: A bérléssel kapcsolatos adatok nem nyilvánosak",
+          "url": "https://telex.hu/belfold/2026/12/19/fidesz-evertekelo-mtk-sportpark-deutsch-havasi",
+          "published": "2026-12-19T11:11:58+00:00",
+          "description": "A Hvg.hu szerette volna megtudni, hogy mennyiért bérelték ki az MTK Sportparkot a Fidesz évzáró eseményére.",
+          "image": "https://assets.telex.hu/images/20261219/1797678344-temp-h9vrll5s99es1hfmfdg_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Thüringer Barbara"
+        },
+        {
+          "title": "Közel tízezren nyertek el támogatást az újra elérhető Erasmus-programban",
+          "url": "https://telex.hu/belfold/2026/12/19/kozel-tizezren-nyertek-el-tamogatast-az-ujra-elerheto-erasmus-programban",
+          "published": "2026-12-19T10:36:47+00:00",
+          "description": "A Budapesti Corvinus Egyetemen csúcsot döntött a kiutazni vágyó egyetemisták száma, csaknem 1300-an adták be jelentkezésüket a külföldi részképzésekre.",
+          "image": "https://assets.telex.hu/images/20261219/1797676405-temp-3su6v5lqhmo00amnnnf_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Gulyás Ádám"
+        },
+        {
+          "title": "Az elátkozott szakaszát átadták, de két évtized alatt sem készült el teljesen az észak-erdélyi autópálya, amelynek az eredeti szerződése is elveszett",
+          "url": "https://telex.hu/eszkombajn/2026/12/19/bechtel-eszak-erdelyi-autopalya-epites-romania",
+          "published": "2026-12-19T10:25:46+00:00",
+          "description": "Románia 2003-ban vitatott körülmények között kötött szerződést az amerikai Bechtellel, amelyet 2013-ban kiraktak, de az árnyéka egészen 2026-ig vetült. És ki tudja, hol van még a projekt vége.",
+          "image": "https://assets.telex.hu/images/20261217/1797520380-temp-1da77pvpf1460kpoieo_cimlap-normal.jpg",
+          "category": "Észkombájn",
+          "author": "Gál László (Transtelex)"
+        },
+        {
+          "title": "Az OMSZ vizsgálatot indított és feljelentést tesz, miután meghalt egy beteg egy mentőautóban",
+          "url": "https://telex.hu/belfold/2026/12/19/omsz-oroshazi-mentoegyseg-gyulai-korhaz-beteg-meghalt",
+          "published": "2026-12-19T10:23:07+00:00",
+          "description": "A szállítást kifejezetten úgy kérték, hogy a beteg mellett legyen mentőápoló, ez azonban elmaradhatott.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Thüringer Barbara"
+        },
+        {
+          "title": "A Coca-Cola 11 Millió Forinttal Támogatja A Budapest Bike Maffiát (x)",
+          "url": "https://telex.hu/pr-cikk/2026/12/19/a-coca-cola-11-millio-forinttal-tamogatja-a-budapest-bike-maffiat-x",
+          "published": "2026-12-19T09:55:03+00:00",
+          "description": "A Coca-Cola immár harmadik éve működik együtt a szervezettel, és támogatja a rászorulók élelmezését és a nekik szóló közösségi programokat",
+          "image": "https://assets.telex.hu/images/20261218/1797585619-temp-pq5ureeu41l97oaeaif_cimlap-normal.jpg",
+          "category": "PR-cikk",
+          "author": "Ez itt egy PR-cikk"
+        },
+        {
+          "title": "Az árrésstop kivezetése után is tartja az árakat a Lidl",
+          "url": "https://telex.hu/tamogatott-tartalom/2026/12/19/az-arresstop-utan-is-tartja-az-arakat-a-lidl",
+          "published": "2026-12-19T09:55:02+00:00",
+          "description": "Az árrésstop kivezetése után sem drágul több mint 200 alapvető élelmiszer a Lidlben: december 8-tól egészen az év végéig a december 7-i vagy annál is alacsonyabb áron kínálják ezeket a termékeket.",
+          "image": "https://assets.telex.hu/images/20261210/1796919663-temp-9bovl5tn4t2rfmledek_cimlap-normal.jpg",
+          "category": "Támogatott tartalom",
+          "author": "Támogatott Tartalom"
+        },
+        {
+          "title": "Mielóma: javuló életkilátások, eltérő hozzáférés",
+          "url": "https://telex.hu/tamogatott-tartalom/2026/12/19/mieloma-javulo-eletkilatasok-eltero-hozzaferes",
+          "published": "2026-12-19T09:55:02+00:00",
+          "description": "A mielóma multiplex diagnózisa után nemcsak az a kérdés, milyen kezelést kaphat valaki, hanem az is, mennyi ideig őrizheti meg az önállóságát, dolgozhat vagy tölthet időt a családjával.",
+          "image": "https://assets.telex.hu/images/20261218/1797583011-temp-mhpavmc9u8muaadpccc_cimlap-normal.jpg",
+          "category": "Támogatott tartalom",
+          "author": "Támogatott Tartalom"
+        },
+        {
+          "title": "Eloltották a tüzet a Pannon Egyetem kigyulladt veszprémi kollégiumában",
+          "url": "https://telex.hu/belfold/2026/12/19/kigyulladt-egy-veszpremi-kollegium",
+          "published": "2026-12-19T09:30:35+00:00",
+          "description": "A második emeleten egy konyha égett, összesen kétszáznegyven fő hagyta el a kollégiumot.",
+          "image": "https://assets.telex.hu/images/20261219/1797672525-temp-9eq0l5788gnv9glfkla_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Gulyás Ádám"
+        },
+        {
+          "title": "Amikor még a vízerőművet is szecessziósra építették – egy 112 éves fotóalbum képein a Monarchia korabeli Marosvásárhely",
+          "url": "https://telex.hu/transtelex/2026/12/19/bernady-album-marosvasarhely-azopan",
+          "published": "2026-12-19T09:20:55+00:00",
+          "description": "A modern Marosvásárhely születését 121 fényképen örökítették meg abban az 1914-ben készült díszalbumban, amelyet a város legendás polgármestere, Bernády György kapott ajándékba. Az egyetlen példányban készült, üveg alatt őrzött kötetet most először lapozhatja végig a nagyközönség.",
+          "image": "https://assets.telex.hu/images/20261218/1797607866-temp-v5peo1vdn0cndmgiopg_cimlap-normal.jpg",
+          "category": "Transtelex",
+          "author": "Gál László (Transtelex)"
+        },
+        {
+          "title": "Donald Trump kivonná az amerikai katonákat Dél-Koreából, ha az ország nem csökkenti a kereskedelmi többletét az Egyesült Államokkal",
+          "url": "https://telex.hu/kulfold/2026/12/19/donald-trump-kivonna-az-amerikai-katonakat-del-koreabol-ha-az-orszag-nem-csokkenti-a-kereskedelmi-tobbletet-az-egyesult-allamokkal",
+          "published": "2026-12-19T09:19:35+00:00",
+          "description": "Az amerikai elnök szerint az elmúlt évtizedekben Dél-Korea gyakorlatilag teljesen ingyen kapott katonai támogatást, miközben hatalmas kereskedelmi hiányt okozott az Egyesült Államoknak.",
+          "image": "https://assets.telex.hu/images/20261219/1797671718-temp-olk6r5si7eoo4pfjgml_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Gulyás Ádám"
+        },
+        {
+          "title": "NAV: Közvetlen veszélyt jelentenek a vásárlókra az online áruházakból rendelt kozmetikumok, fényfüzérek és LED-függönyök",
+          "url": "https://telex.hu/gazdasag/2026/12/19/nav-online-aruhazak-jatekok-elektronikai-eszkozok-fenyfuzerek-ellenorzes",
+          "published": "2026-12-19T09:08:51+00:00",
+          "description": "A játékok kétharmada nem felelt meg az előírásoknak.",
+          "image": "https://assets.telex.hu/images/20261219/1797671298-temp-f9l4o07uik72elfidmh_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Thüringer Barbara"
+        },
+        {
+          "title": "A kiállítás, ami egy rakás szemét – de nem úgy",
+          "url": "https://telex.hu/techtud/2026/12/19/magyar-termeszettudomanyi-muzeum-amit-a-folyo-hoz-magaval-tisza-hulladek-folyoszennyezes",
+          "published": "2026-12-19T09:02:03+00:00",
+          "description": "Hűtőszekrény, műanyag papucs, monitor és balzsamosflakon: pár példa abból a többtonnányi szemétből, amit önkéntesek a Tisza-tó nádasában szedtek össze, most pedig kiállítottak a Magyar Természettudományi Múzeumban.",
+          "image": "https://assets.telex.hu/images/20261217/1797522339-temp-q4o8r9b9otfj4dpfkhe_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "A dolgozóknak a fizetésük egy bizonyos részét vissza kell adniuk a feletteseiknek – derül ki a szegedi BYD-építkezésről készült újabb jelentésből",
+          "url": "https://telex.hu/gazdasag/2026/12/19/byd-szeged-munkajogi-hianyossagok-munkakorulmenyek",
+          "published": "2026-12-19T08:41:09+00:00",
+          "description": "A China Labor Watch (CLW) legújabb vizsgálata szerint többek között elbocsátással jár, ha bárki újságírókkal, vagy civil szervezetekkel áll szóba, a munkások pedig a magyar minimálbér mindössze 60 százalékát kapják.",
+          "image": "https://assets.telex.hu/images/20261219/1797669454-temp-fcaibjc316na6piadkh_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Gulyás Ádám"
+        },
+        {
+          "title": "Az Északi-középhegység egyik legszebb kilátása egy pőre magmaoszlop tetejéről nyílik",
+          "url": "https://telex.hu/szepkilatas/2026/12/19/kis-ko-nagy-ko-szer-ko-vajdavar-videk-barna-tura",
+          "published": "2026-12-19T08:36:24+00:00",
+          "description": "Kis-kő, Nagy-kő, Szér-kő: három különleges bérc Magyarország legeldugottabb hegységében, a Vajdavár-vidéken. Végigjártuk őket.",
+          "image": "https://assets.telex.hu/images/20261217/1797506719-temp-6pflm6kahb7h2jocobm_cimlap-normal.jpg",
+          "category": "Szépkilátás",
+          "author": "Tenczer Gábor"
+        },
+        {
+          "title": "Egy idős férfi meghalt, amikor kigyulladt a lakása a XIII. kerületben",
+          "url": "https://telex.hu/belfold/2026/12/19/lakastuz-xiii-kerulet-idos-ferfi-meghalt",
+          "published": "2026-12-19T08:18:59+00:00",
+          "description": "A tűzoltók két vízsugárral eloltották a tüzet, de a lakásban talált idős férfi életét már nem lehetett megmenteni.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Thüringer Barbara"
+        },
+        {
+          "title": "Nicusor Dan: A romániai dróntámadások részei annak a hibrid háborúnak, amelyet Oroszország folytat az európai országok, köztük Románia ellen",
+          "url": "https://telex.hu/kulfold/2026/12/19/romania-fekete-tenger-drontamadasok-oroszorszag",
+          "published": "2026-12-19T07:56:38+00:00",
+          "description": "Három hajót is orosz dróntámadás érhetett a Fekete-tengeren. A román külügyminisztérium azzal vádolta Oroszországot, hogy az Ukrajna elleni háborújának folytatásával és destabilizáló tevékenységével Románia biztonságát is veszélyezteti.",
+          "image": "https://assets.telex.hu/images/20261219/1797666936-temp-aoc6u6tnr75d9jbdhfe_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Thüringer Barbara"
+        },
+        {
+          "title": "Bűnszervezetbe tömörültek, majd gyújtogatni kezdtek az erdőtüzek oltásáért felelősök Chilében",
+          "url": "https://telex.hu/kulfold/2026/12/19/bunszervezetbe-tomorultek-majd-gyujtogatni-kezdtek-az-erdotuzek-oltasaert-felelosok-chileben",
+          "published": "2026-12-19T07:35:40+00:00",
+          "description": "Az egyik gyújtogatásuk miatt 138 ember halt meg.",
+          "image": "https://assets.telex.hu/images/20261219/1797665702-temp-p5vuf8s6tqoneapnjja_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Gulyás Ádám"
+        },
+        {
+          "title": "Donald Trump kínai terméknek nevezte a Tajvanon gyártott csipeket",
+          "url": "https://telex.hu/gazdasag/2026/12/19/donald-trump-kinai-termeknek-nevezte-a-tajvanon-gyartott-csipeket",
+          "published": "2026-12-19T07:13:33+00:00",
+          "description": "Az amerikai elnök egy pénteki sajtótájékoztatón beszélt erről.",
+          "image": "https://assets.telex.hu/images/20261219/1797664331-temp-o3ssv5t534o09cbdbhk_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Gulyás Ádám"
+        },
+        {
+          "title": "Tavaszi idő lesz a hétvégén, akár 19 fok is lehet",
+          "url": "https://telex.hu/belfold/2026/12/19/akar-a-melegrekord-is-megdolhet-vasarnap",
+          "published": "2026-12-19T06:28:40+00:00",
+          "description": "Szombaton nagyrészt felhős lesz az ég, vasárnap akár a melegrekord is megdőlhet.",
+          "image": "https://assets.telex.hu/images/20261219/1797661672-temp-ehcdc3mam2rh2hnifof_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Gulyás Ádám"
+        },
+        {
+          "title": "Az Aldi, a BMW és egy sor gigacég is egyedi támogatást kap a kormánytól, de sokakat elért az alkudozás",
+          "url": "https://telex.hu/gazdasag/2026/12/19/hipa-ekd-beruhazas-tamogatas-munkahely",
+          "published": "2026-12-19T06:01:21+00:00",
+          "description": "December közepén több Magyarországon beruházó cég kapott egyedi kormánydöntésen alapuló támogatást. A döntések miatt felmerül a kérdés, hogy mi a jobb a magyar gazdaságnak: ha a Tisza-kormány betartja az előző kormány nemzetközi befektetőknek tett ígéreteit, vagy ha felülvizsgálja őket?",
+          "image": "https://assets.telex.hu/images/20261217/1797517668-temp-ibepp3rf0lnj4cglcma_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Brückner Gergely"
+        },
+        {
+          "title": "Generációs feszültségek Olaszországban: a fiatalok egyre szegényebbek, miközben az idősek egyre jobban járnak",
+          "url": "https://telex.hu/kulfold/2026/12/19/deutsche-welle-olaszorszag-gen-z-generacios-feszultsegek",
+          "published": "2026-12-19T06:00:02+00:00",
+          "description": "Milyen jövő vár így a Z generációra? A Deutsche Welle riportja.",
+          "image": "https://assets.telex.hu/images/20261218/1797607214-temp-v99klb1u51gicbiepnh_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Telex"
+        }
+      ]
     },
     {
       "id": "444",
@@ -1322,6 +1548,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Végső búcsút vettek Gyürk Andrástól - képek",
+          "url": "https://www.origo.hu/galeria/vegso-bucsut-vettek-gyurk-andrastol-kepek",
+          "published": "2026-12-19T13:40:00+01:00",
+          "description": "Szentendrén kísérték utolsó útjára Gyürk Andrást, a Fidesz december 11-én elhunyt európai parlamenti képviselőjét.",
+          "image": "https://cdn.origo.hu/2026/12/AR-_rL7_yCih7Y8JwMjLHKclno0jOtmUt2t1iuwzIbw/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9mODczYzA3Mzc3MGVkNzY3ZjExZmQ5NDc4ODQxOTNlNDRlMTQzNmMzOWU4MmZlZWY0MTEzMGM0Y2RlZDY0MDJj.webp",
+          "category": "Galeria",
+          "author": null
+        },
+        {
           "title": "Nyomozás indult Bangó Sándor legutóbbi interjúja után",
           "url": "https://www.origo.hu/belpol/2026/12/nyomozas-indult-bango-sandor-legutobbi-interjuja-utan",
           "published": "2026-12-19T13:30:00+01:00",
@@ -1353,7 +1588,7 @@
           "url": "https://www.origo.hu/eletmod/2026/12/karacsony-cukorbetegkent-vercukoremelkedes-menu",
           "published": "2026-12-19T13:00:00+01:00",
           "description": "Okosan kell menüt választanod!",
-          "image": "https://cdn.origo.hu/2026/12/JQ67L-HjwjrzwkWOrsIidTYQgSt4fYDnZ21UIXxoAlY/fill/0/0/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC9kZDYzNTMwYWRjM2Q4MmNjNzg0OGI3Njc4ZTIzNjY4YjM3NGNiM2FhZmRhMzRmMzNhMzExMWZlMGQ5MDU0ZDQ4.webp",
+          "image": "https://cdn.origo.hu/2026/12/3zLT1hV6iy9xJbbnnAmzkI_PnU0-UlBhTBLZ0ku4wTw/fill/0/0/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC8xZWUxNzlhMDI4YzI2MDhlY2EyMWY5NzBiYmE3OWZjZTU3NGI5ZmQ4NDk0OGEyYmRkNzAxMjIzNWNmNGU3NDMw.webp",
           "category": "vércukorszint",
           "author": null
         },
@@ -1405,10 +1640,10 @@
         {
           "title": "Sorra szűnnek meg a magyarországi munkahelyek, a Tisza-kormány alatt már 13 gyár jelentette be a bezárását",
           "url": "https://www.origo.hu/belpol/2026/12/gyarbezaras-munkahely-megszunes",
-          "published": "2026-12-19T11:35:00+01:00",
-          "description": "A Tisza gazdaságpolitikája eddig súlyos kudarc.",
-          "image": "https://cdn.origo.hu/2026/12/i7ERHqyPmxgCvsn_mYzPvv11TvBWr5Verl4DVXFfETw/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9mMzg2ZDdmNDAwMzhmMzgxMzVkMWE3OGEwNDBhMzQ4MGEzMTc0NjU4Y2I1OGM2Yzg2NzgyYmMyMzE3NTFjYjNi.webp",
-          "category": "tisza kormány",
+          "published": "2026-12-19T10:35:53+00:00",
+          "description": null,
+          "image": null,
+          "category": "Belpolitika",
           "author": null
         },
         {
@@ -1535,15 +1770,6 @@
           "description": null,
           "image": null,
           "category": "TV",
-          "author": null
-        },
-        {
-          "title": "Több mint 35 év börtönre ítélték Luigi Mangionét a UnitedHealthcare vezérigazgatójának meggyilkolásáért",
-          "url": "https://www.origo.hu/nagyvilag/2026/12/luigi-mangione-gyilkossag-itelet-borton",
-          "published": "2026-12-19T08:11:29+00:00",
-          "description": null,
-          "image": null,
-          "category": "Nagyvilág",
           "author": null
         }
       ]
