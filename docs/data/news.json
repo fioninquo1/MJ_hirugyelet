@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-20T20:40:42.173757+00:00",
+  "scraped_at": "2026-12-20T20:45:42.044624+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Frei Tamás visszatér a TV2 képernyőjére",
+          "url": "https://telex.hu/after/2026/12/20/frei-tamas-tv2-visszateres",
+          "published": "2026-12-20T20:31:37+00:00",
+          "description": "2027-től újraindul a Dosszié című műsora.",
+          "image": "https://assets.telex.hu/images/20261220/1797798596-temp-24t8p8qhelto9cmgebb_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Az állampárt túl nyugatiasnak találta a Macskafogót, végül a magyar animáció egyik legnagyobb sikere lett",
+          "url": "https://telex.hu/after/2026/12/20/macskafogo-40-partizan-dokumentumfilm-kritika",
+          "published": "2026-12-20T20:15:06+00:00",
+          "description": "Évekig hevert a fiókban a Macskafogó terve, mert az állam nem támogatta a megjelenését. A Partizán dokumentumfilmje azokat az embereket mutatja be, akiknek a kreativitása és humora kellett ahhoz, hogy a film megszülessen.",
+          "image": "https://assets.telex.hu/images/20261218/1797583819-temp-v58auj2jel0obfkoiji_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Bányász Dorka"
+        },
+        {
+          "title": "Kétnapos fogorvossztrájk lesz az év végén",
+          "url": "https://telex.hu/belfold/2026/12/20/fogorvossztrajk-lesz-az-ev-vegen",
+          "published": "2026-12-20T20:03:24+00:00",
+          "description": "A december 29-re és 30-ra meghirdetett sztrájkot több mint 1100 fogorvos támogatja.",
+          "image": "https://assets.telex.hu/images/20261220/1797796982-temp-csufsf150hnr4hgfnfn_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Tenczer Gábor"
+        },
+        {
+          "title": "Heti félmillió csirke vágása esett ki a nyírbátori tűz miatt, a csirke ára mégis esett idén",
+          "url": "https://telex.hu/gazdasag/2026/12/20/tuz-csirke-bonafarm-nyirbator-szentes-vagohid",
+          "published": "2026-12-20T19:42:18+00:00",
+          "description": "Az országos csirkevágás a tűz ellenére nőtt, az import leverte az árakat, az LDC Szentesen így inkább a piaci helyét tartaná meg.",
+          "image": "https://assets.telex.hu/images/20261217/1797520211-temp-dnjrnpiikcmj9jhedfc_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Farkas Anna"
+        },
+        {
+          "title": "Terrorgyanú miatt letartóztattak két „erőszakos nihilistát” Franciaországban",
+          "url": "https://telex.hu/kulfold/2026/12/20/terrorgyanu-miatt-letartoztattak-ket-eroszakos-nihilistat-franciaorszagban",
+          "published": "2026-12-20T19:25:36+00:00",
+          "description": "A két fiatal a gyanú szerint merényleteket tervezett politikusok és médiumok ellen, erősítette meg Laurent Nunez francia belügyminiszter. A gyanúsítottak tagadják a vádat.",
+          "image": "https://assets.telex.hu/images/20261220/1797794546-temp-cgtodi6jc8jebkmjdho_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Tenczer Gábor"
+        },
+        {
+          "title": "Van-e olyan ember, aki meg meri mondani Orbánnak, hogy vége van?",
+          "url": "https://telex.hu/video/2026/12/20/bubek-orban-viktor-vege-rogan-schadl-stofa-gyorgy",
+          "published": "2026-12-20T19:00:26+00:00",
+          "description": "Orbán olyan, mint az obeliszk az Űrodüsszeia elején. Időbe telik, míg hozzá mernek nyúlni.",
+          "image": "https://assets.telex.hu/images/20261220/1797790397-temp-dmqd7feuv5ulbamgndg_cimlap-normal.jpg",
+          "category": "Videó",
+          "author": "Szilágyi Máté"
+        },
+        {
+          "title": "A norvégok megóvták a magyarok elleni bronzmérkőzést",
+          "url": "https://telex.hu/sport/2026/12/20/a-norvegok-megovtak-a-magyarok-elleni-bronzmerkozest",
+          "published": "2026-12-20T18:25:16+00:00",
+          "description": "A norvégok szerint az alapidő utolsó percében nem szabadott volna a videózás után sem megadni azt a gólt, amelyet Vámos Petra lőtt.",
+          "image": "https://assets.telex.hu/images/20261220/1797791025-temp-3iegull6t0409bokghf_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Tenczer Gábor"
+        },
+        {
+          "title": "Szigorítana az amerikai szenátus az Nvidia kínai csipeladásain",
+          "url": "https://telex.hu/gazdasag/2026/12/20/nvidia-kinai-csipeladas-szigoritas-kongresszus-usa",
+          "published": "2026-12-20T18:23:30+00:00",
+          "description": "A törvénycsomag az elmúlt évek legátfogóbb exportkorlátozásait vezetné be, és az Nvidia külföldi értékesítéseit is érintheti.",
+          "image": "https://assets.telex.hu/images/20261220/1797790981-temp-93aosrojged1cndljbh_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Hétfő este négyórás évzáró adásban elemezzük ki Magyarország és a világ helyzetét",
+          "url": "https://telex.hu/kozlemeny/2026/12/20/evzaro-adas-a-telexen-szabo-andrea-tabor-aron-sz-biro-zoltan-zsiday-viktor",
+          "published": "2026-12-20T18:16:13+00:00",
+          "description": "Szabó Andrea, Sz. Bíró Zoltán, Tábor Áron és Zsiday Viktor segítenek majd eligazodni a legfontosabb kérdésekben. Tartsatok velünk 18 órától!",
+          "image": "https://assets.telex.hu/images/20261220/1797782127-temp-ii79f0gd7jpibgekjep_cimlap-normal.jpg",
+          "category": "Közlemény",
+          "author": "Lengyel-Szabó Péter"
+        },
+        {
+          "title": "Könnyebb és vonzóbb katonai pályát ígért Magyar Péter Szarajevóban",
+          "url": "https://telex.hu/kulfold/2026/12/20/konnyebb-es-vonzobb-katonai-palyat-igert-magyar-peter-szarajevoban",
+          "published": "2026-12-20T18:13:11+00:00",
+          "description": "A honvédelmi miniszter nemsokára beszámol az új honvédelmi törvénycsomagról, ami ezt célozza, közölte a magyar békefenntartókkal a miniszterelnök.",
+          "image": "https://assets.telex.hu/images/20261220/1797790295-temp-df467i8buejheaanjef_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Tenczer Gábor"
+        },
+        {
+          "title": "Európának még előnye is lehet abból, ahogy lemaradt az MI-versenyben",
+          "url": "https://telex.hu/gazdasag/2026/12/20/mi-europa-amazon-google-nvidia-meta-tozsde",
+          "published": "2026-12-20T18:00:15+00:00",
+          "description": "Magyar és külföldi szakértők szerint aki kevesebbet fejleszt, kevésbé is üti meg magát, ha borul a piac. Ugyanakkor az egyáltalán nem biztos, hogy az MI későbbi előnyeit Európa szabadon élvezheti majd.",
+          "image": "https://assets.telex.hu/images/20261216/1797425947-temp-mb5458779fr11idkegf_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Brückner Gergely"
+        },
+        {
+          "title": "A kulcs az volt, hogy mindig ott voltunk a nyakukon – mondta a bronzérmes kéziválogatott kapitánya a norvégok legyőzése után",
+          "url": "https://telex.hu/sport/2026/12/20/kezilabda-magyar-valogatott-golovin-nyilatkozat-bronzmeccs",
+          "published": "2026-12-20T17:51:10+00:00",
+          "description": "Golovin Vlagyimir szerint az is döntő lehetett, hogy a norvégok az elődöntőben is hosszabbításra kényszerültek.",
+          "image": "https://assets.telex.hu/images/20261220/1797788939-temp-ogfipp3102658appici_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Bicsérdi-Fülöp Ádám"
+        },
+        {
+          "title": "43 éves korában meghalt Antti Niemi finn jégkorong-legenda",
+          "url": "https://telex.hu/sport/2026/12/20/43-eves-koraban-meghalt-antti-niemi-finn-jegkorong-legenda",
+          "published": "2026-12-20T17:28:37+00:00",
+          "description": "Felesége egy finn sporttelevíziónak azt mondta, hogy férje egy balesetben halt meg vantaai ​​családi házukban.",
+          "image": "https://assets.telex.hu/images/20261220/1797787651-temp-5b0qo5spu58s9nlfica_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Tenczer Gábor"
+        },
+        {
+          "title": "Egy évig szünetet tart a zenélésben Lovasi András",
+          "url": "https://telex.hu/after/2026/12/20/lovasi-andras-szunet-2028-kispal-es-a-borz",
+          "published": "2026-12-20T16:54:04+00:00",
+          "description": "Azt mondta: az elmúlt negyven évben teljesített koncertmennyiség felszabdalta az életét, most két-három hónapos intenzív stúdiómunkát fog csinálni, és a borászatával is foglalkozik majd.",
+          "image": "https://assets.telex.hu/images/20261220/1797785573-temp-34r7f848nersaplihpd_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "A NER kedvenc közétkeztetési óriáscége helyett olcsóbbat keresne a pécsi önkormányzat és az egyetem is",
+          "url": "https://telex.hu/belfold/2026/12/20/hungast-organx-pecs-tudomanyegyetem-kozetkeztetes",
+          "published": "2026-12-20T16:38:28+00:00",
+          "description": "Az önkormányzat szerint évente 700 millió forinttal lehetne kevesebbet költeni közétkeztetésre, a Pécsi Tudományegyetemnél döcög a váltás.",
+          "image": "https://assets.telex.hu/images/20261217/1797529699-temp-djvckh3l25li3ohfkkh_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Gűth Ervin"
+        },
+        {
+          "title": "Drámai meccsen legyőzte Norvégiát, bronzérmes a magyar női kéziválogatott az Eb-n",
+          "url": "https://telex.hu/sport/2026/12/20/kezilabda-bronzmeccs-magyarorszag-norvegia",
+          "published": "2026-12-20T16:17:02+00:00",
+          "description": "Hosszabbításban nyert a magyar csapat.",
+          "image": "https://assets.telex.hu/images/20261220/1797783251-temp-fi5jbpah7itlbjdmled_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Bicsérdi-Fülöp Ádám"
+        },
+        {
+          "title": "Komoly turbulenciák kísérték Magyar Péterék gépét Szarajevóba, ahol több járatot is töröltek a szél miatt",
+          "url": "https://telex.hu/belfold/2026/12/20/komoly-turbulenciak-kisertek-magyar-peterek-gepet-szarajevoba-de-vegul-le-tudtak-szallni",
+          "published": "2026-12-20T16:03:30+00:00",
+          "description": "Vasárnap délután a nagy szél miatt lezárták a szarajevói repteret. A miniszterelnök és a honvédelmi miniszter magyar békefenntartó katonákhoz látogatott.",
+          "image": "https://assets.telex.hu/images/20261220/1797784456-temp-n2556bkmjmbf0nkijjo_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Tenczer Gábor"
+        },
+        {
+          "title": "Idén sem lesz fehér a karácsony",
+          "url": "https://telex.hu/belfold/2026/12/20/eso-idojaras-enyhe-ido",
+          "published": "2026-12-20T16:03:14+00:00",
+          "description": "Több hullámban is érkezik eső a jövő héten, az átlagosnál enyhébb idő várható. Felhős, borús karácsonyi napokra kell számítani.",
+          "image": "https://assets.telex.hu/images/20261220/1797782565-temp-8a4oa9bqqmi00lpolbi_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Az FDA engedélyezte, hogy fehérítős oldattal kísérletezzenek daganatos betegeken",
+          "url": "https://telex.hu/techtud/2026/12/20/fda-hipo-klor-dioxid-rak-engedely-kinai-feltalalo",
+          "published": "2026-12-20T15:50:14+00:00",
+          "description": "A klinikai vizsgálatot kezdeményező kínai feltaláló nem orvos, ennek ellenére akár száz előrehaladott stádiumú daganatos betegen is kipróbálhatják a tudósok által bizonyítatlannak és veszélyesnek tartott klór-dioxid-oldatot.",
+          "image": "https://assets.telex.hu/images/20261220/1797781788-temp-icsvjdftc9nc5hjaeeh_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Kinek milyen szakácskönyvet vegyek karácsonyra?",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/20/kinek-milyen-szakacskonyvet-vegyek-karacsonyra",
+          "published": "2026-12-20T15:10:38+00:00",
+          "description": "Tíz szakácskönyvet ajánlunk különböző szintekre és érdeklődési körökre a pékkönyvtől a gasztrotörténeten át a dietetikai témájú kiadványokig. Zöldség, sütemény, leves, kenyér és hús.",
+          "image": "https://assets.telex.hu/images/20261217/1797499239-temp-k5hujs11fiesdekogik_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Ács Bori"
+        },
+        {
+          "title": "A Tisza szavazói felmondanák, a fideszesek kitartanak a Paks II. bővítéséről kötött szerződés mellett",
+          "url": "https://telex.hu/gazdasag/2026/12/20/paks-2-kozvelemenykutatas-koinon-advisory-21-kutatokozpont-atomeromu",
+          "published": "2026-12-20T15:02:33+00:00",
+          "description": "Egy új atomerőmű szükségességéről a magyarok 49-50 százaléka van többé-kevésbé meggyőződve, 27 százalék viszont nem gondolja szükségesnek.",
+          "image": "https://assets.telex.hu/images/20261220/1797758123-temp-evisp6dv1l0l5fjidgd_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Madzin Emília"
+        },
+        {
+          "title": "A rendőrség több száz embert vett őrizetbe a franciaországi kormányellenes tüntetéseken",
+          "url": "https://telex.hu/kulfold/2026/12/20/franciaorszag-tuntetesek-orizetbe-vett-tuntetok-rendorok-zavargasok",
+          "published": "2026-12-20T14:53:00+00:00",
+          "description": "A demonstrációk a karácsony előtti, kiemelten forgalmas vásárlási időszakban komoly gazdasági károkat is okozhatnak.",
+          "image": "https://assets.telex.hu/images/20261220/1797778150-temp-dfc1ij6nrgqiepdnlmh_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Madzin Emília"
+        },
+        {
+          "title": "A szülők ideológiai listázására alkalmas nyilatkozatot küldött körbe a fertődi iskolaigazgató, az oktatási minisztérium szerint ezért menesztették",
+          "url": "https://telex.hu/belfold/2026/12/20/fertodi-iskolaigazgato-menesztes-magyar-nemzet-mathe-zsuzsa-adatvedelem-nyilatkozat",
+          "published": "2026-12-20T14:16:57+00:00",
+          "description": "A Magyar Nemzet korábban azt írta, az iskolaigazgatót azért váltották le, mert LMBTQ-témájú foglalkozásokon való részvételről küldött ki nyilatkozatot. Az oktatási minisztérium szerint a nyilatkozat egyértelműen sértette az adatvédelmi szabályokat.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Madzin Emília"
+        },
+        {
+          "title": "Szép ez az óra, kár, hogy az igazán hasznos funkcióiért fizetni kell",
+          "url": "https://telex.hu/techtud/2026/12/20/huawei-watch-7-teszt-okosora",
+          "published": "2026-12-20T13:39:33+00:00",
+          "description": "A zavaros óramenü még mindig nem változott, és az applikációval is vannak problémák, de a Huawei Watch GT 7 alapvetően szép okosóra, és hasznos is, már ha az ember hajlandó kiperkálni a havi díjat.",
+          "image": "https://assets.telex.hu/images/20261203/1796294660-temp-iq79p4ufansucnpjgeh_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Megdőlni látszik a melegrekord",
+          "url": "https://telex.hu/belfold/2026/12/20/megdolni-latszik-a-melegrekord",
+          "published": "2026-12-20T13:28:42+00:00",
+          "description": "A HungaroMet szerint a kérdés mostantól jóformán már csak az, hogy mennyi lesz az új rekord értéke.",
+          "image": "https://assets.telex.hu/images/20261220/1797773268-temp-jmrde47qcgvb8eibifg_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Dezső András"
+        }
+      ]
     },
     {
       "id": "444",
@@ -739,6 +965,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Minden rekordot megdöntött a Bosszúállók-Dűne páros",
+          "url": "https://24.hu/kultura/2026/12/20/dune-3-bosszuallok-doctor-doom-ebredese/",
+          "published": "2026-12-20T21:39:00+01:00",
+          "description": "Hiába cincálták szét a kritikusok az új Marvel-filmet, és szólták le Denis Villeneuve-öt az új Dűne miatt, mégis ez lett a mozitörténelem legnagyobb hétvégéje.",
+          "image": "https://s.24.hu/app/uploads/2026/12/doomsday-e1797799159708-320x180.png",
+          "category": "Kultúra",
+          "author": "Lányi Örs"
+        },
+        {
           "title": "A magyarokat kiejtő németeken átgázoltak az Eb-döntőben",
           "url": "https://24.hu/sport/2026/12/20/noi-kezi-eb-donto-franciaorszag-nemetorszag/",
           "published": "2026-12-20T21:12:00+01:00",
@@ -865,13 +1100,13 @@
           "author": "Varga Luca"
         },
         {
-          "title": "Magyar Péter: békefenntartóink Magyarország biztonságát is szolgálják",
-          "url": "https://24.hu/kulfold/2026/12/20/magyar-peter-katona-koszovo-breaking/",
-          "published": "2026-12-20T17:43:00+01:00",
-          "description": "A miniszterelnök vasárnap reggel a honvédelmi miniszter társaságában, a honvédség KC–390-es katonai szállítógépén utazott Koszovóba és Szarajevóba.",
-          "image": "https://s.24.hu/app/uploads/2026/12/d__hr20261220014-e1797784866712-320x180.jpg",
-          "category": "Nagyvilág",
-          "author": "Dienes Gábriel"
+          "title": "Nyert a magyar csapat, hosszabbításban jött a bronz",
+          "url": "https://24.hu/sport/2026/12/20/kezi-eb-bronzmeccs-norvegia-magyarorszag/#nyert-a-magyar-csapat-hosszabbitasban-jott-a-bronz",
+          "published": "2026-12-20T17:23:00+01:00",
+          "description": "Az első félidei gólpárbaj után a második félidőben sorra jöttek a hibák mindkét oldalon.",
+          "image": "https://s.24.hu/app/uploads/2026/12/d__yt20261220501-e1797777540705-320x180.jpg",
+          "category": "Élő",
+          "author": "Aranyossy Áron"
         },
         {
           "title": "A tiszások többsége felmondaná a Paks II. megépítéséről szóló szerződést",
@@ -953,15 +1188,6 @@
           "image": "https://s.24.hu/app/uploads/2026/12/d__yt20261220532-e1797785256152-320x180.jpg",
           "category": "Élő",
           "author": "Aranyossy Áron"
-        },
-        {
-          "title": "Ketten meghaltak, miután felrobbant két autó Teherán közelében",
-          "url": "https://24.hu/kulfold/2026/12/20/halottak-robbanas-auto-iran/",
-          "published": "2026-12-20T15:06:00+01:00",
-          "description": "A Fars hírügynökség szerint először egy furgonban történt robbanás, majd a tűz átterjedt egy személyautóra. Műszaki szakértők vizsgálják a robbanás okát.",
-          "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-2296997129-660x371-1-320x180.jpg",
-          "category": "Nagyvilág",
-          "author": "Dienes Gábriel"
         }
       ]
     },
@@ -1075,6 +1301,15 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Leégett egy kerepesi ház, pedig a tűzoltók nem sokkal korábban mindent rendben találtak",
+          "url": "https://hvg.hu/itthon/20261220_a-tuzoltok-mindent-rendben-talaltak-par-ora-mulva-megis-leegett-a-haz",
+          "published": "2026-12-20T20:43:36+00:00",
+          "description": "Az egyedülálló anya, 17 éves fia és 81 éves édesanyja szinte mindenét elveszítette.",
+          "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/05fbda87-26a2-4086-82bf-07405229d394.jpg",
+          "category": "Itthon",
+          "author": "szerzo@hvg.hu (HVG)"
+        },
         {
           "title": "Bejglirecept a miniszterelnöktől? Nos, már ilyen is van",
           "url": "https://hvg.hu/itthon/20261220_bejgli-magyar-peter-video",
@@ -1289,15 +1524,6 @@
           "description": "A királyságban mintegy tíz éve nem hajtottak végre ennyi kivégzést.",
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/09a90754-a989-4c19-955e-286fb7a0b256.jpg",
           "category": "Világ",
-          "author": "szerzo@hvg.hu (HVG)"
-        },
-        {
-          "title": "Dühös madár és sebesült medve: most lehet a legveszélyesebb Trump és Putyin",
-          "url": "https://hvg.hu/360/20261220_nemzetkozi-lapszemle",
-          "published": "2026-12-20T13:16:29+00:00",
-          "description": "Válogatásunk a világlapok írásaiból.",
-          "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/051e7a3e-def5-4c78-b24d-4b454feb83f3.jpg",
-          "category": "hvg360",
           "author": "szerzo@hvg.hu (HVG)"
         }
       ]
