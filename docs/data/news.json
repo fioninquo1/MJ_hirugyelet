@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-20T00:31:01.036043+00:00",
+  "scraped_at": "2026-12-20T00:35:42.095609+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Szomáliak ezreit toloncolhatják ki Amerikából",
+          "url": "https://telex.hu/kulfold/2026/12/19/szomaliak-ezreit-toloncolhatjak-ki-amerikabol-rubio",
+          "published": "2026-12-19T22:02:01+00:00",
+          "description": "Az amerikai kormány régóta támadja a szomáliakat, azok lehetnek most veszélyben, akiknek nincs még zöldkártyájuk.",
+          "image": "https://assets.telex.hu/images/20261219/1797717588-temp-n22rhrqjgtea0klndgi_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Prózai megfejtésre jutott egy amerikai kutató a betlehemi csillagról",
+          "url": "https://telex.hu/techtud/2026/12/19/betlehemi-csillag-karacsony-rejtely-jezus-szuletese-tanulmany",
+          "published": "2026-12-19T21:37:58+00:00",
+          "description": "Aaron M. Adair az összes létező szcenárión átrágta magát, segítségül hívva még ógörög szövegeket is.",
+          "image": "https://assets.telex.hu/images/20261219/1797715858-temp-sceirukb3lm68belogd_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "2027-től már elkezdeni is tilos a horgászatot részegen",
+          "url": "https://telex.hu/belfold/2026/12/19/alkohol-drog-horgaszverseny-horgaszat",
+          "published": "2026-12-19T20:46:20+00:00",
+          "description": "A horgászversenyeken pedig még dohányozni sem szabad.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Román autó rohant egy kamionba az M1-esen, ketten meghaltak",
+          "url": "https://telex.hu/belfold/2026/12/19/baleset-roman-auto-kamion-m1-es-autopalya-karolyhaza",
+          "published": "2026-12-19T20:30:08+00:00",
+          "description": "Nagy dugó alakult ki a sztrádán Károlyháza térségében.",
+          "image": "https://assets.telex.hu/images/20261219/1797712186-temp-rpd6vrdpsvf87ncnjnj_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Az orosz titkosszolgálat kiszolgáltatott ukrajnai gyerekekből és fiatalokból csinált gyilkosokat",
+          "url": "https://telex.hu/kulfold/2026/12/19/orosz-ukran-haboru-kiskoruak-fiatalkoruak-verbuvalasa-fszb-rendorseg-vademeles-gyilkossag",
+          "published": "2026-12-19T20:09:49+00:00",
+          "description": "Az ukrán hatóságok szerint csak idén 60 katonát mérgeztek meg az FSZB által beszervezettek, az elkövetők között több kiskorú is van. 2022 óta 365 eljárás indult 18 év alatti merénylőkkel szemben, akik részben maguk is a háború okozta kiszolgáltatottság áldozatai.",
+          "image": "https://assets.telex.hu/images/20261218/1797577076-temp-rgpdc2ba2mbc9ofoipl_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "Hiába szűzbejglista Magyar Péter, hatalmasat bukna a Bejgzilla-versenyen",
+          "url": "https://telex.hu/zacc/2026/12/19/magyar-peter-bejgli",
+          "published": "2026-12-19T19:57:34+00:00",
+          "description": "A miniszterelnök bejglit sütött, és ránézésre sajnos nagyjából sikerült is neki. Ugyanakkor valahol létezik egy Titokzatos Ötödik Rúd is.",
+          "image": "https://assets.telex.hu/images/20261219/1797710066-temp-lantbgnlghqk5ebmmok_cimlap-normal.jpg",
+          "category": "Zacc",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Szappanos kapus feljött fejelni, gólt szerzett, pontot mentett az Újpest-Fradi-rangadón",
+          "url": "https://telex.hu/sport/2026/12/19/ujpest-ferencvaros-nb1-otp-liga-szappanos",
+          "published": "2026-12-19T19:41:10+00:00",
+          "description": "Nemcsak gólban, hanem létszámban is döntetlen lett a vége, mindkét csapat 10 emberrel fejezte be a meccset.",
+          "image": "https://assets.telex.hu/images/20261219/1797708966-temp-bhc7o1fu9pp7dbddgmo_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Gakpo jött egyszer, Gakpo jött kétszer, a Liverpool nyert eggyel",
+          "url": "https://telex.hu/sport/2026/12/19/liverpool-tottenham-gakpo-szoboszlai-premier-league-angol-foci",
+          "published": "2026-12-19T19:30:07+00:00",
+          "description": "Az ünnepek előtt stabilizálta a Premier League harmadik helyén magát a csapat.",
+          "image": "https://assets.telex.hu/images/20261219/1797708365-temp-74c3lamuk7vmebgpjkn_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "A biotechnológia Švejkjei kihalt farkas feltámasztását ígérték, de az eredmény a kutyához van közelebb",
+          "url": "https://telex.hu/techtud/2026/12/19/colossal-biosciences-dns-modositas-kihalt-allatok-feltamasztasa-gyanus",
+          "published": "2026-12-19T19:12:57+00:00",
+          "description": "Befektetők dollármilliókat helyeztek a Colossal Biosciencesbe, ami még dinószerű tyúkokat is ígért, de első eredményei több mint gyanúsak.",
+          "image": "https://assets.telex.hu/images/20261219/1797707458-temp-5392gf5cnsa12pjgknl_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Azt hitte, hogy ajándékok vannak a csepeli karácsonyfa díszdobozaiban, hát lelopta őket",
+          "url": "https://telex.hu/belfold/2026/12/19/azt-hitte-hogy-ajandekok-vannak-a-csepeli-karacsonyfa-diszdobozaiban-lelopta-oket",
+          "published": "2026-12-19T18:55:06+00:00",
+          "description": "A járókelők riasztották a rendészeket, akik megbírságolták a nőt.",
+          "image": "https://assets.telex.hu/images/20261219/1797706184-temp-kk8pgb35b5g65jbahec_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "NY Times: Az orosz titkosszolgálat állhatott a szerbiai TNT-gyár felrobbanása mögött",
+          "url": "https://telex.hu/kulfold/2026/12/19/orosz-gru-akcio-lehetett-a-szerbiai-tnt-gyar-robbanas",
+          "published": "2026-12-19T18:40:09+00:00",
+          "description": "Amerikai hírszerzési források erősítették meg ezt az amerikai lapnak. A hadüzenet értékű akció komoly dilemma elé állíthatja a szerb kormányt, ami eddig közeli viszonyt ápolt az oroszokkal, de kettős játszmát játszott. Ugyanis közvetítőkön keresztül az ukránokat is ellátták hadianyagokkal.",
+          "image": "https://assets.telex.hu/images/20261219/1797705382-temp-gnvf0921ap034iocfgb_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Biró Zsombor Aurél: Nem keresztény, nem paraszt",
+          "url": "https://telex.hu/karakter/telextarcak/2026/12/19/biro-zsombor-aurel-nem-kereszteny-nem-paraszt-tarcanovella-irodalom",
+          "published": "2026-12-19T18:10:45+00:00",
+          "description": "E heti novellánk egy online szerepjátékból indul, és a szocializmus társadalomromboló hatásainál lyukad ki.",
+          "image": "https://assets.telex.hu/images/20261217/1797520005-temp-cggqolk5rkut3hdibmm_cimlap-normal.jpg",
+          "category": "Telextárcák",
+          "author": "Biró Zsombor Aurél"
+        },
+        {
+          "title": "Ha nem is Bejgzilla, de egy 660 méter hosszú bejglikígyó készült Tiszabőn",
+          "url": "https://telex.hu/zacc/2026/12/19/bejgli-660-meter-rekord-tiszabo",
+          "published": "2026-12-19T17:52:10+00:00",
+          "description": "A település ezzel megdöntötte a közel két évtizedes, több mint 500 méteres magyar rekordot.",
+          "image": "https://assets.telex.hu/images/20261219/1797702398-temp-qvfcr39o0idm2ofdlhd_cimlap-normal.jpg",
+          "category": "Zacc",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Gajdos László legalább egy balatonnyi vizet akar a talajba varázsolni jövőre",
+          "url": "https://telex.hu/belfold/2026/12/19/gajdos-laszlo-elo-kornyezetert-felelos-miniszter-rtl-interju-fakitermeles-vizmegtartas-klima",
+          "published": "2026-12-19T17:35:21+00:00",
+          "description": "Interjút adott az RTL-nek a környezetvédelmi miniszter, aki beszélt a védett erdőkben zajló fakitermelésről és a készülő klímatörvényről is.",
+          "image": "https://assets.telex.hu/images/20261219/1797700809-temp-h16he7m4le5u6cgcnel_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "MIJJJJÁÁÁÚÚÚ! Hivatalosan is Donut, a süket macska nyávog a leghangosabban a világon",
+          "url": "https://telex.hu/zacc/2026/12/19/donut-a-suket-macska-nyavog-a-leghangosabban-a-vilagon",
+          "published": "2026-12-19T16:37:13+00:00",
+          "description": "Ő tartja a szintén népszerű Legtöbb Insta-követővel Rendelkező Süket Macska címet is, 1,1 millió rajongóval.",
+          "image": "https://assets.telex.hu/images/20261219/1797697879-temp-tsv3plcja2us3nedpln_cimlap-normal.jpg",
+          "category": "Zacc",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Feltűnően sietősen megérkezett a második széltender",
+          "url": "https://telex.hu/gazdasag/2026/12/19/szelenerfgia-eromu-mekh-gem-unios-vallalas",
+          "published": "2026-12-19T16:01:48+00:00",
+          "description": "Az ugyan nem feltételezhető, hogy az ünnepnapok alatt sokan dolgoznának vele, de alighanem a kormány még az idén szerette volna javítani az első tender gyenge mérlegét.",
+          "image": "https://assets.telex.hu/images/20261219/1797696028-temp-2p9s1j82aj4tahehagl_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Brückner Gergely"
+        },
+        {
+          "title": "Lassan lemossa Dél-Amerika egy részét a térképről az El Niño",
+          "url": "https://telex.hu/kulfold/2026/12/19/el-nino-peru-ecuador-paraguay-aradasok-esozes-foldcsuszamlas",
+          "published": "2026-12-19T15:59:08+00:00",
+          "description": "Többtucatnyi áldozatuk van a heves esőzésnek és csuszamlásoknak Peruban, Ecuadorban és Paraguayban.",
+          "image": "https://assets.telex.hu/images/20261219/1797695695-temp-sm9jd9mmpkhv3nckoha_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Névvita árnyékolhatja be a Heaven Street Seven újjáalakulását",
+          "url": "https://telex.hu/after/2026/12/19/heaven-street-seven-hs7-abraham-zsolt-nev-bejegyzes-vita",
+          "published": "2026-12-19T15:20:39+00:00",
+          "description": "A zenekar régi tagjai szeretnék, ha a HS7 maradjon az, amit együtt alkottak meg.",
+          "image": "https://assets.telex.hu/images/20261219/1797693574-temp-u9js7hoa7be2dbihahg_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Marék Veronika: Az a gyönyörű az emberi lélekben, hogy ki tudja magát javítani",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/19/marek-veronika-iro-grafikus-interju-veiszer-alinda",
+          "published": "2026-12-19T15:14:01+00:00",
+          "description": "A 89. születésnapját szombaton ünneplő Marék Veronika író, grafikus többek között gyerekkoráról, a Boribon-mesék keletkezéséről, a nőiségéhez való viszonyáról és az elmúlásról beszélt a Friss tinta legutóbbi adásában.",
+          "image": "https://assets.telex.hu/images/20261218/1797593979-temp-saabm7971t394mpdcdo_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Rácz Attila"
+        },
+        {
+          "title": "A Dűne jelmeztervezője kiejtette a száján a dalai láma nevét, Kínában törölték a film vetítéseit",
+          "url": "https://telex.hu/after/2026/12/19/dune-harmadik-resz-kina-betiltotta-dalai-lama-jelmeztervezo",
+          "published": "2026-12-19T15:01:15+00:00",
+          "description": "Jacqueline West azt nyilatkozta, a tibeti vallási vezető ruhája inspirálta őt. Kína viszont veszélyes szeparatista elemnek tartja a lámát.",
+          "image": "https://assets.telex.hu/images/20261219/1797692171-temp-99a3ovqkocud2ecjekn_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "A fideszesek is alig ismerik, mégis első magyarként áll egy uniós EP-frakció élén",
+          "url": "https://telex.hu/kulfold/2026/12/19/eu-europai-parlament-gal-kinga",
+          "published": "2026-12-19T14:57:50+00:00",
+          "description": "Gál Kinga társelnök a Patrióták Európáért frakcióban. Mit lehet róla tudni, mit jelent a társ-frakcióvezetői tisztsége, és miért lesz érdekes a következő néhány hónap ezen a poszton?",
+          "image": "https://assets.telex.hu/images/20261203/1796302388-temp-lgqcctjgpp2b8emjdgj_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Márton Balázs"
+        },
+        {
+          "title": "Hamis vád miatt nyomoz a BRFK a Zsolti bácsi-ügyben",
+          "url": "https://telex.hu/belfold/2026/12/19/bango-sandor-brfk-rendorseg-eljaras-hamis-vad-zsolti-bacsi",
+          "published": "2026-12-19T14:20:05+00:00",
+          "description": "Egyelőre nem gyanúsított meg senkit a rendőrség a Kontrollon elhangzott interjú miatt.",
+          "image": "https://assets.telex.hu/images/20261219/1797689969-temp-agbjk8e55ai17oemhfd_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Még két kamatemelés jöhet az USA-ban, hacsak nem kavar be az MI-pánik",
+          "url": "https://telex.hu/g7/penz/2026/12/19/fed-kamatemeles-inflacio-novekedes-monetaris-politika-usa",
+          "published": "2026-12-19T14:19:16+00:00",
+          "description": "Az infláció az év elején még a vártnál magasabb lehet, de a szigorítások hatására az év végére 2,5 százalék körüli szintre mérséklődhet.",
+          "image": "https://assets.telex.hu/images/20261219/1797689789-temp-dvgmbs0bltt42odpkgh_cimlap-normal.jpg",
+          "category": "Pénz",
+          "author": "Al-Hilal István"
+        },
+        {
+          "title": "Hiába a rengeteg eső, érdemben nem segített a Velencei-tó és a Balaton évek óta halmozódó vízhiányán",
+          "url": "https://telex.hu/techtud/2026/12/19/velencei-to-balaton-esozes-halmozodo-vizhiany",
+          "published": "2026-12-19T14:08:34+00:00",
+          "description": "Novemberben a két tó vízgyűjtőjén 160-204 százalékkal több csapadék esett, mint a sokévi átlag.",
+          "image": "https://assets.telex.hu/images/20261219/1797688167-temp-mgj04smfpe8kbfofglk_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Thüringer Barbara"
+        },
+        {
+          "title": "Nyilvánosak a bakonyi lőtérhatárok, nehezebben tévednek be a túrázók a fegyverek elé",
+          "url": "https://telex.hu/szepkilatas/2026/12/19/bakony-katonai-loter-hatar-turazas-nyilvanos-terkep",
+          "published": "2026-12-19T13:54:32+00:00",
+          "description": "A honvédség közölte lapunkkal: nyitottak a Várpalota felőli túra-összeköttetések javítását célzó egyeztetésekre, de a korábbi túrautak teljes visszaállítására nincs lehetőség.",
+          "image": "https://assets.telex.hu/images/20261216/1797439342-temp-ed64hj3a46049majpjj_cimlap-normal.jpg",
+          "category": "Szépkilátás",
+          "author": "Tenczer Gábor"
+        }
+      ]
     },
     {
       "id": "444",
