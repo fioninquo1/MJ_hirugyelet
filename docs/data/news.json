@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-21T16:31:01.338748+00:00",
+  "scraped_at": "2026-12-21T16:35:35.963752+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Az Alkotmánybíróság szerint „nincs további tennivaló” Patyi András ügynökmúltjával kapcsolatban",
+          "url": "https://telex.hu/ugynokaktak/2026/12/21/patyi-andras-alkotmanybirosag-szakvelemeny-ugynokaktak",
+          "published": "2026-12-21T16:19:21+00:00",
+          "description": "Az alkotmánybíró személye is azonosítható volt nyitottaktak.hu adatbázisában.",
+          "image": "https://assets.telex.hu/images/20261221/1797869883-temp-1k87eqdkcra7bdpnehf_cimlap-normal.jpg",
+          "category": "Ügynökakták",
+          "author": "Szántó-Nagy Bálint"
+        },
+        {
+          "title": "Törvénybe írják, hogyan kaphatnak fizetést a letartóztatott képviselők",
+          "url": "https://telex.hu/belfold/2026/12/21/orszaggyulesi-torveny-letartoztatott-kepviselok-tiszteletdija-hanko-balazs-sesztak-miklos",
+          "published": "2026-12-21T16:14:55+00:00",
+          "description": "Hankó Balázs és Seszták Miklós október óta nem kap fizetést, mert nem volt erre szabály. A Tisza Párt megszüntetné a parlamenti szavazásokról hiányzó képviselők büntetését is.",
+          "image": "https://assets.telex.hu/images/20261221/1797867014-temp-6tde3gatujpb1idbacp_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Cseke Balázs"
+        },
+        {
+          "title": "Csak tavasszal lehet javítani az M76-os útburkolati hibáját, addig a fél pálya zárva marad",
+          "url": "https://telex.hu/belfold/2026/12/21/m76-os-autout-utburkolati-hiba-javitas-csak-tavasszal-balatonszentgyorgyi-feluljaro-fel-palya-lezarva",
+          "published": "2026-12-21T16:13:47+00:00",
+          "description": "A hiba a balatonszentgyörgyi felüljárón keletkezett.",
+          "image": "https://assets.telex.hu/images/20261221/1797869387-temp-spgpuf2dcfe9fclaldm_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Román-kínai pénzből épülhet Magyarország legnagyobb vasútiteherkocsi-gyára",
+          "url": "https://telex.hu/gazdasag/2026/12/21/grampet-debrecen-vagongyar",
+          "published": "2026-12-21T15:30:14+00:00",
+          "description": "A debreceni üzem létrehozására 80 millió eurót költenének.",
+          "image": "https://assets.telex.hu/images/20261221/1797866706-temp-vuojmrl3ptjpdpjojfb_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "A Belügyminisztérium volt államtitkárát érintő ügyben tartottak házkutatásokat és lefoglalásokat",
+          "url": "https://telex.hu/belfold/2026/12/21/a-belugyminiszterium-volt-allamtitkarat-erinto-ugyben-tartottak-hazkutatasokat-es-lefoglalasokat",
+          "published": "2026-12-21T15:23:32+00:00",
+          "description": "A gyanú szerint minisztériumi pénzt költöttek Rétvári Bence személyes kampányára.",
+          "image": "https://assets.telex.hu/images/20261221/1797866545-temp-5jefjukmv2546gcnbmi_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "McKinsey: Még sokáig nő a bolygó energiafogyasztása, a másfél fokot így lehetetlen tartani",
+          "url": "https://telex.hu/gazdasag/2026/12/21/mckinsey-energiafogyasztas-megujulo-dekarbonizacio-foldgaz-nap-szel",
+          "published": "2026-12-21T15:17:12+00:00",
+          "description": "Nem túl szívderítő olyan elemzést olvasni, ami arról szól, hogy az emberiség növeli az energiafogyasztását, és a gáz-, szén-, olajfogyasztásunk is még emelkedhet. Mindamellett minden ilyen jövőkutatásban ott a remény is, hogy hirtelen nagyot váltunk, és ráfordulunk az energiagazdaságos termelésre.",
+          "image": "https://assets.telex.hu/images/20261214/1797262632-temp-h6dm9ha4q8vo8fppmcm_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Brückner Gergely"
+        },
+        {
+          "title": "Házkutatást tartottak az Orbán Viktor közösségi médiás oldalait kezelő cégeknél",
+          "url": "https://telex.hu/belfold/2026/12/21/hazkutatast-tartottak-az-orban-viktor-kozossegi-medias-oldalait-kezelo-cegeknel",
+          "published": "2026-12-21T14:45:49+00:00",
+          "description": "A Nemzeti Nyomozó Iroda munkatársai könyvelési anyagokat és szerződéseket foglaltak le.",
+          "image": "https://assets.telex.hu/images/20261221/1797864209-temp-njct96c13316bbifpkp_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Az Alkotmánybíróság szerint alaptörvény-ellenesek a lex Kubatov egyes pontjai",
+          "url": "https://telex.hu/belfold/2026/12/21/lex-kubatov-torveny-alkotmanybirosag-dontes",
+          "published": "2026-12-21T14:26:14+00:00",
+          "description": "Az AB határozata szerint nem lehet visszamenőleg összeférhetetlenséget megállapítani.",
+          "image": "https://assets.telex.hu/images/20261221/1797846067-temp-i06k6d47ult6fhemlnc_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Közel háromszor annyian nézték meg az új Bosszúállókat, mint a Dűnét a magyar mozikban",
+          "url": "https://telex.hu/after/2026/12/21/kozel-haromszor-annyian-neztek-meg-az-uj-bosszuallokat-mint-a-dunet-a-magyar-mozikban",
+          "published": "2026-12-21T13:50:58+00:00",
+          "description": "A két hollywoodi produkció együttesen több mint 321 ezer nézőt vonzott, és közel egymilliárd forintos jegybevételt termelt.",
+          "image": "https://assets.telex.hu/images/20261221/1797860839-temp-580dfc60oqri4ifodga_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Kersner Máté"
+        },
+        {
+          "title": "Moszkva is részt venne a szerbiai robbanás körülményeinek kivizsgálásában",
+          "url": "https://telex.hu/kulfold/2026/12/21/szerbia-robbanas-nyomozas-moszka-reszvetel",
+          "published": "2026-12-21T13:44:06+00:00",
+          "description": "A New York Times pár napja amerikai hírszerzési forrásokra hivatkozva azt írta, az orosz katonai hírszerző szolgálat a felelős a robbanásért.",
+          "image": "https://assets.telex.hu/images/20261221/1797860616-temp-gjsnn8egd3hj1hpilnh_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Mi történt pontosan, amiért a norvégok megóvták a magyarok elleni bronzmeccset?",
+          "url": "https://telex.hu/sport/2026/12/21/noi-kezi-eb-norveg-ovas-elutasitas-mi-tortent",
+          "published": "2026-12-21T13:40:25+00:00",
+          "description": "Egyszerű bírói tévedésre hivatkozva nem lehet óvni, de a női kézilabda-válogatott meccsén nem ez történt. Jól jártunk az ítélettel, de Norvégia nem véletlenül reklamált az Eb-n.",
+          "image": "https://assets.telex.hu/images/20261221/1797857994-temp-ck83vpg52dl6apaangb_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "Egész fajok tűnnek el kozmikus, falánk űrbálnák gyomrában és beleiben",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/21/markovics-botond-bionautak-a-vegtelenben-kritika",
+          "published": "2026-12-21T13:34:54+00:00",
+          "description": "Markovics Botond új regényében a bugyogó testnedvek örvényében, menekülések közepette is marad idő moralizálásra az élet szentségéről. Kritika.",
+          "image": "https://assets.telex.hu/images/20261216/1797430090-temp-vruufl4bgnt0dnlogib_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Nagy Judit Áfonya"
+        },
+        {
+          "title": "Az eredeti értéke töredékéért viheti az állam az MNB balatonakarattyai üdülőjét",
+          "url": "https://telex.hu/gazdasag/2026/12/21/magyar-nemzeti-bank-udulo-balatonakarattya",
+          "published": "2026-12-21T13:18:10+00:00",
+          "description": "A Matolcsy-korszak szimbolikus ingatlanának eladása hatalmas veszteséget okozhat a Nemzeti Banknak, ha végre létrejön az üzlet.",
+          "image": "https://assets.telex.hu/images/20261221/1797858986-temp-sh15apo6h5hvfdgblcc_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Zách Dániel"
+        },
+        {
+          "title": "Az ombudsman szerint Lannert Judit megsértette a felsőoktatási autonómiát a közszolgálati egyetem pedagógusképzésének megszüntetésével",
+          "url": "https://telex.hu/belfold/2026/12/21/ombudsman-jelentes-lannert-judit-nke-laptorvenyben-rogzitett-onallosag",
+          "published": "2026-12-21T13:00:04+00:00",
+          "description": "A jelentés szerint a miniszter megsértette az NKE Alaptörvényben rögzített önállóságát, amikor az egyetem döntésének bekérése nélkül terjesztette elő a tanárképzés megszüntetését érintő törvényjavaslatot.",
+          "image": "https://assets.telex.hu/images/20261221/1797857941-temp-galkhupph1aedbedgdc_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Presser Gáborral, Neurotic-revüvel és új nagyszínpaddal érkezik a 2027-es Fishing on Orfű",
+          "url": "https://telex.hu/after/2026/12/21/teljes-a-2027-es-fishing-on-orfu-programja-presser-neurotic",
+          "published": "2026-12-21T12:44:43+00:00",
+          "description": "A fesztiválra ismét több programmal készül a Telex After, az egyik színpad utolsó napi programját DJ-zéssel zárjuk.",
+          "image": "https://assets.telex.hu/images/20261221/1797853640-temp-crfsuuua9ptb6gjkfeg_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Bányász Dorka"
+        },
+        {
+          "title": "Csak a gyulai kórházban vették észre, hogy meghalt a mentőautóban az Orosházáról szállított beteg",
+          "url": "https://telex.hu/belfold/2026/12/21/mentoauto-szallitas-beteg-halal-oroshaza-gyula-korhaz-eszleles",
+          "published": "2026-12-21T12:18:56+00:00",
+          "description": "A kórház a Telexnek megerősítette, hogy a mentők érkezésekor az ügyeletes orvos vette észre, hogy a beteg már nem él. Az OMSZ kivizsgálja az esetet.",
+          "image": "https://assets.telex.hu/images/20261221/1797856018-temp-kgt1b2mmhdld1gmehak_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "255 BYD személyautó égett le egy spanyol kikötőben, a viharos tenger hullámai miatt",
+          "url": "https://telex.hu/techtud/2026/12/21/villanyauto-tuz-spanyolorszag-byd-vihar",
+          "published": "2026-12-21T12:02:53+00:00",
+          "description": "Az autók egy részét a sós víz, a többit viszont a hullámtörő fal törmelékei tették tönkre.",
+          "image": "https://assets.telex.hu/images/20261221/1797853798-temp-35oghcgitjgm1dphajg_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Zách Dániel"
+        },
+        {
+          "title": "A fideszes Palóc André a gyárbezárásokról kérdezett, Magyar Péter a KSH októberi jelentését lobogtatta",
+          "url": "https://telex.hu/belfold/2026/12/21/parlamenti-ules-kozvetites-lex-kubatov-oktatasi-egeszsegugyi-torvenyek",
+          "published": "2026-12-21T12:02:33+00:00",
+          "description": "Korábban a Mi Hazánk frakcióvezetője kifogásolta, hogy miközben ő két ügyben is megdicsérte a kormányt, a miniszterelnök személyeskedéssel reagált. Élesen bírálta azt is, hogy Magyar Péter Dúró Dóra öltözékén gúnyolódott.",
+          "image": "https://assets.telex.hu/images/20261221/1797864579-temp-5uiua1dsla9q7lnbpnn_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Telex"
+        },
+        {
+          "title": "Elfogadja a kormány 7,5 milliárdos hitelét Miskolc",
+          "url": "https://telex.hu/belfold/2026/12/21/miskolc-7-5-milliard-forint-kormanyhitel-elfogadas",
+          "published": "2026-12-21T11:38:56+00:00",
+          "description": "A kölcsönt három éven belül kell visszafizetnie a miskolci önkormányzatnak.",
+          "image": "https://assets.telex.hu/images/20261221/1797853061-temp-2hnk96f6r2cu9nlmdpk_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Magyar Péter: Rajtunk, a többségen is múlik, hogy mennyi szeretet lesz az országban",
+          "url": "https://telex.hu/video/2026/12/21/parlament-magyar-peter-karacsony-fidesz",
+          "published": "2026-12-21T11:19:11+00:00",
+          "description": "Évet értékelnek, tanulságokat vonnak le a pártok, és készülnek a 2027-es változásokra. A Fidesz évzáróján Orbán csak vendégként volt jelen, a Tisza támogatottságán egyelőre nem látszanak a vizsgálóbizottsági fiaskók. Parlamenti közvetítésünk előtt az elmúlt napok történéseit elemezzük.",
+          "image": "https://assets.telex.hu/images/20261221/1797847257-temp-9tr9tr9j7e2iegnjcml_cimlap-normal.jpg",
+          "category": "Videó",
+          "author": "Simor Dániel"
+        },
+        {
+          "title": "Geotermikus kutatásba kezd a Mol Budapesten, megkapta a hatósági engedélyt hozzá",
+          "url": "https://telex.hu/gazdasag/2026/12/21/geotermikus-kutatasba-kezd-a-mol-budapesten-megkapta-a-hatosagi-engedelyt-hozza",
+          "published": "2026-12-21T11:17:09+00:00",
+          "description": "A vállalat azt írta, a legjobb forgatókönyv esetén 2030-ban indulhatna el a geotermikus hőtermelés.",
+          "image": "https://assets.telex.hu/images/20261221/1797855370-temp-gn7re43rb40n3mnmacc_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Iván-Nagy Szilvia"
+        },
+        {
+          "title": "Kibertámadás érte a belga adóhatóságot, 600 ezer ember adatai szivároghattak ki",
+          "url": "https://telex.hu/kulfold/2026/12/21/belga-adohatosag-kibertamadas-szemelyes-adatok",
+          "published": "2026-12-21T11:08:26+00:00",
+          "description": "27 ezer esetben az érintettek bankszámlaszáma is a támadók kezébe kerülhetett.",
+          "image": null,
+          "category": "Külföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Elutasították a norvégok óvását, bronzérmes a magyar női kézilabda-válogatott az Európa-bajnokságon",
+          "url": "https://telex.hu/sport/2026/12/21/noi-kezilabda-magyarorszag-norvegia-bronzmeccs-ovas",
+          "published": "2026-12-21T11:03:22+00:00",
+          "description": "A norvég csapat a vasárnapi mérkőzés lefújása után nyújtotta be kérelmét a nemzetközi szövetséghez.",
+          "image": "https://assets.telex.hu/images/20261221/1797848154-temp-kuo71mpqsb7aegcffbl_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Zách Dániel"
+        },
+        {
+          "title": "A helyközi vonatok újraindulhattak a krími hídon, de a távolsági vonatok és autók helyett kompok járnak",
+          "url": "https://telex.hu/kulfold/2026/12/21/krim-kercsi-hid-helykozi-vonat-kozlekedes-autoforgalom-lezaras",
+          "published": "2026-12-21T10:44:33+00:00",
+          "description": "Az autóforgalom a novemberi ukrán támadások óta szünetel a Krímet Oroszországgal összekötő kercsi hídon.",
+          "image": "https://assets.telex.hu/images/20261221/1797849841-temp-latij7pmfmbiejjdinp_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "Kórházi gyógyszertár nevével visszaélő webshopot kezdtek vizsgálni, 35 raklapnyi étrend-kiegészítőt találtak",
+          "url": "https://telex.hu/gazdasag/2026/12/21/nebih-hatosagi-ellenorzes-etrend-kiegeszito",
+          "published": "2026-12-21T10:27:26+00:00",
+          "description": "A Nébih és a NAV közösen járt el az ügyben, utóbbi több adóügyi jogsértést is talált.",
+          "image": "https://assets.telex.hu/images/20261221/1797850681-temp-8c2j9pk7ejcd5mfkocp_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Iván-Nagy Szilvia"
+        }
+      ]
     },
     {
       "id": "444",
@@ -257,6 +483,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Ókovács Szilveszter szerint nem létezik a felmondásában említett jelentés",
+          "url": "https://index.hu/kultur/2026/12/21/okovacs-szilveszter-magyar-allami-operahaz-tarr-zoltan-atvilagitas-jelentes/",
+          "published": "2026-12-21T16:33:00+00:00",
+          "description": "A volt főigazgató részleteket közölt a minisztériummal folytatott levelezéséből.",
+          "image": "https://kep.index.hu/1/0/7144/71444/714445/71444581_5267993_d63ea0800eb303c61532c175d00ad70f_wm.jpg",
+          "category": "Kultúr",
+          "author": null
+        },
+        {
           "title": "Rétvári Bence kampányához készülhettek anyagok a Belügyminisztériumban, házkutatásokat tartottak",
           "url": "https://index.hu/belfold/2026/12/21/belugyminiszterium-valasztasi-kampany-hazkutatas-hutlen-kezeles/",
           "published": "2026-12-21T16:28:00+00:00",
@@ -470,15 +705,6 @@
           "description": "",
           "image": "https://kep.index.hu/1/0/7303/73033/730332/73033217_1d4bd8b3e7cf76184d27e1adae104190_wm.jpg",
           "category": "Mindeközben",
-          "author": null
-        },
-        {
-          "title": "Válságban az Apple, a kutyának sem kell a méregdrága kütyüjük",
-          "url": "https://index.hu/techtud/2026/12/21/apple-vision-pro-kivezetese-keszlethiany-bukas/",
-          "published": "2026-12-21T13:11:00+00:00",
-          "description": "Minden jel arra utal, hogy alig három év után kivezetik a kínálatból.",
-          "image": "https://kep.index.hu/1/0/7299/72995/729958/72995811_5376689_6b8a4b5a315a3f8c6ac40e6542a3e00f_wm.jpg",
-          "category": "Tech-tudomány",
           "author": null
         }
       ]
@@ -739,6 +965,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Téveszméktől vezérelve három célzott lövést adott le a nagyteveli polgármesterre, vádat emeltek ellene",
+          "url": "https://24.hu/belfold/2026/12/21/emberules-kiiserlete-teveszme-vademeles-polgarmester/",
+          "published": "2026-12-21T17:34:00+01:00",
+          "description": "A 77 éves elkövetőt előre eltervezett emberölés kísérletével vádolják.",
+          "image": "https://s.24.hu/app/uploads/2026/12/kepernyokep-2026-12-21-173024-e1797870803300-320x179.jpg",
+          "category": "Belföld",
+          "author": "Kassai Zsigmond"
+        },
+        {
           "title": "Szeptember óta le van zárva az M76-os fele, tavaszig így is marad",
           "url": "https://24.hu/belfold/2026/12/21/m76-autout-burkolathiba-lezaras-tavaszi-javitas/",
           "published": "2026-12-21T17:18:00+01:00",
@@ -952,15 +1187,6 @@
           "description": "A miniszterelnök bírálta Toroczkai Lászlót a végrehajtási visszaéléseket vizsgáló bizottság vezetéséért és a korlátozó eljárási szabályokért, felróva neki, hogy az üléseken mindössze két kérdés feltevését engedélyezte.",
           "image": "https://s.24.hu/app/uploads/2026/12/central-1111860904-2-e1797853600653-320x180.jpg",
           "category": "Élő",
-          "author": "24.hu"
-        },
-        {
-          "title": "Félelmetes: a méhek inváziója miatt hason kúsztak az öltöző felé a játékosok",
-          "url": "https://24.hu/sport/foci/2026/12/21/benini-foci-mehtamadas-felbeszakadt-merkozes/",
-          "published": "2026-12-21T14:43:00+01:00",
-          "description": "Vasárnap félbeszakadt egy afrikai bajnoki futballmérkőzés.",
-          "image": "https://s.24.hu/app/uploads/2026/12/benin-320x180.jpg",
-          "category": "Foci",
           "author": "24.hu"
         }
       ]
@@ -1322,6 +1548,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Nagy változások jönnek a TV2 népszerű műsorában, a nézők is jól járhatnak",
+          "url": "https://www.origo.hu/teve/2026/12/tv2-alomotthon-musor-valtozas-hatodik-evad",
+          "published": "2026-12-21T17:30:00+01:00",
+          "description": "Februárban indul Az Álomotthon hatodik évada.",
+          "image": "https://cdn.origo.hu/2026/12/sA3HmLq2nUYd4WSmX3kJ9yOLP1Q31yGzY1HhYMTW1N0/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yMS9iZjlkN2U1ZjVjMzI2YTFmMGYzODY0NmYzNmVlNjkxZDM0ODcwYzAzZDUyMGE5YTM4MzMxZDc2MGUxYjc4ZWE0.webp",
+          "category": "tv2",
+          "author": null
+        },
+        {
           "title": "Padlófűtés mellett hamarabb kiszáradhat a karácsonyfa – így óvhatod meg a fenyőt",
           "url": "https://www.origo.hu/eletmod/2026/12/karacsonyfa-apolasa-padlofutes-kiszaradas-ontozes",
           "published": "2026-12-21T17:15:00+01:00",
@@ -1405,10 +1640,10 @@
         {
           "title": "Megszületett a döntés Kubatov Gábor FTC-elnöki jövőjéről",
           "url": "https://www.origo.hu/sport/sport-futball/2026/12/kubatov-gabor-ftc-elnok-alkotmanybirosag-dontes",
-          "published": "2026-12-21T16:22:00+01:00",
-          "description": "Kubatov Gábor továbbra is az FTC elnöke maradhat, a testület részben alaptörvény-ellenesnek találta az úgynevezett lex Kubatovként ismert jogszabályt.",
-          "image": "https://cdn.origo.hu/2026/12/RisnupcZ362qWmtPBNIZ7dlUsnvrC1cp3HRIMhWMLIg/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yNC83ODU3NmQwMGUyNDk0NTRhMTk2MGFlNmIyOGVjNzdjNmQxMzQ1ZjFkMzAxOThlNGQ4YjI0NWViZWMyMzYzNjFh.webp",
-          "category": "Kubatov Gábor",
+          "published": "2026-12-21T15:22:42+00:00",
+          "description": null,
+          "image": null,
+          "category": "Sport",
           "author": null
         },
         {
@@ -1535,15 +1770,6 @@
           "description": null,
           "image": null,
           "category": "Tudomany",
-          "author": null
-        },
-        {
-          "title": "Születésnapján kapott jó hírt a kórházból a rákbeteg magyar kézilabdaedző",
-          "url": "https://www.origo.hu/sport/sport-csapat/2026/12/zsiga-gyula-beteg-hasnyalmirigy-rak-kezilabda-edzo-hir",
-          "published": "2026-12-21T13:30:00+00:00",
-          "description": null,
-          "image": null,
-          "category": "Sport",
           "author": null
         }
       ]
