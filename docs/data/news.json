@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-27T06:10:40.183708+00:00",
+  "scraped_at": "2026-12-27T06:15:44.993401+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Nagy-Britanniában vannak Európa legkedveltebb kempingjei, Magyarország a középmezőnyben végzett",
+          "url": "https://telex.hu/szepkilatas/2026/12/27/europa-kemping-rangsor-ertekelesek-panaszok",
+          "published": "2026-12-27T06:03:36+00:00",
+          "description": "Húszezernél is több kemping Google-értékelését gyűjtötték össze. Itthon egy palkonyai birtok végzett az élen.",
+          "image": "https://assets.telex.hu/images/20261222/1797944076-temp-pldt5g3ne99qemkbkbk_cimlap-normal.jpg",
+          "category": "Szépkilátás",
+          "author": "Tenczer Gábor"
+        },
+        {
+          "title": "A jobb lehetőségek legyőzték a megszokást, győztek a revizionisták Attalán",
+          "url": "https://telex.hu/belfold/2026/12/27/attala-somogy-megye-valtas",
+          "published": "2026-12-27T05:50:22+00:00",
+          "description": "A 700 fős Tolna megyei Attalán népszavazáson döntöttek arról, hogy ők inkább Somogy megyéhez szeretnének tartozni. Az idősebbek eleve oda tartozónak érzik magukat, miután a falut 1975-ben tették csak át Tolnába, a fiatalabbak pedig főleg praktikus szempontok szerint döntöttek. De egy évet még akk...",
+          "image": "https://assets.telex.hu/images/20261222/1797947373-temp-k4dfhktfppnf6mpjkhi_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Molnár Vilmos"
+        },
+        {
+          "title": "A tanár nem egyszemélyes harcos, társadalmi párbeszédet kell folytatni a feladatairól",
+          "url": "https://telex.hu/g7/podcast/2026/12/27/tanarkepzes-kozoktatas-feladatok-tarsadalmi-parbeszed",
+          "published": "2026-12-27T05:49:43+00:00",
+          "description": "Dúll Andrea, az ELTE PPK dékánja és Rapos Nóra, az ELTE Tanárképzési Bizottságának elnöke volt a G7 Dirik podcast vendége, akikkel arról beszélgettünk, hogyan kellene újragondolni a tanári szerepet és a tanárképzést.",
+          "image": "https://assets.telex.hu/images/20261226/1798271445-temp-1vh920i4lqs30agfjpj_cimlap-normal.jpg",
+          "category": "Podcast",
+          "author": "Hobot Péter"
+        },
+        {
+          "title": "Hitler nem akart gratulálni a magyar zsidó birkózónak, inkább visszafordult a csarnokból",
+          "url": "https://telex.hu/eszkombajn/2026/12/27/magyar-zsido-birkozo-hitler-visszafordult-berlini-olimpia",
+          "published": "2026-12-27T05:49:16+00:00",
+          "description": "Kárpáti Károlyt feldühítette, hogy az olimpiai döntő előtt kapott egy bajnokról készült autogramkártyát a német riválisa, Wolfgang Ehrl aláírásával. Végül ő szerezte meg az első magyar aranyérmet az 1936-os berlini olimpián.",
+          "image": "https://assets.telex.hu/images/20261223/1798015686-temp-28bq64j0ceak5nlladi_cimlap-normal.jpg",
+          "category": "Észkombájn",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "Horváth András Dezső: Új tenger (részlet)",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/27/horvath-andras-dezso-uj-tenger-reszlet",
+          "published": "2026-12-27T05:49:01+00:00",
+          "description": "Az Új tenger névtelen főhősének választania kell: a hűség és csendes boldogtalanság, vagy az árulás és mindent felülíró szenvedély. Horváth András Dezső regénye egy mindent megváltoztató találkozás részleteit meséli el. Olvasson bele!",
+          "image": "https://assets.telex.hu/images/20261215/1797346165-temp-764jl774j4hp3kcfnch_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Karakter"
+        },
+        {
+          "title": "Lángolt egy hajó az újpesti Duna-szakaszon",
+          "url": "https://telex.hu/belfold/2026/12/26/hajo-langol-ujpesten-tuz-iv-kerulet-duna",
+          "published": "2026-12-26T21:49:11+00:00",
+          "description": "A hajó gázpalackjait mesterlövésznek kellett kilőnie.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Harminc éve beleégett az emberek emlékezetébe, mégis máig megoldatlan a karácsonykor megölt JonBenét Ramsey ügye",
+          "url": "https://telex.hu/kulfold/2026/12/26/jonbenet-ramsey-megoldatlan-gyilkossag-rejtely-30-eves-evfordulo-bunugy-vademeles-nyomozas-dns-birosag",
+          "published": "2026-12-26T21:44:09+00:00",
+          "description": "A coloradói kislány meggyilkolását 1996 óta a true crime irodalom legismertebb ügyei között tartják számon. Bár többször is úgy tűnt, hogy hajszálra van a rendőrség az igazságtól, az ellentmondásos nyomok miatt azóta sem tisztázódott a rejtély.",
+          "image": "https://assets.telex.hu/images/20261211/1796988283-temp-fvvubh2dd4rb7cnponk_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Bozsó Ágnes"
+        },
+        {
+          "title": "A tajvani vonat ablakából videózták le, ahogy kisiklik alattuk a szerelvény",
+          "url": "https://telex.hu/kulfold/2026/12/26/vonat-kisiklas-tajvan",
+          "published": "2026-12-26T21:20:07+00:00",
+          "description": "Egyszer csak ugrálni kezdett a vonat.",
+          "image": "https://assets.telex.hu/images/20261226/1798319943-temp-gqsatoulb0gl3gcmcel_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Orosz drón hatolt be a lengyel légtérbe, majd lezuhant",
+          "url": "https://telex.hu/kulfold/2026/12/26/orosz-dron-lengyel-legter-lezuhant-orosz-ukran-haboru",
+          "published": "2026-12-26T20:35:27+00:00",
+          "description": "Hrubieszów településtől nem messze esett le az orosz eszköz, előtte riadóztatták a lakosságot is.",
+          "image": "https://assets.telex.hu/images/20261226/1798317284-temp-5u9c837jlrmgcgbcgfc_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "A jingle bellsező extábornok, az influenszergeneráció és a botránycsinálást az EP-be exportáló képviselők",
+          "url": "https://telex.hu/kulfold/2026/12/26/europai-parlament-kepviselok-fiatalok-volt-kormanyfok-botranyok-gyujtes",
+          "published": "2026-12-26T19:57:16+00:00",
+          "description": "A 2024-2029-es európai parlamenti ciklus feléhez közeledve megnéztük, hogy kik azok, akik nem csak a politikai teljesítményük miatt kaptak figyelmet az utóbbi időben Strasbourgban.",
+          "image": "https://assets.telex.hu/images/20261201/1796143961-temp-a1cdakm4jscf5goalhn_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Szántó-Nagy Bálint"
+        },
+        {
+          "title": "Szoboszlai-gólpassz is kevés volt a Hull ellen, ikszelt a Liverpool",
+          "url": "https://telex.hu/sport/2026/12/26/hull-city-liverpool-premier-league-szoboszlai-kerkez",
+          "published": "2026-12-26T19:36:58+00:00",
+          "description": "Idegenben nem tudták megverni a Premier League egyik középcsapatát.",
+          "image": "https://assets.telex.hu/images/20261226/1798313678-temp-2k9a8nj2nechapnmaem_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Szokatlan fehér csapadék fedheti be északkeletet",
+          "url": "https://telex.hu/belfold/2026/12/26/havazas-ho-eshet-eszakkeleten-idojaras",
+          "published": "2026-12-26T18:46:06+00:00",
+          "description": "Egyes részeken havazásba válthat az eső hétfőre virradóra, a csúcsokon még meg is maradhat a hó, máshol azonban hamar elolvad.",
+          "image": "https://assets.telex.hu/images/20261226/1798310693-temp-8em1v8hfvq1a0inldmm_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Karácsonykor filmeztek le Kubához közel egy amerikai hadihajót",
+          "url": "https://telex.hu/kulfold/2026/12/26/amerikai-hadihajo-kubai-partok-karacsony",
+          "published": "2026-12-26T18:06:24+00:00",
+          "description": "Az amerikaiak már jelezték a héten, hogy hadgyakorlatok lesznek, miközben fokozódik a feszültség a térségben.",
+          "image": "https://assets.telex.hu/images/20261226/1798308305-temp-c4r2u457l9q9dlgpnme_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "RTL: A Nemzeti Védelmi Szolgálat intézkedik a sürgősségin meghalt nő ügyében tett gyűlöletkeltő kommentek miatt",
+          "url": "https://telex.hu/belfold/2026/12/26/bajcsy-zsilinszky-korhaz-meghalt-47-eves-no-nvsz",
+          "published": "2026-12-26T18:01:29+00:00",
+          "description": "Az orvosi kamara feljelentést tett több életellenes cselekményre buzdító komment miatt.",
+          "image": "https://assets.telex.hu/images/20261226/1798307922-temp-qgrhbb23psks5agieoa_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Erős a felhozatal a 2026-os Bejgzilla-versenyben, meglepő módszert vetett be a győztes",
+          "url": "https://telex.hu/zacc/2026/12/26/bejgli-bejgzilla-bejglinferno-bejgathlon-2026-karacsony-fotok",
+          "published": "2026-12-26T17:42:40+00:00",
+          "description": "Olvasóink szerencsére továbbra sem tanulnak a hibáikból, és tepsiszám gyártják a Bejgzillákat. Idén színre lépett Flódzilla és Zserbzilla is, sőt egy egész szakasz Hókifzilla is készült.",
+          "image": "https://assets.telex.hu/images/20261226/1798283164-temp-7rj73i7tjqok3offgco_cimlap-normal.jpg",
+          "category": "Zacc",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Nem győz visszakozni a karácsonyt betiltó Maldív-szigetek",
+          "url": "https://telex.hu/kulfold/2026/12/26/maldiv-szigetek-karacsony-betiltasa-amerikai-turistak",
+          "published": "2026-12-26T16:56:54+00:00",
+          "description": "Amerikából is kapott kritikát az utasítás, ami szerint nem lehetne kitenni karácsonyfát vagy Mikulásnak öltözni.",
+          "image": "https://assets.telex.hu/images/20261226/1798304027-temp-bc7b4lh3fliu2midkne_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Iszlamista fegyveresek öltek meg 56 csádi katonát",
+          "url": "https://telex.hu/kulfold/2026/12/26/csad-56-halott-osszecsapasok-boko-haram",
+          "published": "2026-12-26T16:53:16+00:00",
+          "description": "A Boko Haram tagjai a Csád-tó közelében támadták meg a kormányerőket.",
+          "image": "https://assets.telex.hu/images/20261226/1798303910-temp-t187sr8rlk9tbmpkbmn_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Egy apa és a fia letért a pályáról a Dachstein West síterepen, lavina sodorta el őket",
+          "url": "https://telex.hu/kulfold/2026/12/26/dachstein-west-apa-es-17-eves-fia-sieles-felmeztelenul",
+          "published": "2026-12-26T16:01:31+00:00",
+          "description": "A szűzhóban síelő férfi és fiú valószínűleg maga okozta a lavinát.",
+          "image": "https://assets.telex.hu/images/20261226/1798300795-temp-k1n4ujdlu5vtaehkhid_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Weiler Vilmos"
+        },
+        {
+          "title": "Egy 15 éves coloradói pomponlány 1970-ben eltűnt, a feltételezett gyilkosát most 75 évesen fogták el",
+          "url": "https://telex.hu/kulfold/2026/12/26/marilee-burt-1970-es-gyilkossag-pompon-lany-william-lewis-dns-genealogia",
+          "published": "2026-12-26T15:57:52+00:00",
+          "description": "Különleges DNS-alapú módszer vezetett el a férfihez, akinek nyomait megtalálták Marilee Burt testén.",
+          "image": "https://assets.telex.hu/images/20261226/1798300594-temp-jgodtefqs0kb1obaemj_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Pimaszul hangzik, de fogadásból bármikor meg tudnánk írni húsz dalt két óra alatt",
+          "url": "https://telex.hu/after/2026/12/26/sztevanovity-zoran-dusan-presser-50-eves-baratsag-unneplese-es-kozos-beszelgetes-a-zenerol-a-kozmedia-csatornajan",
+          "published": "2026-12-26T15:38:50+00:00",
+          "description": "Ötven éve mutatták be az Apám hittét, Presser Gábor, Sztevanovity Dusán és Zorán első közös dalát. Az évforduló alkalmából felidézték, hogyan indult Zorán szólókarrierje, miért telefonált Presser az éjszaka közepén Dusánnak egy-egy dalszöveg miatt, és hogyan élte túl a barátságuk az alkotói konfl...",
+          "image": "https://assets.telex.hu/images/20261221/1797853213-temp-a37vghd90qtrfloifao_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Szente Katica"
+        },
+        {
+          "title": "Bőröndnyelő Mazda, példásan rugózó Citroën, kézi váltós élményt nyújtó Ford – de mitől a legjobb a Kia?",
+          "url": "https://telex.hu/techtud/2026/12/26/citroen-c5-aircross-ford-kuga-kia-sportage-mazda-cx-5-osszehasonlito-teszt",
+          "published": "2026-12-26T15:38:31+00:00",
+          "description": "Négy kompakt szabadidő-autót próbáltunk ki a legújabbak közül, hogy megtudjuk, mire számíthat, aki legfeljebb 12 millió forintért vásárolhat, és mit kap, aki több mint 17 milliót költhet.",
+          "image": "https://assets.telex.hu/images/20261202/1796197501-temp-45bs71g8vscubaioiln_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "autóMAGAZIN"
+        },
+        {
+          "title": "Shannon Cline karambolozott, ellopott egy nyerges vontatót, majd ámokfutást rendezett Tennessee-ben",
+          "url": "https://telex.hu/kulfold/2026/12/26/kamion-nyerges-vontato-uldozes-usa-tennessee-shannon-cline",
+          "published": "2026-12-26T15:03:40+00:00",
+          "description": "Egy pickupot is felborított a több megyén át üldözött férfi, az akció során hárman sérültek meg.",
+          "image": "https://assets.telex.hu/images/20261226/1798297377-temp-0foh8jhpakdj2obnbce_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Havazás miatt lett fehér a karácsony az ausztrál nyárban",
+          "url": "https://telex.hu/kulfold/2026/12/26/ausztralia-feher-karacsony-havazas-nyaron-snowy-mountains",
+          "published": "2026-12-26T14:41:29+00:00",
+          "description": "Trópusi párás légtömegek és fagyos levegő, ha találkoznak.",
+          "image": "https://assets.telex.hu/images/20261226/1798296054-temp-gf22nnjhjl1l8ljhglp_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        },
+        {
+          "title": "Védett övezettel garantálnák, hogy a Skót-felföldön továbbra is szabad szemmel látszódjon a Tejútrendszer",
+          "url": "https://telex.hu/techtud/2026/12/26/skocia-csillagaszat-ovezet-fenyszennyezes",
+          "published": "2026-12-26T14:32:11+00:00",
+          "description": "Amatőr csillagászok és asztrofotósok indítottak kezdeményezést, hogy Skócia legsötétebb egei mentesek is maradjanak a fényszennyezés hatásaitól.",
+          "image": "https://assets.telex.hu/images/20261226/1798295491-temp-3umplvge0r9j9eponbp_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Flachner Balázs"
+        },
+        {
+          "title": "Milyen gyakran is szólítanak fel békére, miközben háborút akarnak! – üzente XIV. Leó vatikáni imájában",
+          "url": "https://telex.hu/kulfold/2026/12/26/xiv-leo-papa-urangyala-december-26-vatikan-szent-istvan-beke-haboru",
+          "published": "2026-12-26T14:22:06+00:00",
+          "description": "Az ősegyház szentjére, Istvánra emlékezett meg a pápa imádságában.",
+          "image": "https://assets.telex.hu/images/20261226/1798294754-temp-93g5bpl49ffk6phhojk_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Molnár Zoltán"
+        }
+      ]
     },
     {
       "id": "444",
@@ -257,6 +483,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Úgy tűnik, Kerkez Milos főbenjáró bűnt követett el Szoboszlai Dominik ellen",
+          "url": "https://index.hu/sport/futball/2026/12/27/szoboszlai-dominik-kerkez-milos-golorom-haj-liverpool/",
+          "published": "2026-12-27T06:11:00+00:00",
+          "description": "A válogatott csapatkapitánya azonnal félrelökte csapattársa kezét, sőt még egy taslit is adott neki.",
+          "image": "https://kep.index.hu/1/0/7312/73122/731228/73122825_5385979_6cd3fde413b2ed23881a38b4255e65ad_wm.jpg",
+          "category": "Futball",
+          "author": null
+        },
+        {
           "title": "Űrherceg és pingpongbajnok, 31 éves lett a franciák amerikai kedvence",
           "url": "https://index.hu/kultur/2026/12/27/timothee-chalamet-szuletesnap-kviz-dune-sztar/",
           "published": "2026-12-27T06:09:00+00:00",
@@ -470,15 +705,6 @@
           "description": "Nem áll le a katonai utánpótlás.",
           "image": "https://kep.index.hu/1/0/7311/73115/731157/73115765_5385437_867abc86495bcf25a09b53ddffc6597f_wm.jpg",
           "category": "Külföld",
-          "author": null
-        },
-        {
-          "title": "Krizbai Teca: „Most egy kicsit újra kell kezdenem az életemet”",
-          "url": "https://index.hu/mindekozben/poszt/2026/12/26/krizbai-teca-most-egy-kicsit-ujra-kell-kezdenem-az-eletemet-/",
-          "published": "2026-12-26T18:10:13+00:00",
-          "description": "",
-          "image": "https://kep.index.hu/1/0/7312/73121/731216/73121637_09b05867c52f23da568a2a08c06ea8f6_wm.png",
-          "category": "Mindeközben",
           "author": null
         }
       ]
@@ -739,6 +965,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Szívproblémákkal küzd és sokat fogyott a 83 éves Chevy Chase",
+          "url": "https://24.hu/elet-stilus/2026/12/27/chevy-chase-egeszsegi-allapota-fogyas-szivproblema-karacsonyi-vakacio/",
+          "published": "2026-12-27T07:12:00+01:00",
+          "description": "A Karácsonyi vakáció sztárjának nemrég egészségi állapota miatt kellett lemondania egy közönségtalálkozót. Felesége szerint a színész már gyógyul.",
+          "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-2252587643-e1798351739462-320x180.jpg",
+          "category": "Kikapcs",
+          "author": "Besenyei Balázs"
+        },
+        {
           "title": "Két hónappal Vucic bukása után új elnököt választ Szerbia",
           "url": "https://24.hu/kulfold/2026/12/27/szerbia-elnokvalasztas-allamfo-vucic-elszamoltatas/",
           "published": "2026-12-27T07:01:00+01:00",
@@ -883,13 +1118,13 @@
           "author": "Futó Csaba"
         },
         {
-          "title": "L. Ritók Nóra: Nem élhető ország, ahol ekkora különbség lehet gyerek és gyerek között",
-          "url": "https://24.hu/belfold/2026/12/26/l-ritok-nora-elheto-orszag-melyszegenyseg-oktatas/",
-          "published": "2026-12-26T19:55:00+01:00",
-          "description": "Mi történik április óta oktatásügyben? Mit jelent a Tisza-kormánytól kapott tisztikereszt? És miért különösen veszélyes időszak a karácsony a mélyszegénységben élő családoknak? L. Ritók Nóra interjú.",
-          "image": "https://s.24.hu/app/uploads/2026/12/ill24_videos_interjuk_lrn-320x180.jpg",
-          "category": "Videó",
-          "author": "Varga Zsuzsa"
+          "title": "Ennyi hosszú hétvégénk lesz 2027-ben",
+          "url": "https://24.hu/belfold/2026/12/26/hosszu-hetvege-lista-2027/",
+          "published": "2026-12-26T19:53:00+01:00",
+          "description": "Összesen hétszer lesznek két napnál hosszabb hétvégéink, ráadásul az ünnepnapok elhelyezkedése alapján 2027-ben egyetlen ledolgozós szombat sem lesz.",
+          "image": "https://s.24.hu/app/uploads/2026/12/hosszu-hetvege-2027-2229744350-e1798311080522-320x180.jpg",
+          "category": "Belföld",
+          "author": "Birkás Péter"
         },
         {
           "title": "Kuba közelében filmeztek le egy amerikai hadihajót, nő az invázió miatti félelem",
@@ -953,15 +1188,6 @@
           "image": "https://s.24.hu/app/uploads/2026/12/afp__20190212__1dc1lw__v1__highres__filesbrazildisasters-e1798304934353-320x180.jpg",
           "category": "Nagyvilág",
           "author": "Papp Atilla"
-        },
-        {
-          "title": "Magas ólomtartalom miatt hívott vissza egy élelmiszert a Nébih",
-          "url": "https://24.hu/belfold/2026/12/26/reszelt-manioka-jeenys-visszahivas-nebih/",
-          "published": "2026-12-26T17:18:00+01:00",
-          "description": "Fagyasztott manióka akadt fenn a Nébih rostáján, a hatóság arra kéri a vásárlókat, hogy a megadott azonosító adatokkal megegyező terméket ne fogyasszák el.",
-          "image": "https://s.24.hu/app/uploads/2026/12/reszelt-manioka-visszahivas-nebih-1192616671-e1798301766905-320x180.jpg",
-          "category": "Belföld",
-          "author": "Birkás Péter"
         }
       ]
     },
