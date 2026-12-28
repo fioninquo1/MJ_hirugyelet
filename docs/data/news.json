@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-28T15:01:09.457898+00:00",
+  "scraped_at": "2026-12-28T15:05:37.260063+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Az Alkotmánybírósághoz fordul a Fidesz a vagyonadó miatt",
+          "url": "https://telex.hu/belfold/2026/12/28/az-alkotmanybirosaghoz-fordul-a-fidesz-a-vagyonado-miatt",
+          "published": "2026-12-28T14:56:26+00:00",
+          "description": "A vagyonadót az ellenzéki párt elkobzó jellegűnek tartja.",
+          "image": "https://assets.telex.hu/images/20261228/1798468902-temp-6okc851um6kh9ehinok_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "Öregítheti az agyat az éjszakai mesterséges fény",
+          "url": "https://telex.hu/techtud/2026/12/28/mesterseges-vilagitas-agy-biologiai-oregedes",
+          "published": "2026-12-28T14:41:43+00:00",
+          "description": "Egy friss kutatás kimutatta: azoknak, akiknek az otthona körül éjszaka magasabb a fényszennyezés mértéke, gyorsabban öregszik az agyuk és több más szervrendszerük is.",
+          "image": "https://assets.telex.hu/images/20261228/1798468883-temp-e4d3heo738f78bbdpgc_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Kuba megszakította diplomáciai kapcsolatait az Egyesült Államokkal",
+          "url": "https://telex.hu/kulfold/2026/12/28/kuba-megszakitja-diplomaciai-kapcsolat-egyesult-allamok-amerika-tamadas",
+          "published": "2026-12-28T14:40:41+00:00",
+          "description": "A külügyminiszter szerint határidőt szabnak az amerikai diplomatáknak az ország elhagyására.",
+          "image": "https://assets.telex.hu/images/20261228/1798468724-temp-ajoahuamptteegdbagg_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Krász Zsombor"
+        },
+        {
+          "title": "Somogy megyében is megjelent a madárinfluenza",
+          "url": "https://telex.hu/gazdasag/2026/12/28/somogy-megye-megjelent-madarinfluenza-nebih",
+          "published": "2026-12-28T14:31:55+00:00",
+          "description": "December közepén először egy borsodi telepen mutatta ki a vírus jelenlétét a Nébih.",
+          "image": "https://assets.telex.hu/images/20261228/1798468297-temp-u14agnebjj0rfakfkke_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Krász Zsombor"
+        },
+        {
+          "title": "Trump megtámadta Kubát, mi lesz ezután? – elemzés élőben",
+          "url": "https://telex.hu/video/2026/12/28/trump-megtamadta-kubat-tabor-aron-horvat-janos-nyilas-gergely-elo-adas-vizio",
+          "published": "2026-12-28T14:12:39+00:00",
+          "description": "Az Egyesült Államok hétfő hajnalban precíziós csapást mért egy havannai katonai létesítményre. Horvát János televíziós újságíróval, korábbi kubai nagykövettel, Tábor Áron Amerika-szakértővel, valamint Nyilas Gergellyel, a Telex külpolitikai újságírójával elemezzük a helyzetet a Vízió élő adásában.",
+          "image": "https://assets.telex.hu/images/20261228/1798456565-temp-r5afda6j0ogd9ibddam_cimlap-normal.jpg",
+          "category": "Videó",
+          "author": "Rédli Balázs"
+        },
+        {
+          "title": "Osztrák segítséggel fejlesztik a Győr és Bécs közötti vasúti közlekedést",
+          "url": "https://telex.hu/belfold/2026/12/28/vitezy-gysev-gyor-es-becs-kozlekedes-segitseg",
+          "published": "2026-12-28T14:11:52+00:00",
+          "description": "A GYSEV saját, osztrák motorvonataival segíti a személyszállítást Győr és Bécs között.",
+          "image": "https://assets.telex.hu/images/20261228/1798466686-temp-83heq7j0tp858fabnkj_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "A magyar állami milliárdok mellé romániai közpénzekből is bőven jutott az FK Csíkszeredának, mégis elfogyott a pénze",
+          "url": "https://telex.hu/transtelex/2026/12/28/magyar-milliardok-romaniai-kozpenz-fk-csikszereda",
+          "published": "2026-12-28T13:43:13+00:00",
+          "description": "A klub már elvitte Csíkszereda önkormányzatának csapatsportokra kiírt pályázati keretének 96 százalékát, most a városnak adná el a magyar közpénzből épült kollégiumát.",
+          "image": "https://assets.telex.hu/images/20261228/1798459883-temp-2ei3f7okudh03kppkok_cimlap-normal.jpg",
+          "category": "Transtelex",
+          "author": "Vig Emese (Transtelex)"
+        },
+        {
+          "title": "A vízügy szerint nincs szennyeződés, a rendőrség szakértőkkel vizsgálja, mi okozta a hévízi patak hártyásodását",
+          "url": "https://telex.hu/belfold/2026/12/28/hevizi-to-levezeto-csatorna-szennyezodes-rendorseg",
+          "published": "2026-12-28T13:26:54+00:00",
+          "description": "A vízügy szerint az olajszennyezésre emlékeztető, vékony hártya természetes jelenség.",
+          "image": "https://assets.telex.hu/images/20261228/1798462673-temp-seuud9gvqvl43kfnani_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "Videón, ahogy az amerikaiak csapást mérnek a havannai katonai létesítményre",
+          "url": "https://telex.hu/kulfold/2026/12/28/kuba-havanna-egyesult-allamok-katonai-csapas-tamadas-video",
+          "published": "2026-12-28T13:10:28+00:00",
+          "description": "Az amerikai elnök szerint 32 bombával támadták a kubai hadsereg létesítményét, több videó is készült.",
+          "image": "https://assets.telex.hu/images/20261228/1798462919-temp-32a2endmfg205cgllpi_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Krász Zsombor"
+        },
+        {
+          "title": "Egy másik precíziós fegyverrel már kivéreztette Kubát az Egyesült Államok",
+          "url": "https://telex.hu/gazdasag/2026/12/28/kuba-gazdasag-osszeomlas-trump-cukoripar-turizmus-gdp",
+          "published": "2026-12-28T12:58:24+00:00",
+          "description": "Jószerével üresen, a hagyományos fogások nélkül maradtak a karácsonyi asztalok Kubában, ahol idén a gazdaság húzóágazatai omlottak össze az Egyesült Államok szorításában, és egyhavi átlagfizetésbe kerül harminc tojás. A GDP zuhan, az infláció nő, a lakosság már annak is örül, ha füst száll fel eg...",
+          "image": "https://assets.telex.hu/images/20261228/1798462329-temp-j7camh0uh7cd0eacbii_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Angel Marianna"
+        },
+        {
+          "title": "A magyar Külügyminisztérium azt kéri, egyelőre senki ne utazzon Kubába",
+          "url": "https://telex.hu/belfold/2026/12/28/kulugyminiszterium-reakcio-egyesult-allamok-tamadas-kuba",
+          "published": "2026-12-28T12:50:33+00:00",
+          "description": "A Telex megkeresésére azt írták, nem tudnak róla, hogy lenne magyar érintettje a Kubát ért amerikai támadásnak. Az ott tartózkodó magyarokat arra kérik, csak indokolt esetben induljanak útnak.",
+          "image": "https://assets.telex.hu/images/20261228/1798463194-temp-d4lt85s058ftfhdfajp_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "A TEK ment a 64 éves támadóért, aki karácsonykor rabolt ki egy benzinkutat",
+          "url": "https://telex.hu/belfold/2026/12/28/pahi-szenteste-benzinkut-rablas-tek-elfogas",
+          "published": "2026-12-28T12:41:02+00:00",
+          "description": "A férfi a rendszámát eltakarta, az arcát nem, 30 ezer forintot vitt el, gyorsan elfogták.",
+          "image": "https://assets.telex.hu/images/20261228/1798460482-temp-9pltvvdvuocu7ahfkcg_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "Kubai elnök: Mindent meg fogunk tenni annak érdekében, hogy elkerüljük a katonai eszkalációt",
+          "url": "https://telex.hu/kulfold/2026/12/28/kubai-elnok-miguel-diaz-canel-egyesult-allamok-tamadas-reakcio",
+          "published": "2026-12-28T11:53:53+00:00",
+          "description": "Miguel Díaz-Canel posztja szerint a hadsereg harckészültségben van, és készen áll arra, hogy visszaverjen bármilyen agressziót.",
+          "image": "https://assets.telex.hu/images/20261228/1798458757-temp-bo9t66hp8qv04hjipgc_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Krász Zsombor"
+        },
+        {
+          "title": "Trump szerint az Egyesült Államok nem tervez további katonai csapásokat Kuba ellen",
+          "url": "https://telex.hu/kulfold/2026/12/28/donald-trump-nem-tervez-ujabb-csapast-kuba-ellen-nyilatkozat",
+          "published": "2026-12-28T11:32:16+00:00",
+          "description": "Ha viszont Havanna megtorló lépéseket tesz, az amerikai álláspont is változhat, tette hozzá Trump.",
+          "image": "https://assets.telex.hu/images/20261228/1798456496-temp-t3mbjehpqgmm5pncehl_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Összedőlt egy négyemeletes társasház Németországban, több embert még keresnek a romok között",
+          "url": "https://telex.hu/kulfold/2026/12/28/nemetorszag-leverkusen-epulet-osszeomlas-1-halott-tobb-eltunt",
+          "published": "2026-12-28T11:22:20+00:00",
+          "description": "Legalább egy embert meghalt. Az összeomlást egy robbanás előzte meg hajnalban.",
+          "image": "https://assets.telex.hu/images/20261228/1798456660-temp-an1487f59e1u8fgbejc_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Krász Zsombor"
+        },
+        {
+          "title": "Autójával betörte egy szegedi üzlethelyiség üvegajtaját karácsony este, a pszichiátriára szállították",
+          "url": "https://telex.hu/belfold/2026/12/28/auto-uzlethelyiseg-szeged-bevasarlokozpont-uvegajto",
+          "published": "2026-12-28T10:52:07+00:00",
+          "description": "Az autó totálkáros lett, a rendőrség jelentős kárt okozó rongálás bűntette miatt indított eljárást.",
+          "image": "https://assets.telex.hu/images/20261228/1798454170-temp-sr0tsceln4cb5hepccn_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Németh-Halász Nikolett"
+        },
+        {
+          "title": "„Teljesen indokolatlan és jogellenes erőszak” – az orosz külügy is elítélte a Kuba elleni amerikai támadást",
+          "url": "https://telex.hu/kulfold/2026/12/28/jurij-uszakov-kreml-iran-reakcio-egyesult-allamok-tamadas-kuba",
+          "published": "2026-12-28T10:46:37+00:00",
+          "description": "Irán és több nyugati ország is elítélte a támadást és a nemzetközi jog megsértésével vádolják az Egyesült Államokat.",
+          "image": "https://assets.telex.hu/images/20261228/1798454680-temp-5p659gp1p0rq8ikgkpe_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pupli Anna Sára"
+        },
+        {
+          "title": "Szilveszterkor egész éjjel járni fog a metró és a HÉV",
+          "url": "https://telex.hu/belfold/2026/12/28/metro-4-6-villamos-szilveszter-bkk",
+          "published": "2026-12-28T10:17:43+00:00",
+          "description": "Január 1-jén a nappali járatok ünnepnapi, illetve munkaszüneti rend szerint közlekednek.",
+          "image": "https://assets.telex.hu/images/20261228/1798452696-temp-659q7kjgjjl3akcijbn_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Németh-Halász Nikolett"
+        },
+        {
+          "title": "A műsor, amiben újra és újra rájövünk, mennyi mindent kell még tenni egy élhetőbb országért",
+          "url": "https://telex.hu/video/2026/12/28/magyarorszag-jovo-idoben-videos-visszaemlekezes-2026",
+          "published": "2026-12-28T10:16:54+00:00",
+          "description": "A Magyarország jövő időben című műsorunkban több mint egy éve keressük a választ arra, hogyan váljunk gazdagabb, okosabb, egészségesebb és sikeresebb országgá.",
+          "image": "https://assets.telex.hu/images/20261218/1797604107-temp-3s8rrv0hjrms1hbfahk_cimlap-normal.jpg",
+          "category": "Videó",
+          "author": "Bánáti Anna"
+        },
+        {
+          "title": "Váltsd mosolyra az otthon összegyűlt palackokat!",
+          "url": "https://telex.hu/tamogatott-tartalom/2026/12/28/valtsd-mosolyra-az-otthon-osszegyult-palackokat",
+          "published": "2026-12-28T09:55:03+00:00",
+          "description": "A levásárolható voucher és banki utalás mellett a REpont automatáknál néhány mozdulattal jótékony célra is felajánlhatjuk az ötven forintokat.",
+          "image": "https://assets.telex.hu/images/20261216/1797427325-temp-uad7q3dmtgjv2ggdhdi_cimlap-normal.jpg",
+          "category": "Támogatott tartalom",
+          "author": "Támogatott Tartalom"
+        },
+        {
+          "title": "Kevesebb autó, jobb közlekedés: az élhetőbb város után kutatnak a Corvinuson",
+          "url": "https://telex.hu/tamogatott-tartalom/2026/12/28/kevesebb-auto-jobb-kozlekedes-az-elhetobb-varos-utan-kutatnak-a-corvinuson",
+          "published": "2026-12-28T09:55:03+00:00",
+          "description": "",
+          "image": "https://assets.telex.hu/images/20261210/1796908631-temp-mpk26u53fsu7calhpda_cimlap-normal.jpg",
+          "category": "Támogatott tartalom",
+          "author": "Támogatott Tartalom"
+        },
+        {
+          "title": "Először jutott női játékos a legjobb 16 közé a darts-vb-n",
+          "url": "https://telex.hu/sport/2026/12/28/beau-greaves-darts-vb-legjobb-16-kozott-elso-nokent",
+          "published": "2026-12-28T09:53:03+00:00",
+          "description": "A 22 éves Beau Greaves sorozatban három meccset nyert. A címvédő Luke Littler szórakoztató meccsen lépett tovább a 16 közé.",
+          "image": "https://assets.telex.hu/images/20261228/1798451331-temp-7kb7kpau92lobjhedaa_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Fehér János"
+        },
+        {
+          "title": "Felakasztottak két halálraítéltet Japánban",
+          "url": "https://telex.hu/kulfold/2026/12/28/japan-akasztas-birosag-elitelt",
+          "published": "2026-12-28T09:48:29+00:00",
+          "description": "Az egyikük 16 fogyatékkal élő embert ölt meg 2016-ban.",
+          "image": null,
+          "category": "Külföld",
+          "author": "Németh-Halász Nikolett"
+        },
+        {
+          "title": "Példátlan lehet történelmileg az MI-infrastruktúrára költött pénztömeg",
+          "url": "https://telex.hu/g7/adat/2026/12/28/mi-infrastruktura-beruhazas-vasut-autopalyak-villamositas",
+          "published": "2026-12-28T09:20:05+00:00",
+          "description": "Felülmúlhatják a mesterséges intelligenciára költött források azokat az összegeket a GDP arányában, amelyeket a korábbi alapvető infrastruktúrák kiépítésére szántak az Egyesült Államokban.",
+          "image": "https://assets.telex.hu/images/20261228/1798447871-temp-ifh64cijrhtkehfndlc_cimlap-normal.jpg",
+          "category": "Adat",
+          "author": "Szabó Milán"
+        },
+        {
+          "title": "Kubai külügyminiszter-helyettes az amerikai támadás után: A hazánk vagy a halál – győzni fogunk",
+          "url": "https://telex.hu/kulfold/2026/12/28/kuba-kulugyminiszter-helyettes-carlos-fernandez-de-cossio-tamadas-egyesult-allamok-reakcio",
+          "published": "2026-12-28T09:10:14+00:00",
+          "description": "Itt a kubai kormány első hivatalos reakciója.",
+          "image": "https://assets.telex.hu/images/20261228/1798450409-temp-i7onkcmqn1mp8hmjjcn_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Krász Zsombor"
+        }
+      ]
     },
     {
       "id": "444",
@@ -739,6 +965,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "A közösségi média pozitív és negatív példával is szolgálhat, de mindenkire hat – kamaszokkal beszélgettünk arról, mit jelent egészségesen élni",
+          "url": "https://24.hu/elet-stilus/2026/12/28/a-kozossegi-media-pozitiv-es-negativ-peldaval-is-szolgalhat-de-mindenkire-hat-kamaszokkal-beszelgettunk-arrol-mit-jelent-egeszsegesen-elni/",
+          "published": "2026-12-28T15:58:00+01:00",
+          "description": "Kamasznak lenni sohasem volt egyszerű, de tagadhatatlan, hogy a mai fiataloknak egy olyan világban kell eligazodniuk, amelyet korábban nem tapasztalt mértékben határoz meg az online tér.",
+          "image": "https://s.24.hu/app/uploads/2026/12/vlcsnap-2026-12-28-09h34m55s984-320x180.png",
+          "category": "Kikapcs",
+          "author": "Szponzorált tartalom"
+        },
+        {
           "title": "„Nem akartam a laboratóriumban kísérletezni, miközben a rendőrök kint verik a diákokat” – bemutatjuk Szerbia új elnökét",
           "url": "https://24.hu/kulfold/2026/12/28/szerbia-elnokvalasztas-radomir-saicic-vucic-diaklista-24extra/",
           "published": "2026-12-28T15:54:00+01:00",
@@ -865,13 +1100,13 @@
           "author": "24.hu"
         },
         {
-          "title": "Miért Kuba, miért pont most, és ez már a háború?",
-          "url": "https://24.hu/kulfold/2026/12/28/kuba-megtamadas-usa-okok-elemzes-24extra/",
-          "published": "2026-12-28T13:05:00+01:00",
-          "description": "Kuba megtámadásának okai a geopolitikában és az amerikai belpolitikában vannak elrejtve. Egy ilyen katonai akciót viszont kizárólag most lehetett megtenni.",
-          "image": "https://s.24.hu/app/uploads/2026/12/afp__20261228__aa_28122026_3100975__v1__highres__usstrikescuba-320x180.jpg",
-          "category": "Nagyvilág",
-          "author": "Kerner Zsolt"
+          "title": "Tíz éve halt meg Carrie Fisher, megható posztban emlékezett meg róla a lánya",
+          "url": "https://24.hu/elet-stilus/2026/12/28/carrie-fisher-billie-lourd-gyasz/",
+          "published": "2026-12-28T13:02:00+01:00",
+          "description": "Billie Lourd többek közt arról írt, hogy a gyásznak nincs határideje.",
+          "image": "https://s.24.hu/app/uploads/2026/12/afp__20151215__501401278__v3__highres__premiereofstarwarstheforceawakensredcarpet-e1798458347720-320x180.jpg",
+          "category": "Kikapcs",
+          "author": "Polák Zsóka"
         },
         {
           "title": "Rövid, de látványos leállás jön januárban az OTP-nél",
@@ -953,15 +1188,6 @@
           "image": "https://s.24.hu/app/uploads/2026/12/central-0945049653-e1798452983802-320x180.jpg",
           "category": "Belföld",
           "author": "Kassai Zsigmond"
-        },
-        {
-          "title": "Először lesz női nyolcaddöntős a dartsvébén",
-          "url": "https://24.hu/sport/2026/12/28/darts-vb-martin-schindler-kilencnyilas-beau-greaves-az-elso-noi-nyolcaddontos/",
-          "published": "2026-12-28T11:04:00+01:00",
-          "description": "A német Schindler pedig megdobta az idei vb első kilencnyilasát.",
-          "image": "https://s.24.hu/app/uploads/2026/12/gettyimages-2310930800-320x180.jpg",
-          "category": "Sport",
-          "author": "24.hu"
         }
       ]
     },
@@ -1075,6 +1301,15 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Nem eladna, inkább csak bérbe adna az Nvidia",
+          "url": "https://hvg.hu/tudomany/20261228_nvidia-szamitasi-kapacitas-berlese",
+          "published": "2026-12-28T15:03:00+00:00",
+          "description": "Eladás helyett GPU- és szerverbérlési konstrukciót vezetne be az Nvidia, de úgy tenné ezt, hogy a felhőszolgáltatók is jól járjanak. A vállalat, amellett, hogy az eddigieknél több pénzt akar keresni a saját technológiájával, megelőző intézkedésként is javasolja ezt a tervet a legmodernebb mesters...",
+          "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/98052b60-6fca-4125-bdd5-8af332bca9fb.jpg",
+          "category": "Tech",
+          "author": "szerzo@hvg.hu (HVG)"
+        },
         {
           "title": "Trump szerint a kubaiak pénzelték a Black Lives Matter-t és a minnesotai válsághoz is közük volt",
           "url": "https://hvg.hu/vilag/20261228_donald-trump-sajtotajekoztato-kuba-tamadas",
@@ -1290,15 +1525,6 @@
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/39742d1c-2acd-4968-9a18-750df41be53f.jpg",
           "category": "Gazdaság",
           "author": "szerzo@hvg.hu (HVG)"
-        },
-        {
-          "title": "Ismét habréteg jelent meg a veresegyházi tavakon",
-          "url": "https://hvg.hu/itthon/20261228_ismet-habreteg-megjelen-veresegyhaz-to",
-          "published": "2026-12-28T11:50:52+00:00",
-          "description": "A vízműszolgáltató vizsgálja, hogy miért habzik a tó Veresegyházon. Az önkormányzat szerint nem feltétlenül szennyezés jele.",
-          "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f05d1f5f-d758-47c4-89be-3385089773c8.jpg",
-          "category": "Itthon",
-          "author": "szerzo@hvg.hu (HVG)"
         }
       ]
     },
@@ -1321,6 +1547,24 @@
       "error": null,
       "article_count": 25,
       "articles": [
+        {
+          "title": "Vasútfejlesztések után újabb milliárdos tenderen győzött a Swietelsky",
+          "url": "https://www.origo.hu/belpol/2026/12/swietelsky-tender-vitezy-david-hortobagy-kerekparut",
+          "published": "2026-12-28T16:02:00+01:00",
+          "description": "A Hortobágy a következő állomás.",
+          "image": "https://cdn.origo.hu/2026/12/8Fz06Fp-BSCeR1ajh5dop60GA1dSotpKrB_MikzWVew/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC9iNWY0ZDI3NDM4M2M2YTFkNzA3NDI3YmMwNGU2ZTQxZWQzY2E5MmViOWM0NjZkY2U4ZTRhMWU5ZDNmYTUwZTlk.webp",
+          "category": "swietelsky",
+          "author": null
+        },
+        {
+          "title": "Hét étel, hét ország – neked sikerül a hibátlan eredmény?",
+          "url": "https://www.origo.hu/kultura/2026/12/gasztronomia-etelek-nemzetek-kviz",
+          "published": "2026-12-28T16:00:00+01:00",
+          "description": "Teszteld tudásod!",
+          "image": "https://cdn.origo.hu/2026/12/hlsRSBm4bHpn-Auqv87hfPePrr_psSJdhWWEnKeiC-Y/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yMy8zNGNkMmNhMDYwZWUwMjI2MmY3N2NlMWNlZTJhNmNlZTgzN2E4M2JkYTQxYjc4NjMzOGM1YTlkZGVjNDkyZjFh.webp",
+          "category": "gasztronómia",
+          "author": null
+        },
         {
           "title": "„Már a bicikliutat sem építhetik magyarok” – Vitézy Dávidot bírálja a Fidesz-frakció",
           "url": "https://www.origo.hu/belpol/2026/12/vitezy-david-fidesz-hortobagy-kerekparut",
@@ -1396,19 +1640,19 @@
         {
           "title": "Meghalt a műkorcsolyasport orosz legendája, olimpiai bajnokok sorát nevelte",
           "url": "https://www.origo.hu/sport/2026/12/meghalt-tatyjana-taraszova-mukorcsolyasport-legendaja",
-          "published": "2026-12-28T15:03:00+01:00",
-          "description": "Nyolc olimpiai aranyérem, számtalan világhírű tanítvány és hat évtizedes pályafutás.",
-          "image": "https://cdn.origo.hu/2026/12/0_W5NkwYOJ7Y8_EeL8eQ3TqWC9OJBtvvGHruX9u84SI/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC8zMmFiOTI2YmMyNmQ3Y2I2YmEzNWVjNjg1ZTcwZTUwZDFkMjBlZWI3ZWQ2ZDJiYTBhMjQ2NmE3NWU2MmFkM2Y2.webp",
-          "category": "meghalt",
+          "published": "2026-12-28T14:03:09+00:00",
+          "description": null,
+          "image": null,
+          "category": "Sport",
           "author": null
         },
         {
           "title": "Erdélyi Tímea balesetet szenvedett: öt napot töltött kórházban, mégis színpadra állt a fájdalmai ellenére",
           "url": "https://www.origo.hu/teve/2026/12/erdelyi-timea-baleset-jatekszin-eloadas",
-          "published": "2026-12-28T15:00:00+01:00",
-          "description": "Öt napot töltött a kórházban a színésznő.",
-          "image": "https://cdn.origo.hu/2026/12/NuPIB12op221mxjQWpQ0dfkgFzW8EQ00fP_D8zfXDmM/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC84ZGIyOGQyOThhNmQ0ZjdlYjhkZDRhMzE0MjY2YTBhZDIyOWUzODRhMWZkN2ZkYjg1OTEwZGY5OGIxZmQzYjMw.webp",
-          "category": "Erdélyi Tímea",
+          "published": "2026-12-28T14:00:00+00:00",
+          "description": null,
+          "image": null,
+          "category": "TV",
           "author": null
         },
         {
@@ -1526,24 +1770,6 @@
           "description": null,
           "image": null,
           "category": "Tudomany",
-          "author": null
-        },
-        {
-          "title": "Sokkoló tragédia Nagyatádon: hajnalban sétált be a rendőrségre a férfi, azt állítva, hogy megölte 81 éves édesanyját",
-          "url": "https://www.origo.hu/kek-hirek/2026/12/nagyatad-anyagyilkos-tibor",
-          "published": "2026-12-28T12:45:00+00:00",
-          "description": null,
-          "image": null,
-          "category": "Kék hírek",
-          "author": null
-        },
-        {
-          "title": "Így közlekedhetünk szilveszter éjszaka Budapesten, fontos változásokat jelentett be a BKK",
-          "url": "https://www.origo.hu/itthon/2026/12/kozlekedes-bkk-szilveszterbudapest-metro-busz-jarat",
-          "published": "2026-12-28T12:38:45+00:00",
-          "description": null,
-          "image": null,
-          "category": "Itthon",
           "author": null
         }
       ]
