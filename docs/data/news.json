@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-28T00:55:42.081699+00:00",
+  "scraped_at": "2026-12-28T01:00:56.446121+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Kiderült, hogy egy orosz robotrepülőgép sértette meg a finn légteret",
+          "url": "https://telex.hu/kulfold/2026/12/27/kiderult-hogy-egy-orosz-robotrepulogep-sertette-meg-a-finn-legteret",
+          "published": "2026-12-27T21:52:14+00:00",
+          "description": "Az incidens még december 23-án történt. A finn rendőrség vizsgálja, hogy a gép mekkora mennyiségű és milyen típusú robbanóanyagot szállított, valamint azt is, hogy milyen cél felé tartott.",
+          "image": "https://assets.telex.hu/images/20261227/1798408303-temp-deuqc8ejl2oh9geokba_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pintér Luca"
+        },
+        {
+          "title": "Akkora karácsonyi adok-kapok indult Várkonyi Andrea és Márki-Zay Péter között, hogy még a Blikk is beszállt",
+          "url": "https://telex.hu/zacc/2026/12/27/blikk-varkonyi-andrea-marki-zay-peter",
+          "published": "2026-12-27T21:41:09+00:00",
+          "description": "A konfliktus egy néhány nappal ezelőtti Blikk-cikkel indult, azóta Várkonyi mellett a bulvárlap is izzította a jogászait a hódmezővásárhelyi politikus ellen.",
+          "image": "https://assets.telex.hu/images/20261227/1798407532-temp-9b0jp5si2q8ndeanmpk_cimlap-normal.jpg",
+          "category": "Zacc",
+          "author": "Bánáti Anna"
+        },
+        {
+          "title": "Karácsony Gergely: a klímaváltozás miatt a budapesti faállomány 30 százalékát is elveszíthetjük",
+          "url": "https://telex.hu/belfold/2026/12/27/karacsony-gergely-budapest-fopolgarmester-interju",
+          "published": "2026-12-27T21:09:05+00:00",
+          "description": "A főpolgármester szerint a forró nyarak egyre nagyobb kihívások elé állítják a fővárost. A Portfoliónak adott interjúban Karácsony arról beszélt, hogy a jövőben nem a lombkorona-mennyiségre, hanem a meglévő lombkorona állomány megőrzésére törekszenek majd. A távfűtés után a távhűtésben is gondolk...",
+          "image": "https://assets.telex.hu/images/20261227/1798405636-temp-ufauie0h1vvj3acbbjf_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pintér Luca"
+        },
+        {
+          "title": "Szerb elnökválasztás: 84 százalékot vitt az Egyetemista Lista jelöltje, Radomir Saičić Szerbia új elnöke",
+          "url": "https://telex.hu/kulfold/2026/12/27/szerbia-elnokvalasztas-radomir-saicic",
+          "published": "2026-12-27T20:27:07+00:00",
+          "description": "A Belgrádi Egyetem kémiaprofesszora 1,8 millió szavazatot kapott.",
+          "image": "https://assets.telex.hu/images/20261227/1798403174-temp-5tl4aklrlu2a6ipnehj_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Bánáti Anna"
+        },
+        {
+          "title": "Most lett teljes Vučić rendszerének vége",
+          "url": "https://telex.hu/kulfold/2026/12/27/szerbia-elnokvalasztas-radomir-saicic-egyetemista-lista-soskic-vucic",
+          "published": "2026-12-27T20:25:53+00:00",
+          "description": "Alacsony részvétel mellett, de hozta a borítékolható nagy arányú győzelmet a vasárnapi elnökválasztáson az egyetemisták által jelölt Radomir Saičić. Árulkodó volt, hogy Vučićék nem is vállalták az újabb vesztes meccset. Az EU-pártiakhoz szóló kormányfőjelölt mellett Saičić a nacionalistább nézete...",
+          "image": "https://assets.telex.hu/images/20261227/1798376310-temp-rkras2h0qfl62jlgiha_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "„Soha nem mehetek nyugdíjba a diákhitelem miatt” – hiába múlt el 65 éves, még mindig 125 millió forintnyi tartozása van az amerikai nőnek",
+          "url": "https://telex.hu/gazdasag/2026/12/27/65-eves-no-366-ezer-dollar-tartozas-amerika-diakhitel-torlesztes-nyugdij-elott",
+          "published": "2026-12-27T20:15:45+00:00",
+          "description": "Több mint 3 millió 62 év feletti amerikai törleszt még mindig a diákhitele után.",
+          "image": "https://assets.telex.hu/images/20261227/1798402515-temp-llboj1tlsldscblmjdd_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Bánáti Anna"
+        },
+        {
+          "title": "Irán azt ígéri, még intenzívebben folytatja a jövőben nukleáris tevékenységeit",
+          "url": "https://telex.hu/kulfold/2026/12/27/iran-mohammed-eszlami-nuklearis-tevekenyseg-folytatodik",
+          "published": "2026-12-27T19:21:59+00:00",
+          "description": "Ezt Irán atomenergia-ügynökségének vezetője nyilatkozta a helyi sajtónak. Mohammed Eszlami szerint Teherán nukleáris tevékenységeinek üteme és mértéke sem csökkent.",
+          "image": "https://assets.telex.hu/images/20261227/1798399079-temp-ncdc1siu7abpdibmcon_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pintér Luca"
+        },
+        {
+          "title": "A legizgalmasabb sorozatok 2026-ban, amikről eddig hallgattunk",
+          "url": "https://telex.hu/after/2026/12/27/sorozatok-dtf-st-louis-furious-widows-bay-adults",
+          "published": "2026-12-27T18:27:18+00:00",
+          "description": "Bántalmazás miatt dühös nők, elkeseredetten magányos férfiak, Z generációs Jóbarátok és egy flúgos arcokkal teli város – csupa olyan sorozatot ajánlunk, amiről évközben nem emlékeztünk meg külön, pedig kellett volna.",
+          "image": "https://assets.telex.hu/images/20261221/1797846436-temp-1up0i8majud0cpkkohm_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Telex"
+        },
+        {
+          "title": "Újra nyilatkozott a Bajcsy-Zsilinszky Kórházban meghalt nő férje, a család barátai adománygyűjtést indítanak",
+          "url": "https://telex.hu/belfold/2026/12/27/bajcsy-zsilinszky-korhaz-halaleset-rtl-hirado-ferj-nyilatkozat",
+          "published": "2026-12-27T18:23:22+00:00",
+          "description": "A férfi az RTL Híradónak azt mondta, azért beszél a tragédiáról, hogy ugyanez még egyszer ne történhessen meg.",
+          "image": "https://assets.telex.hu/images/20261227/1798395706-temp-45h5k0olr6akchnoapg_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bánáti Anna"
+        },
+        {
+          "title": "Tomboló rajongók miatt kellett kimenekíteni a Real Madrid focistáját Himra koncertjéről",
+          "url": "https://telex.hu/kulfold/2026/12/27/a-biztonsagi-oroknek-kellett-kimenekiteni-a-real-madrid-egyik-focistajat-a-megvadult-rajongotol",
+          "published": "2026-12-27T18:19:42+00:00",
+          "description": "Yan Diomandét több biztonsági őr vette körbe, de a pólóját még így is letépték róla.",
+          "image": "https://assets.telex.hu/images/20261227/1798395019-temp-vo31caba4ml44ojming_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pintér Luca"
+        },
+        {
+          "title": "Hermelín – a pácolt sajt, ami nem harap",
+          "url": "https://telex.hu/gasztro/2026/12/27/hermelin-a-pacolt-sajt-ami-nem-harap",
+          "published": "2026-12-27T17:28:48+00:00",
+          "description": "Pár egyszerű alapanyag, egy tiszta üveg, néhány nap a hűtőben, és az egyik leglátványosabb, legnépszerűbb cseh sörkorcsolyát kenhetjük a pirítósra. Egyszerű, de elrontható, megmondjuk, hogyan ne tegye.",
+          "image": "https://assets.telex.hu/images/20261129/1795964510-temp-c6i5mkvu2hhe0lbpeon_cimlap-normal.jpg",
+          "category": "Gasztro",
+          "author": "Ács Bori"
+        },
+        {
+          "title": "The New York Times: Nem volt felkészülve az iráni háborúra az amerikai légierő egy titkos belső jelentés szerint",
+          "url": "https://telex.hu/kulfold/2026/12/27/new-york-times-titkos-jelentes-irani-haboru-hibak",
+          "published": "2026-12-27T17:19:00+00:00",
+          "description": "Súlyos tervezési és kommunikációs hibákat tárt fel az iráni háború kezdeti szakaszából egy titkos, az amerikai légierő megbízásából elkészített jelentés.",
+          "image": "https://assets.telex.hu/images/20261227/1798391718-temp-ht4drh6uskor0ndamgh_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Bánáti Anna"
+        },
+        {
+          "title": "Nehéz, történelmi év végére értünk Magyarországon, most jönnek a dolgos hétköznapok",
+          "url": "https://telex.hu/g7/penz/2026/12/27/magyarorszag-tortenelmi-ev-2026-elorejelzes-makrogazdasag-2027",
+          "published": "2026-12-27T16:47:01+00:00",
+          "description": "A gazdaságpolitika irányba állt, az euróbevezetés jó cél, de közben már 2027 sem ígérkezik könnyű évnek, amelyet akár hibák és be nem váltott ígéretek is tarkíthatnak.",
+          "image": "https://assets.telex.hu/images/20261223/1798031403-temp-lsp0u968j04jfadhhgd_cimlap-normal.jpg",
+          "category": "Pénz",
+          "author": "Elek Péter"
+        },
+        {
+          "title": "Mike Waltz szerint inog a kubai rezsim",
+          "url": "https://telex.hu/kulfold/2026/12/27/kuba-mike-waltz-ensz-nagykovet-nyilatkozat",
+          "published": "2026-12-27T16:46:33+00:00",
+          "description": "Az ENSZ amerikai nagykövete azután nyilatkozta ezt, hogy december 24-én egy üdülőhajó utasai Kuba partjaihoz közel videózták le a Hershel „Woody” Williams amerikai hadihajót.",
+          "image": "https://assets.telex.hu/images/20261227/1798389303-temp-gpqsmafj2m6paffhdaf_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pintér Luca"
+        },
+        {
+          "title": "Négy napon belül másodszor is űrsétát kellett tenniük a Nemzetközi Űrállomás űrhajósainak",
+          "url": "https://telex.hu/techtud/2026/12/27/urseta-iss-elromlott-szivattyu",
+          "published": "2026-12-27T16:14:14+00:00",
+          "description": "Egy elromlott szivattyú miatt kellett elindulniuk.",
+          "image": "https://assets.telex.hu/images/20261227/1798388000-temp-heu20j2sgml01amandc_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Bánáti Anna"
+        },
+        {
+          "title": "„Golyófogónak használtak minket” – bepalizott afrikaiak az orosz hadseregben",
+          "url": "https://telex.hu/kulfold/2026/12/27/orosz-ukran-haboru-oroszorszag-afrika-katonak-atveres-toborzas",
+          "published": "2026-12-27T15:59:58+00:00",
+          "description": "Jól fizető állások ígéretével csaltak több ezer afrikai férfit Oroszországba, ahol akár pár héten belül a frontvonalra kerülhettek, pedig ebbe nem egyeztek bele. Több nagyobb afrikai országban kénytelenek voltak visszakozni, miután a vezetőik Putyinnál tiltakoztak. De a toborzások nem álltak le, ...",
+          "image": "https://assets.telex.hu/images/20261217/1797526356-temp-psvgukvdg430dmnbaae_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Ignácz Péter"
+        },
+        {
+          "title": "Ukrajna saját gyártmányú rakétával mért csapást egy orosz rakétagyárra",
+          "url": "https://telex.hu/kulfold/2026/12/27/ukran-csapas-orosz-raketauzem-orosz-ukran-haboru-karacsonyi-tuzszunet-utan",
+          "published": "2026-12-27T15:41:43+00:00",
+          "description": "Ez volt az első alkalom, hogy az ukránok kizárólag hazai gyártású rakétákkal támadtak. A karácsonyi tűzszünet vége óta Oroszország is több csapást mért Ukrajnára.",
+          "image": "https://assets.telex.hu/images/20261227/1798385897-temp-p0ajuol7ehge1ngfblf_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pintér Luca"
+        },
+        {
+          "title": "A Z-generációnak kezd kollektív hányingere lenni az MI-generált hulladéktól",
+          "url": "https://telex.hu/techtud/2026/12/27/a-z-generacionak-kezd-kollektiv-hanyingere-lenni-az-mi-generalt-hulladektol",
+          "published": "2026-12-27T15:41:09+00:00",
+          "description": "Erre jutott egy amerikai kutatás, ami szerint egyre nő a polarizáció a mesterséges intelligencia körül a kreatív iparban.",
+          "image": "https://assets.telex.hu/images/20261227/1798386042-temp-29svhnmump3gdjinkdg_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Hanula Zsolt"
+        },
+        {
+          "title": "Lezárta a vizsgálatot az OLAF a luxusvillának kinéző mádi borászat ügyében",
+          "url": "https://telex.hu/belfold/2026/12/27/borfeldolgozo-helyett-luxusvilla-lezarta-a-vizsgalatot-az-olaf",
+          "published": "2026-12-27T14:42:02+00:00",
+          "description": "Az Európai Csalás Elleni Hivatal azért kezdett vizsgálódni, mert a 250 millió forintos uniós támogatásból épült borfeldolgozó inkább nézett ki luxusvillának, mint borászatnak, és azt ráadásul a volt polgármester veje építette.",
+          "image": "https://assets.telex.hu/images/20261227/1798381590-temp-m3op4j6hgd9c9pkbhfe_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Pintér Luca"
+        },
+        {
+          "title": "Vajon hány ember lehet a világon, aki arra vágyott, hogy érintőképernyő legyen a Macbookján?",
+          "url": "https://telex.hu/techtud/2026/12/27/apple-macbook-m5-pro-laptopteszt",
+          "published": "2026-12-27T14:41:02+00:00",
+          "description": "Minden évben kicsit jobb, kicsit gyorsabb, kicsit erősebb az új Macbook, ami egy idő után már unalmas, így az Apple most kénytelen volt valami olyat beledobni, ami izgalmasan hangzik. De valójában csak egy nem létező problémára adott tökéletes megoldás.",
+          "image": "https://assets.telex.hu/images/20261223/1798024839-temp-tsunsnej4c9u0jkihom_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Világi Máté"
+        },
+        {
+          "title": "Drónriadó miatt bevetett vadászgépek hangrobbanásai okoztak riadalmat Romániában",
+          "url": "https://telex.hu/kulfold/2026/12/27/dronriado-miatt-bevetett-vadaszgepek-hangrobbanasai-okoztak-riadalmat-romaniaban",
+          "published": "2026-12-27T14:36:14+00:00",
+          "description": "Emiatt vasárnap több bejelentés is érkezett a 112-es segélyhívószámra.",
+          "image": null,
+          "category": "Külföld",
+          "author": "Iván-Nagy Szilvia"
+        },
+        {
+          "title": "D. Tóth Kriszta regényének főhőse saját közhelyeinek foglya",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/27/d-toth-kriszta-labon-kihordott-elet-kritika",
+          "published": "2026-12-27T14:13:33+00:00",
+          "description": "D. Tóth Kriszta regénye mélyre szeretne ásni, de megreked a jól ismert panelek szintjén. Kritika.",
+          "image": "https://assets.telex.hu/images/20261221/1797864101-temp-s2ilncn1c03d4eipfag_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Kolozsi Orsolya"
+        },
+        {
+          "title": "Tömegpánik alakult ki egy francia rapper koncertje előtt Kamerunban, legalább 21 ember meghalt",
+          "url": "https://telex.hu/after/2026/12/27/egy-francia-rapper-koncert-kamerun-agyon-tapostak-21-ember",
+          "published": "2026-12-27T13:52:46+00:00",
+          "description": "A koncertre 15 ezer jegyet adtak el, de ennél jóval többen próbáltak bejutni a stadionba.",
+          "image": "https://assets.telex.hu/images/20261227/1798377740-temp-19ilcoff7i2mfjneocj_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Dévai László"
+        },
+        {
+          "title": "Ritka, hogy valaki két rendszerváltó örömünnep közepén is ott lehessen egy éven belül",
+          "url": "https://telex.hu/video/2026/12/27/buli-az-utcan-valasztasi-gyozelem-budapest-es-belgrad",
+          "published": "2026-12-27T13:24:58+00:00",
+          "description": "Áprilisban Budapest, Októberben pedig Belgrád utcáin örökítette meg videós stábunk, ahogy történelmet írnak a fiatal szavazók a választáson.",
+          "image": "https://assets.telex.hu/images/20261223/1798019712-temp-svqko1p1l5og5aofmbp_cimlap-normal.jpg",
+          "category": "Videó",
+          "author": "Tamás Bence Gáspár"
+        },
+        {
+          "title": "Magyarellenes feliratok jelentek meg a székelyföldi Zágonban",
+          "url": "https://telex.hu/kulfold/2026/12/27/magyarellenes-feliratok-jelentek-meg-a-szekelyfoldi-zagonban",
+          "published": "2026-12-27T13:18:51+00:00",
+          "description": "Az ügyben rendőrségi feljelentést tettek.",
+          "image": null,
+          "category": "Külföld",
+          "author": "Iván-Nagy Szilvia"
+        }
+      ]
     },
     {
       "id": "444",
