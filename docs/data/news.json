@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2026-12-30T09:10:49.167454+00:00",
+  "scraped_at": "2026-12-30T09:15:46.376104+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Szájkarate-elődöntő: Kishölgy vs. barátosné",
+          "url": "https://telex.hu/karakter/kultura/2026/12/30/szajkarate-elodonto-kisholgy-vs-baratosne",
+          "published": "2026-12-30T09:04:11+00:00",
+          "description": "Olvasóink segítségével a leggyűlöltebb magyar szót keressük. Szorul a hurok, itt a második elődöntő.",
+          "image": "https://assets.telex.hu/images/20261230/1798618186-temp-ah90fi29v69t3legnpj_cimlap-normal.jpg",
+          "category": "Kultúra",
+          "author": "Hanula Zsolt"
+        },
+        {
+          "title": "Fokozott jelenléttel készül a rendőrség a szilveszterre",
+          "url": "https://telex.hu/belfold/2026/12/30/rendorseg-szilveszter-megerositett-jelenlet",
+          "published": "2026-12-30T09:01:42+00:00",
+          "description": "Több rendőrre a belvárosi területeken és ott kell számítani, ahol nagyobb tömeg kialakulása esélyes.",
+          "image": "https://assets.telex.hu/images/20261230/1798621247-temp-5t3s2tf8urdjfobgamm_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Max, a hat hónapos csaucsau lett XIV. Leó pápa új házőrzője",
+          "url": "https://telex.hu/kulfold/2026/12/30/vatikan-max-hathonapos-csaucsau-kutya-xiv-leo",
+          "published": "2026-12-30T08:50:57+00:00",
+          "description": "A vatikáni kiskutyát a teljes pápai háztartás közösen gondozza.",
+          "image": "https://assets.telex.hu/images/20261230/1798620231-temp-7qc7h5mjd8v3bnaaipl_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Patakfalvi Dóra"
+        },
+        {
+          "title": "Kim Dzsongun szerint a Kuba elleni amerikai légicsapás barbár tett volt, de azért kedveli Trumpot",
+          "url": "https://telex.hu/kulfold/2026/12/30/kim-dzsongun-eszak-korea-kuba-amerikai-csapas-barbar-tett-baratsag",
+          "published": "2026-12-30T08:33:33+00:00",
+          "description": "Az észak-koreai diktátor szerint a kubai támadással az Egyesült Államok „agresszív és barbár módon” sértette meg egy ország szuverenitását.",
+          "image": "https://assets.telex.hu/images/20261230/1798619593-temp-h8ug3o56utqq2hnheai_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Aradi Hanga Zsófia"
+        },
+        {
+          "title": "NAV: Eljöttek az utolsó napok, mikor még bírság nélkül megúszható, ha valaki elmulasztja a nyugtaadat-szolgáltatást",
+          "url": "https://telex.hu/belfold/2026/12/30/nav-nyugtaadat-szolgaltatas-januar-1-birsag",
+          "published": "2026-12-30T08:20:27+00:00",
+          "description": "Egy ideje a papíron és a számítógéppel kiállított nyugtákról is adatot kell szolgáltatni a NAV-nak, és ha ez elmarad, januártól jöhet a büntetés.",
+          "image": "https://assets.telex.hu/images/20261230/1798618504-temp-lvnhkk395os29goglhp_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Patakfalvi Dóra"
+        },
+        {
+          "title": "Több mint száz amerikai jogász adott ki közleményt arról, hogy Kuba megtámadása sértette a nemzetközi jogot",
+          "url": "https://telex.hu/kulfold/2026/12/30/donald-trump-kuba-tamadas-nemzetkozi-jog",
+          "published": "2026-12-30T08:07:57+00:00",
+          "description": "Az aláírók között van például harvardi, stanfordi és a Yale-en dolgozó oktató is.",
+          "image": "https://assets.telex.hu/images/20261230/1798618024-temp-ka6hnoeglvbkfkpeppi_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Többszörösen díjazott ausztrál író novelláit törölte egy folyóirat az MI-vádak miatt",
+          "url": "https://telex.hu/karakter/kultura/2026/12/30/kailum-graves-ausztral-iro-mi-t-hasznalt-visszavontak",
+          "published": "2026-12-30T07:47:48+00:00",
+          "description": "Az ügyben viszont az író tett feljelentést az őt ért online zaklatások miatt.",
+          "image": "https://assets.telex.hu/images/20261230/1798616452-temp-rr15ci1a4r9mbbkbaeb_cimlap-normal.jpg",
+          "category": "Kultúra",
+          "author": "Patakfalvi Dóra"
+        },
+        {
+          "title": "Megnyitja a kapuit a müncheni repülőtér szilveszter éjszaka a kutyások előtt",
+          "url": "https://telex.hu/kulfold/2026/12/30/munchen-repuloter-nemetorszag-szilveszter-kutyak-tuzijatek-petarda-menedek",
+          "published": "2026-12-30T07:34:27+00:00",
+          "description": "Több másik németországi repülőtér is menedéket kínál a szilveszteri durrogtatás elől, van, ahol külön programokkal is készülnek.",
+          "image": "https://assets.telex.hu/images/20261230/1798616037-temp-12s4sbb6s7f84gmdico_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Bocsánatot kért a Meta mesterséges intelligenciáért felelős vezetője, mert retardáltnak nevezte az emberiséget",
+          "url": "https://telex.hu/techtud/2026/12/30/meta-mesterseges-intelligenciaert-felelos-vezetoje-emberiseg-bocsanatkeres-alexandr-wang",
+          "published": "2026-12-30T07:11:03+00:00",
+          "description": "Alexandr Wang egy zártkörű beszélgetésen azt is mondta, hogy az MI felváltja majd az emberi munkaerőt, és akár káros hatással is lehet a társadalomra.",
+          "image": "https://assets.telex.hu/images/20261230/1798614397-temp-ltebdsvsalj1cfcdjbc_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Sült galambra várva – a Fidesz és a NER szétesésének éve",
+          "url": "https://telex.hu/belfold/2026/12/30/fidesz-osszeomlas-ner-rendszer-vege-2026",
+          "published": "2026-12-30T07:04:40+00:00",
+          "description": "A kommunizmus bukása után született pártok közül a Fidesz maradt talpon utolsónak. Ez akkor sem kis teljesítmény, ha a jelen állás szerint Orbán Viktor rendszere és a köré épített mítosz 2026-ban darabokra hullott szét.",
+          "image": "https://assets.telex.hu/images/20261228/1798462436-temp-g0ttvphi04gk4njmjdk_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Dezső András"
+        },
+        {
+          "title": "Rubio: Az Egyesült Államok nem akarja átvenni az irányítást Kubában",
+          "url": "https://telex.hu/kulfold/2026/12/30/rubio-az-egyesult-allamok-nem-akarja-atvenni-az-iranyitast-kubaban",
+          "published": "2026-12-30T07:00:19+00:00",
+          "description": "Az amerikai külügyminiszter Raúl Castro kubai elnök unokájával is egyeztetett telefonon.",
+          "image": "https://assets.telex.hu/images/20261230/1798613655-temp-o679qfmpj2tv8gelmbe_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Patakfalvi Dóra"
+        },
+        {
+          "title": "Kármán András szerint több nagy csontváz már nem esik ki a szekrényükből az átvilágítás után",
+          "url": "https://telex.hu/belfold/2026/12/30/karman-andras-gdp-new-deal-infrastruktura-fejlesztesi-alap-euro",
+          "published": "2026-12-30T06:24:24+00:00",
+          "description": "A pénzügyminiszter szerint az, hogy az éves teljes hiány 8,3 százalékos lett volna, csak az átvilágítás során derült ki.",
+          "image": "https://assets.telex.hu/images/20261230/1798611184-temp-egavmbj536nmbcbnbij_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Patakfalvi Dóra"
+        },
+        {
+          "title": "Hekkerek ellopták a Google legfejlettebb MI-modelljének kódját",
+          "url": "https://telex.hu/techtud/2026/12/30/google-gemini-kod-lopas-hekkertamadas",
+          "published": "2026-12-30T05:34:15+00:00",
+          "description": "Két rendszer kódjához is hozzáférhettek, valószínűleg ez az első nyilvánosságra került kibertámadás, ami során egy nagy MI-vállalattól sikerült kódot lopni.",
+          "image": "https://assets.telex.hu/images/20261230/1798608839-temp-9sbonsjg7s0j5kmfbil_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Jövőre országjárásra indul a KDNP",
+          "url": "https://telex.hu/belfold/2026/12/30/retvari-bence-kdnp-orszagjaras-ujraertelmezes-valasztasok",
+          "published": "2026-12-30T05:28:23+00:00",
+          "description": "Szeretnék, ha az a 300-400 ezer szavazó, akinek fontos a kereszténydemokrata értékrend, megtalálja a KDNP-t, és bízzon benne.",
+          "image": "https://assets.telex.hu/images/20261230/1798608116-temp-u72n27eihnct6igikah_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Reuters: Az izraeli hírszerzéstől kapott információkat Trump arról, hogy Irán drónokat szállított Kubának",
+          "url": "https://telex.hu/kulfold/2026/12/30/donald-trump-kuba-tamadas-dronok-izraeli-hirszerzes",
+          "published": "2026-12-30T04:53:10+00:00",
+          "description": "A lap három névtelen forrásra hivatkozva azt írja: az amerikai elnököt 2025 nyarán a Fehér Házban tájékoztatták az értesülésekről a nemzetbiztonsági csapatának tagjai.",
+          "image": "https://assets.telex.hu/images/20261230/1798606310-temp-ccn2p5vf67hv2akjeio_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Amikor két magyar állt az olimpiai dobogón, és nem szólhattak egymáshoz",
+          "url": "https://telex.hu/eszkombajn/2026/12/30/ket-magyar-az-olimpiai-dobogon-nem-beszelhetnek",
+          "published": "2026-12-30T04:03:41+00:00",
+          "description": "Románia egyetlen világbajnok birkózója szabadfogásban Simon László volt, akit az 1976-os olimpián Balla József győzött le. Először és utoljára fordult elő egyéni sportban, hogy két magyar két országot képviselve ment eredményhirdetésre.",
+          "image": "https://assets.telex.hu/images/20261223/1798028368-temp-vn0fpble31kd5fgmhio_cimlap-normal.jpg",
+          "category": "Észkombájn",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "A céges Lamborghinikre lő a kormány, de egy ötmilliós Opel után is évi 798 ezer forintra ugorhat a cégautóadó",
+          "url": "https://telex.hu/gazdasag/2026/12/30/ceges-autok-adozasa-valtozas-afa-leiras-teljesitmeny-loero-penzugyminiszterium-flottakezelok",
+          "published": "2026-12-30T04:03:24+00:00",
+          "description": "Nehéz és felesleges belekötni a „fizessenek többet a gazdagok” elvbe, de valóban ez érvényesül a céges autók adóemelésénél? Mi lesz a több ezer autót kezelő flottakezelőkkel és a plug-in hibridesekkel?",
+          "image": "https://assets.telex.hu/images/20261221/1797855925-temp-rmlalr2tee822kfbagi_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Angel Marianna"
+        },
+        {
+          "title": "Vannak országok, amik gazdaggá tudtak válni, de a régi felzárkózási modell már nem működik",
+          "url": "https://telex.hu/g7/vilag/2026/12/30/felzarkozas-iparpolitika-magyarorszag-technologiai-verseny-fejleszto-allam-juhasz-reka-interju",
+          "published": "2026-12-30T03:50:03+00:00",
+          "description": "Juhász Réka nyerte el idén a Magyar Közgazdasági Társaság Kézdi Gábor-díját. A kutatóval arról beszélgettünk, hogy milyen iparpolitikai eszközei vannak a felzárkózó országoknak a fejlődés gyorsítására.",
+          "image": "https://assets.telex.hu/images/20261220/1797782095-temp-3qa5oqjo0g17dennbcl_cimlap-normal.jpg",
+          "category": "Világ",
+          "author": "Szabó Milán"
+        },
+        {
+          "title": "Összeütközött az arizonai nemzeti gárda két F–16-os repülőgépe a tucsoni repülőtér gurulóútján",
+          "url": "https://telex.hu/kulfold/2026/12/30/f-16-vadaszgep-utkozes-arizona-nemzeti-garda-tucson-repuloter",
+          "published": "2026-12-29T23:07:33+00:00",
+          "description": "A pilóták sértetlenül el tudták hagyni a kigyulladt gépeket.",
+          "image": "https://assets.telex.hu/images/20261229/1798584789-temp-oqcc172mhth57cjppel_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nádor András"
+        },
+        {
+          "title": "Leszámolás Cannes-ban: az autójában lőtték le a korzikai maffia ismert alakját",
+          "url": "https://telex.hu/kulfold/2026/12/29/leszamolas-cannes-az-autojaban-lottek-le-a-korzikai-maffia-ismert-alakjat-joseph-menconi-franciaorszag-szervezett-bunozes",
+          "published": "2026-12-29T22:11:20+00:00",
+          "description": "Joseph Menconit fegyveres rablásokért és emberölésért is elítélték, de többször megszökött a börtönből.",
+          "image": "https://assets.telex.hu/images/20261229/1798581832-temp-li9l56q3sovk1pdchki_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "Ráengedték a mesterséges intelligenciát az orosz hidegháborús világvége-rádió adására, meglepő dolgok derültek ki",
+          "url": "https://telex.hu/techtud/2026/12/29/vilagvege-radio-mesterseges-intelligencia-uvb-76-feltores",
+          "published": "2026-12-29T22:00:36+00:00",
+          "description": "A fél évszázada működő rádióadó igazi legenda a rádióamatőrök körében, sokan azt hiszik, hogy ha elhallgat, kitör az atomháború. Pedig egyre inkább úgy tűnik, hogy csak azt ellenőrzik vele, nem aludtak-e el az ügyeletes katonák.",
+          "image": "https://assets.telex.hu/images/20261228/1798464456-temp-tdngujd4sq260ejblpk_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "Nagy Nikoletta"
+        },
+        {
+          "title": "Kiemelt beruházás lett a a Kőbánya-Kispest-Lajosmizse-Kecskemét vasútvonal fejlesztése",
+          "url": "https://telex.hu/belfold/2026/12/29/kobanya-kispest-lajosmizse-kecskemet-vasutvonal-vitezy-david-kiemelt-beruhazas",
+          "published": "2026-12-29T21:33:48+00:00",
+          "description": "Az erről szóló kormányrendelet a keddi Magyar Közlönyben jelent meg.",
+          "image": "https://assets.telex.hu/images/20261229/1798578151-temp-k0tc2jg3m2e0chgfjpi_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nádor András"
+        },
+        {
+          "title": "Felkerült a moszkvai bíróság oldalára a határozat, amiből kiderült, hogy Stofa György ügyvédje házi őrizetet kért",
+          "url": "https://telex.hu/gazdasag/2026/12/29/stofa-gyorgy-mnb-ugy-letartoztatas-oroszorszag-moszkva-birosag-elutasitotta-a-hazi-orizeti-kerelmet",
+          "published": "2026-12-29T20:50:32+00:00",
+          "description": "Az orosz bíróság szerint nagy az esélye, hogy szabadlábra helyezése esetén az MNB-ügy gyanúsítottja elrejtőzne.",
+          "image": "https://assets.telex.hu/images/20261229/1798577376-temp-r1f3b467jp7n1hfmoko_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Pál Tamás"
+        },
+        {
+          "title": "A bicikli megmentette a szegénységtől, aztán a látnoka lett",
+          "url": "https://telex.hu/sport/2026/12/29/meghalt-ernesto-colnago-kerekparepito",
+          "published": "2026-12-29T20:27:49+00:00",
+          "description": "Ernesto Colnago 94 évesen halt meg, de az öröksége tapintható a kerékpársportban. Magára mindig szerelőként tekintett, miközben nagy újító is volt. A tárcsaféket, a karbonvázat is neki köszönhetjük, de az acélvázaiért is sokan rajonganak.",
+          "image": "https://assets.telex.hu/images/20261228/1798467233-temp-62e171j1ujjsdifhlnb_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Fehér János"
+        },
+        {
+          "title": "Mi volt ez az év? Hát ez",
+          "url": "https://telex.hu/foto/2026/12/29/telex-fotorovat-szubjektiv-az-ev-kepe",
+          "published": "2026-12-29T20:14:45+00:00",
+          "description": "Sokat mond az évről, hogy több millió kép közül mi az az egy, ami megmarad az ember emlékezetében. Orbán, Fidesz, Trump és gyász – fotósaink és képszerkesztőink szubjektív válogatása 2026 számukra legmeghatározóbb képeivel.",
+          "image": "https://assets.telex.hu/images/20261221/1797854686-temp-cnat37so3cnj2gbmjap_cimlap-normal.jpg",
+          "category": "Fotó",
+          "author": "Ostyáni János"
+        }
+      ]
     },
     {
       "id": "444",
@@ -1322,6 +1548,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Összeütközött két F–16-os vadászgép egy amerikai repülőtéren – videó",
+          "url": "https://www.origo.hu/nagyvilag/2026/12/vadaszgep-f-16-repuloter-baleset-utkozes",
+          "published": "2026-12-30T10:09:00+01:00",
+          "description": "Szokatlan repülőbaleset történt az Egyesült Államokban.",
+          "image": "https://cdn.origo.hu/2026/12/mzRAWH1vI15vAd0p5TQhudugWj8HSWS0l8zDB52VupQ/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8zMC8yNmEwYWNiZWZhNTA2NTQ0Y2MyNDJhMzZkZjE5MDBhZGJiM2ZhYzE3NmFmMjIxMDFiZTNjZmY0OGQ4M2NlMGRm.webp",
+          "category": "baleset",
+          "author": null
+        },
+        {
           "title": "A Fideszt korrupcióval támadja a kormány, de három gyanús ügy is árnyékot vet a Tiszára",
           "url": "https://www.origo.hu/belpol/2026/12/korrupcio-tisza-nagy-ervin-radnai-mark-szeleromu",
           "published": "2026-12-30T10:06:00+01:00",
@@ -1405,10 +1640,10 @@
         {
           "title": "Bombafenyegetést kapott egy utasszállító, rendőrök sorakoztak fel a repülőtéren",
           "url": "https://www.origo.hu/nagyvilag/2026/12/bombafenyegetes-utasszallito-new-york",
-          "published": "2026-12-30T09:16:00+01:00",
-          "description": "Nagyszabású rendőri akciót indítottak.",
-          "image": "https://cdn.origo.hu/2026/12/fmGBJKMSBVZrnwm_xIf213lix03d41Ew9TdaMu0MJQU/fill/1347/758/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC8yYzdlZDgwMzY0NTAxODVlNDQ3MTczNTEyYzVkZjQ2YjYxZTIzZDM3NjA1ZjI0MGMxN2FhNmRmMTkwZmU4Yzgx.webp",
-          "category": "bombafenyegetés",
+          "published": "2026-12-30T08:16:22+00:00",
+          "description": null,
+          "image": null,
+          "category": "Nagyvilág",
           "author": null
         },
         {
@@ -1535,15 +1770,6 @@
           "description": null,
           "image": null,
           "category": "Gazdaság",
-          "author": null
-        },
-        {
-          "title": "Lionel Messi nem hagyta válasz nélkül a 11 éves kislány karácsonyi levelét",
-          "url": "https://www.origo.hu/nagyvilag/2026/12/messi-reakcio-11-eves-kislany-karacsonyi-level",
-          "published": "2026-12-30T06:10:00+00:00",
-          "description": null,
-          "image": null,
-          "category": "Nagyvilág",
           "author": null
         }
       ]
