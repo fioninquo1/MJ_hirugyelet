@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2027-01-01T05:50:39.139925+00:00",
+  "scraped_at": "2027-01-01T05:55:46.813087+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Hét újévi fogadalom, amit a világgazdaságnak tényleg be kellene tartania",
+          "url": "https://telex.hu/g7/penz/2027/01/01/vilaggazdasag-2027-energiaarak-kiszamithatosag-kamatemelesek",
+          "published": "2027-01-01T05:50:03+00:00",
+          "description": "Tavaly annyi minden történt az energiapiaci sokkoktól a kereskedelmi konfliktusokig, hogy a világgazdaság lassan nem is újévi fogadalmakat, hanem teljes életmódváltást érdemelne.",
+          "image": "https://assets.telex.hu/images/20261230/1798634681-temp-1l161j38rjo6afmjaha_cimlap-normal.jpg",
+          "category": "Pénz",
+          "author": "Virovácz Péter"
+        },
+        {
+          "title": "Ezekért érdemes moziba menni január 1-től 8-ig",
+          "url": "https://telex.hu/after/2027/01/01/ezekert-erdemes-moziba-menni-januar-1-tol-8-ig",
+          "published": "2027-01-01T04:39:01+00:00",
+          "description": "Itt a következő hét napra szóló Diszpó, a Telex rendszeres moziajánlója.",
+          "image": "https://assets.telex.hu/images/20261230/1798625348-temp-ohgodtq2bmea9boecdc_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Klág Dávid"
+        },
+        {
+          "title": "Baka András: Magyarország nem a választások győzteseié",
+          "url": "https://telex.hu/belfold/2027/01/01/koztarsasagi-elnok-baka-andras-ujevi-beszed-koszonto",
+          "published": "2026-12-31T23:19:17+00:00",
+          "description": "A parlamenti viták rossz példát mutatnak, és nem a politikának, hanem a bíróságoknak kell eldönteniük, ki és miben bűnös – mondta újévi köszöntőjében a köztársasági elnök. Baka András azt kívánta, hogy 2027 az építkezés és az egymásra találás éve legyen.",
+          "image": "https://assets.telex.hu/images/20270101/1798758264-temp-820e9u66jlfm6clbfkf_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "A gönyűi gyilkosság gyanúsítottjának holttestét találhatták meg",
+          "url": "https://telex.hu/belfold/2026/12/31/gyor-emberoles-elkoveto",
+          "published": "2026-12-31T22:50:43+00:00",
+          "description": "A személyleírása és ruházata, valamint az abban lévő tárgyak utalnak erre.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Buldózerrel hajtott be a rendőrség egy illegális bolognai rave-partira",
+          "url": "https://telex.hu/kulfold/2026/12/31/buldozerrel-hajtott-be-a-rendorseg-egy-illegalis-bolognai-rave-partira",
+          "published": "2026-12-31T21:44:18+00:00",
+          "description": "Amilyen az adjonisten jeligére a bulizók szétverték a buldózert.",
+          "image": "https://assets.telex.hu/images/20261231/1798752910-temp-cr51ie5inse62jjkajg_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "A Gucci-tulajdonos Kering több mint 150 ezer luxusterméket semmisített meg",
+          "url": "https://telex.hu/gazdasag/2026/12/31/a-gucci-tulajdonos-kering-tobb-mint-150-ezer-luxustermeket-semmisitett-meg",
+          "published": "2026-12-31T21:08:44+00:00",
+          "description": "Az újrahasznosításra küldött cipők, táskák és ruhák értéke több tízmilliárd forint lehetett.",
+          "image": "https://assets.telex.hu/images/20261231/1798751165-temp-14j0pcte4c39elclipn_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Ignácz Péter"
+        },
+        {
+          "title": "Trump rárúgta az ajtót a világra, felpörögtek a dróntámadások, de örömünnepekről is szólt az év",
+          "url": "https://telex.hu/kulfold/2026/12/31/kulpolitika-ev-kepei-trump-zelenszkij-putyin-hszi-irani-orosz-ukran-haboru-dron-tuntetesek-unneplesek",
+          "published": "2026-12-31T20:30:08+00:00",
+          "description": "Trump venezuelai katonai akciójával indult és kubai csapásával ért véget 2026. Orbán után Vučić is megbukott, náci hajóroncs került elő a rekordalacsony Dunából, a fiatalok tüntetések élére álltak Európa-szerte. A legfontosabb események emlékezetes képeken.",
+          "image": "https://assets.telex.hu/images/20261218/1797604759-temp-dn7kht65oa0odjglnke_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Szántó-Nagy Bálint"
+        },
+        {
+          "title": "Majka nem vállalta a részvételt a Curtis-filmben. A filmet látva maximálisan megértem",
+          "url": "https://telex.hu/after/2026/12/31/curtis-film-a-legismertebb-senki-dokumentumfilm-szeki-attila",
+          "published": "2026-12-31T20:19:34+00:00",
+          "description": "Dokumentumfilm és fikció bizarr keveréke lett a 120 millió forintos Curtis-portré, aminek a TV2-n volt a premierje. A film keményen dolgozik azért, hogy semmiképpen se mutassa meg az igazi Curtist. Kritika.",
+          "image": "https://assets.telex.hu/images/20261231/1798716709-temp-et0op280ju6n5aplmka_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Klág Dávid"
+        },
+        {
+          "title": "Kitiltották a kínai autókat az Egyesült Államokból 15 évre",
+          "url": "https://telex.hu/gazdasag/2026/12/31/kitiltottak-a-kinai-autokat-az-egyesult-allamokbol-15-evre",
+          "published": "2026-12-31T20:07:57+00:00",
+          "description": "A jogszabály nem csak a kínai importot tiltja, a kínai cégek autógyárakat sem létesíthetnek az országban.",
+          "image": "https://assets.telex.hu/images/20261231/1798747542-temp-oa9h6fpcq84f5fengna_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Ignácz Péter"
+        },
+        {
+          "title": "XIV. Leó: Fektessünk be a fiatalabb generációk oktatásába",
+          "url": "https://telex.hu/kulfold/2026/12/31/xiv-leo-fektessunk-be-a-fiatalabb-generaciok-oktatasaba",
+          "published": "2026-12-31T19:53:49+00:00",
+          "description": "A pápa arra kérte a híveket szilveszteri hálaadó szertartásán, hogy a szenvedők szemével tekintsenek a világra.",
+          "image": "https://assets.telex.hu/images/20261231/1798746696-temp-nfsj407eegr16fpgmbl_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Magyar Péter: Amennyiben mulasztás történt, annak súlyos következményei lesznek",
+          "url": "https://telex.hu/belfold/2026/12/31/zalaszentbalazs-magyar-peter-video",
+          "published": "2026-12-31T19:08:00+00:00",
+          "description": "Csütörtök este a miniszterelnök egy videót tett közzé a zalaszentbalázsi gyilkosságról. Magyarországnak minden polgárát meg kell védenie, minden magyar gyermek élete egyformán értékes, és minden magyar gyermeknek joga van ahhoz, hogy biztonságban nőjön fel – mondta Magyar Péter, aki felvetette a ...",
+          "image": "https://assets.telex.hu/images/20261231/1798742930-temp-7r0u051jkjspbhfngod_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Őrizetben? Otthon? Szökésben?",
+          "url": "https://telex.hu/belfold/2026/12/31/bunozes-politikus-orizetben-kiengedve-szokesben",
+          "published": "2026-12-31T18:39:41+00:00",
+          "description": "Mi van most az óbudai korrupciós ügy gyanúsítottjaival? Mit művelt eddig az igazságszolgáltatás a TEK-vezérével? Ki van még szökésben? Kvízünkben tesztelheti, mennyire követte figyelmesen a politikusok és vezetőszárak találkozását.",
+          "image": "https://assets.telex.hu/images/20261229/1798547983-temp-jjg6v9nr4p163nmbihl_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Klág Dávid"
+        },
+        {
+          "title": "A Fidesz átnevezte 2026-ot a győzelem évéről a talpon maradás évére",
+          "url": "https://telex.hu/zacc/2026/12/31/a-fidesz-atnevezte-2026-ot-a-gyozelem-everol-a-talpon-maradas-evere",
+          "published": "2026-12-31T18:19:05+00:00",
+          "description": "A párt újévköszöntő videójában az hangzik el, hogy „2027 a mi évünk lesz”.",
+          "image": "https://assets.telex.hu/images/20261231/1798741068-temp-gqgc4v8ooq6m2nolchn_cimlap-normal.jpg",
+          "category": "Zacc",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Irán széleskörű közel-keleti háborúval fenyeget, ha Washington újabb támadást indít",
+          "url": "https://telex.hu/kulfold/2026/12/31/irani-haboru-egyesult-allamok-tamadas-fenyegetes-donald-trump",
+          "published": "2026-12-31T18:13:10+00:00",
+          "description": "Az iráni külügyminiszter közölte, hogy készen állnak egy háborúra.",
+          "image": "https://assets.telex.hu/images/20261231/1798740691-temp-k65ius6poenj8nhekkl_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Ignácz Péter"
+        },
+        {
+          "title": "Bödőcs Tibor: Alakul a börtönválogatott, csak még a kapitány nincs benn",
+          "url": "https://telex.hu/zacc/2026/12/31/bodocs-tibor-video-ket-zokni-hatmilliard",
+          "published": "2026-12-31T17:42:00+00:00",
+          "description": "„Milyen boldog nép ez, ahol még a cinege is 500 euróst csipeget” – Bödőcs új videójában összefoglalta az év eseményeit.",
+          "image": "https://assets.telex.hu/images/20261231/1798736463-temp-cji68jbmslfg3abekod_cimlap-normal.jpg",
+          "category": "Zacc",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Ezek voltak 2026 legjobb külföldi lemezei a Telex szerzői szerint",
+          "url": "https://telex.hu/after/2026/12/31/2026-legjobb-kulfoldi-lemezei",
+          "published": "2026-12-31T17:31:03+00:00",
+          "description": "A Boards of Canada és a Protomartyr megzenésítette az összeomlást, Cameron Winterrel egy generációs dalszerző született, Phoebe Bridgers karakán remekművet adott ki, Sideshow pedig új távlatokat nyitott a hiphopban.",
+          "image": "https://assets.telex.hu/images/20261221/1797862825-temp-t58dnjgfai29bnnklhn_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Telex"
+        },
+        {
+          "title": "Minél nagyobb a kontroll, annál bizarrabb a lázadás",
+          "url": "https://telex.hu/kulfold/2026/12/31/oroszorszag-fekete-humor-mem-tiltakozas",
+          "published": "2026-12-31T17:26:26+00:00",
+          "description": "Rövid idő alatt egész univerzum épült a fekete humorba burkolt kritikából, amellyel oroszok milliói válaszoltak a nyilvánosságot fojtogató állami kontrollra. Az önironikus lázadásra a Kreml hivatásos civiljei pont azzal reagáltak, ami ellen az egész trollkodás irányult.",
+          "image": "https://assets.telex.hu/images/20261229/1798561991-temp-hc5qrq3lrnp0dicpmeh_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "Videón a fegyverek, amiket a zalaszentbalázsi gyilkosság gyanúsítottjánál találtak",
+          "url": "https://telex.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-fegyverek-video",
+          "published": "2026-12-31T17:22:05+00:00",
+          "description": "A rendőrség felvételt tett közzé arról is, ahogy a megbilincselt férfit vezetőszáron beviszik.",
+          "image": "https://assets.telex.hu/images/20261231/1798737494-temp-hpbdo22j2nq32fgojhi_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Ignácz Péter"
+        },
+        {
+          "title": "Letartóztatták a férfit, aki Zalaszentbalázson lelőtt egy 9 éves kislányt",
+          "url": "https://telex.hu/belfold/2026/12/31/letartoztattak-a-ferfit-aki-zalaszentbalazson-lelott-egy-9-eves-kislanyt",
+          "published": "2026-12-31T17:12:53+00:00",
+          "description": "A letartóztatást egy hónapra rendelte el a bíróság, a végzés jogerős.",
+          "image": "https://assets.telex.hu/images/20261231/1798737153-temp-qbbkvclkn0634hecfbp_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Rajtad múlik, hogy immunis vagy-e az álhírekkel szemben, de hadd segítsünk néhány tippel",
+          "url": "https://telex.hu/ellenorzo/2026/12/31/fact-check-tenyellenorzes-eszkozok-invid-reveye",
+          "published": "2026-12-31T16:50:20+00:00",
+          "description": "Sajnos nincs olyan eszköz, ami tuti biztosan megmondja, mivel akarnak átverni, de egy kis józan ész és gyanakvás sokat segíthet. Minden másra ott vannak a tényellenőrök.",
+          "image": "https://assets.telex.hu/images/20261229/1798543249-temp-5eoeg2hnpd1c6ipebgo_cimlap-normal.jpg",
+          "category": "Ellenőrző",
+          "author": "Világi Máté"
+        },
+        {
+          "title": "Megvan a Merkely Béla ellen indított vizsgálat eredménye",
+          "url": "https://telex.hu/belfold/2026/12/31/merkely-bela-sote-rektor-vizsgalat-eredmeny-tavozas",
+          "published": "2026-12-31T16:44:42+00:00",
+          "description": "A Semmelweis Egyetem fenntartója egyben közölte, hogy újabb vizsgálatot indítanak ellene.",
+          "image": "https://assets.telex.hu/images/20261231/1798735182-temp-593841h7s6tn6khicnf_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Ignácz Péter"
+        },
+        {
+          "title": "Rasszista, etnikai alapú motiváció is felmerült, így az NNI veszi át a zalaszentbalázsi emberölés nyomozását",
+          "url": "https://telex.hu/belfold/2026/12/31/a-nemzeti-nyomozo-iroda-veszi-at-a-nyomozast-a-zalaszentbalazsi-emberoles-ugyeben",
+          "published": "2026-12-31T16:14:16+00:00",
+          "description": "A délutáni sajtótájékoztatón még azt mondták, hogy a megromlott szomszédi viszonyok miatt történt a gyilkosság. A rendőrség most pontosításokkal rakta ki a tájékoztatót. Az indoklás szerint azért sem maradhatott a zalai rendőröknél az ügy, mert az alapeljárás szakszerűségét is vizsgálják.",
+          "image": "https://assets.telex.hu/images/20261231/1798733576-temp-eob7mh8dqp314ekcanp_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Csődeljárást kezdeményezett a Lounge Event Kft.",
+          "url": "https://telex.hu/gazdasag/2026/12/31/csodeljarast-kezdemenyezett-a-lounge-event-kft",
+          "published": "2026-12-31T15:58:42+00:00",
+          "description": "A Balásy Gyula érdekeltségébe tartozó Lounge Event a korábbi években az állami kommunikációs és rendezvényszervezési piac meghatározó szereplője volt.",
+          "image": "https://assets.telex.hu/images/20261231/1798732547-temp-mn1jk0n217i3adbioom_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Ignácz Péter"
+        },
+        {
+          "title": "Magyar Péter ma este rendkívüli beszédet mond",
+          "url": "https://telex.hu/belfold/2026/12/31/magyar-peter-rendkivuli-beszed-zalaszentbalazs",
+          "published": "2026-12-31T15:26:05+00:00",
+          "description": "A miniszterelnök zalaszentbalázsi tragédiával kapcsolatban fordul a nemzethez.",
+          "image": "https://assets.telex.hu/images/20261231/1798730681-temp-dq88vrpki50achkabim_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Ignácz Péter"
+        },
+        {
+          "title": "Szikszai Rémusz: Hosszan bosszankodtam, hogy miért nem hagyom már abba",
+          "url": "https://telex.hu/karakter/konyvespolc/2026/12/31/szikszai-remusz-eletem-konyve-orhan-pamuk",
+          "published": "2026-12-31T15:20:17+00:00",
+          "description": "Megszállottság, szerelem, elszívott cigik és monománia. Egy csók és a szellő mozgatta függöny szeretkezés után. Ilyen az, amikor nem lehet szabadulni évtizedeken át.",
+          "image": "https://assets.telex.hu/images/20261215/1797345349-temp-9lsbvph3eiq7accbkof_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Vass Norbert"
+        }
+      ]
     },
     {
       "id": "444",
@@ -739,6 +965,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "Meghalt Louis Pérez, a La Bambával világhírűvé vált Los Lobos együttes alapítója",
+          "url": "https://24.hu/kultura/2027/01/01/meghalt-louis-perez-los-lobos-egyuttes-alapito/",
+          "published": "2027-01-01T06:45:00+01:00",
+          "description": "Szilveszter napján, 73 évesen halt meg Louis Pérez, aki több mint fél évszázadon át zenélt a Los Lobosban.",
+          "image": "https://s.24.hu/app/uploads/2027/01/gettyimages-475225990-e1798782199675-320x180.jpg",
+          "category": "Kultúra",
+          "author": "Besenyei Balázs"
+        },
+        {
           "title": "Akár 2 év börtön is várhat Kiefer Sutherlandre",
           "url": "https://24.hu/elet-stilus/2027/01/01/kiefer-sutherland-uber-sofor-bantalmazas-borton/",
           "published": "2027-01-01T06:36:00+01:00",
@@ -883,12 +1118,12 @@
           "author": "Csóti Rebeka"
         },
         {
-          "title": "Rendőrség: A győri emberölés miatt keresett férfi holttestét találhatták meg az Iparcsatornában",
-          "url": "https://24.hu/belfold/2026/12/31/gyor-emberoles-elkoveto-meghalt/",
-          "published": "2026-12-31T19:23:00+01:00",
-          "description": "Novemberben egy nőt lőttek le Likócson. Feltehetően az élettársának holtteste került most elő, akit a gyilkosság miatt köröztek.",
-          "image": "https://s.24.hu/app/uploads/2026/12/1000030910-masolat-320x180.jpg",
-          "category": "Belföld",
+          "title": "Éjfélkor megszűnik a Magyar Mozi TV",
+          "url": "https://24.hu/kultura/2026/12/31/magyar-mozi-tv-megszunik/",
+          "published": "2026-12-31T18:59:00+01:00",
+          "description": "Csaknem négy év után, mivel nem tudtak megállapodni a kábelszolgáltatókkal a folytatásról.",
+          "image": "https://s.24.hu/app/uploads/2026/12/central-0822010278-e1798739958641-320x180.jpg",
+          "category": "Kultúra",
           "author": "24.hu"
         },
         {
@@ -953,15 +1188,6 @@
           "image": "https://s.24.hu/app/uploads/2026/12/afp__20261211__e28y2u4__v1__highres__britainroyalsmilitary-e1798731104554-320x180.jpg",
           "category": "Kikapcs",
           "author": "Csontos Kata"
-        },
-        {
-          "title": "A káosz éve a futballpályán: 2026 öt nagy taktikai trendje",
-          "url": "https://24.hu/sport/foci/2026/12/31/2026-labdarugas-taktikai-trendek-24extra/",
-          "published": "2026-12-31T16:22:00+01:00",
-          "description": "Visszatért az emberezés, teherré vált a labda, a szögletekből pedig előbb aranybánya lett, aztán végeláthatatlan szabályviták. Öt trend, ami 2026-ban átírta mindazt, amit a futballról gondolunk.",
-          "image": "https://s.24.hu/app/uploads/2026/12/romeo-lavia-gettyimages-2292692568-320x180.jpg",
-          "category": "Foci",
-          "author": "Kele János"
         }
       ]
     },
