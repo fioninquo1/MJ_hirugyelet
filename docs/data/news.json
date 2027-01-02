@@ -1,15 +1,241 @@
 {
-  "scraped_at": "2027-01-02T06:40:38.321690+00:00",
+  "scraped_at": "2027-01-02T06:45:39.125777+00:00",
   "portals": [
     {
       "id": "telex",
       "name": "Telex.hu",
       "url": "https://telex.hu",
       "color": "#2ec4b6",
-      "status": "error",
-      "error": "ClientResponseError: 403, message='Forbidden', url='https://telex.hu/rss'",
-      "article_count": 0,
-      "articles": []
+      "status": "ok",
+      "error": null,
+      "article_count": 25,
+      "articles": [
+        {
+          "title": "Riasztóan hat, pedig a hospice legalább annyira kötődik az élethez, mint a halálhoz",
+          "url": "https://telex.hu/belfold/2027/01/02/hospice-budapest-alapitvany-betegek-eletvegi-ellatas-korhaz-osztaly-halal-kiseres",
+          "published": "2027-01-02T06:16:36+00:00",
+          "description": "Attila végstádiumú rákbetegként került a Budapest Hospice Házba, a családias környezetben a hozzátartozóival lehet. Ő azok közé tartozik, akik időben, orvosi javaslatra kerültek be az életvégi ellátásba. A legtöbben túl későn, túl rossz állapotban kerülnek hospice-ba, miután már rengeteget szenve...",
+          "image": "https://assets.telex.hu/images/20261222/1797944958-temp-49via0ad9fg92gncgff_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Németh-Halász Nikolett"
+        },
+        {
+          "title": "Európa felébredt, az űrbizniszbe feltörekvő magáncégek sora szállt be",
+          "url": "https://telex.hu/g7/tech/2027/01/02/europa-urbizniszbe-feltorekvo-startup-magancegek-atalakulas",
+          "published": "2027-01-02T05:50:04+00:00",
+          "description": "A szemünk előtt alakul át az európai rakétagyártás és válik versenyképes iparággá. Ez stratégiai szempontból is fontos, hogy a kontinens ne függjön az amerikai és indiai szolgáltatóktól.",
+          "image": "https://assets.telex.hu/images/20261223/1798029136-temp-4q3dq8j7pqe80ceimim_cimlap-normal.jpg",
+          "category": "Tech",
+          "author": "Polgár György"
+        },
+        {
+          "title": "Azért repülsz, hogy embereket ments, ennél szebb célja nem is lehet a repülésnek",
+          "url": "https://telex.hu/kulfold/2027/01/02/deutsche-welle-hegyimentok-alpok-francia-olasz",
+          "published": "2027-01-02T05:36:35+00:00",
+          "description": "A Deutsche Welle riportja az Alpokban dolgozó francia és olasz hegyimentőkről.",
+          "image": "https://assets.telex.hu/images/20261230/1798640935-temp-3mil4b3q6jeq1cgmocb_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Telex"
+        },
+        {
+          "title": "Sakkfeladvány a Telexen: adjunk helyet a királynak, könnyebb úgy mattolni!",
+          "url": "https://telex.hu/sport/2027/01/02/sakkfeladvany-helyadas-kiraly-matt",
+          "published": "2027-01-02T05:36:31+00:00",
+          "description": "A nyomasztó fölény ellenére sem könnyű két lépésben megnyerni ezt a partit.",
+          "image": "https://assets.telex.hu/images/20261229/1798568204-temp-ps2r77ekqs0ubcaklmc_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Ághassi Attila"
+        },
+        {
+          "title": "Volt idő, amikor Erdélyben szilveszter éjszakáján a templomtoronyból teregették ki a falu szennyesét",
+          "url": "https://telex.hu/eszkombajn/2027/01/02/erdely-szilveszter-ujevi-szokas-hegybekialtas",
+          "published": "2027-01-02T05:36:27+00:00",
+          "description": "Egész évben gyűjtötték a helybéliek viselt dolgait, hogy szilveszter éjszakáján rímekbe szedve olvashassák fel azokat a templomtoronyból. Az 1980-as években már magnószalagra rögzítették ezeket, és a szomszédos falvakba is elvitték a felvételeket.",
+          "image": "https://assets.telex.hu/images/20261214/1797249531-temp-6kvg3janpimdeooahnl_cimlap-normal.jpg",
+          "category": "Észkombájn",
+          "author": "Farkas Kriszta"
+        },
+        {
+          "title": "Amerika és Izrael újra megtámadta Iránt",
+          "url": "https://telex.hu/kulfold/2027/01/02/robbanasok-voltak-iran-tobb-varosaban",
+          "published": "2027-01-01T23:06:27+00:00",
+          "description": "Az iráni média Teheránból, Mesedből és Iszfahánból jelentett robbanásokat. Trump bejelentette, hogy Amerika újra megtámadta Iránt, az izraeli hadsereg megerősítette, hogy ők is részt vesznek a műveletben, és katonai vezetőket, légvédelmi rendszereket, illetve rakétakilövő állomásokat céloztak.",
+          "image": "https://assets.telex.hu/images/20270102/1798846210-temp-9ehs9lgdrjvi7ilmhnd_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Ferenci Ármin"
+        },
+        {
+          "title": "A BBC nem találta a titkos drónprogram bizonyítékát a lebombázott havannai hajógyárban",
+          "url": "https://telex.hu/kulfold/2027/01/01/kuba-havanna-lebombazott-hajogyar-egyesult-allamok-beavatkozas-raul-castro",
+          "published": "2027-01-01T21:30:52+00:00",
+          "description": "Raúl Castro újévi beszédében nem tett említést az amerikai támadásról, nincs jele annak, hogy teljesítené Trump követelését és családjával együtt elhagyná a szigetországot.",
+          "image": "https://assets.telex.hu/images/20270101/1798838618-temp-lj888kr51gao2igdmee_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "Kipróbáltunk egy 200 milliós, limitált szériás Ferrarit, hogy önnek már ne kelljen",
+          "url": "https://telex.hu/techtud/2027/01/01/ferrari-benzinmotor-kezi-valto-12cilindri-autoteszt",
+          "published": "2027-01-01T21:13:38+00:00",
+          "description": "Közel 600 ezer eurót kérnek az 1499 példányban gyártott 12Cilindri Manuale-kiadásáért, amiben a 12 hengeres szívó benzinmotor és a kézi váltó a legérdekesebb. Erősen hat a vezető ösztöneire, de ha kell, okos elektronikával védi meg attól, hogy valami hülyeséget csináljon.",
+          "image": "https://assets.telex.hu/images/20261228/1798465149-temp-mdq4mhm1vl232jlpbfd_cimlap-normal.jpg",
+          "category": "Techtud",
+          "author": "autóMAGAZIN"
+        },
+        {
+          "title": "Merkely Béla két rokona úgy kapott fizetést évekig a Semmelweis Egyetemtől, hogy valójában külföldön voltak",
+          "url": "https://telex.hu/belfold/2027/01/01/merkely-bela-sote-rektor-vizsgalat-eredmeny-kulfold-rokon",
+          "published": "2027-01-01T20:45:37+00:00",
+          "description": "Munkaszerződésük viszont budapesti munkavégzést írt elő.",
+          "image": "https://assets.telex.hu/images/20270101/1798835090-temp-86iu1re5152adikajne_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Matolcsy György a börtönből írt 16 oldalas levélben magyarázza, hogyan látja az alapítványok ügyét",
+          "url": "https://telex.hu/belfold/2027/01/01/matolcsy-gyorgy-az-alapitvany-vagyonanak-kezelese-nem-az-en-feladatom-es-nem-az-enfelelossegem-volt",
+          "published": "2027-01-01T20:26:49+00:00",
+          "description": "Az MNB letartóztatásban lévő egykori elnöke szerint a vagyon kezelése nem az ő feladata és felelőssége volt.",
+          "image": "https://assets.telex.hu/images/20270101/1798834930-temp-b941jlm46qck6chgdif_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "A társasház tetején tartották a szilveszteri bulit, lezuhant egy 16 éves lány",
+          "url": "https://telex.hu/belfold/2027/01/01/hodmezovasarhely-szilveszter-tarsashaz-lezuhant",
+          "published": "2027-01-01T20:01:53+00:00",
+          "description": "A mentők kórházba szállították a sérültet Hódmezővásárhelyről.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Varga Dániel: A válásom megnyitotta bennem az érzelmi csapot, amit az olimpiai győzelem sem tudott",
+          "url": "https://telex.hu/sport/2027/01/01/varga-daniel-konyv-olimpia-valas-benedek-tibor-interju",
+          "published": "2027-01-01T19:18:57+00:00",
+          "description": "A vízilabda-válogatott egykori csapatkapitánya húsz éve dolgozik azon, hogy ne csak a mélypontot tudja megélni, hanem a magaslatokat is. Gyötrődésről és flow-élményről, háláról és hiányérzetről, a maximalizmus elengedéséről és az új könyvéről beszélgettünk vele.",
+          "image": "https://assets.telex.hu/images/20261223/1798020116-temp-je22dnn3pe4tdjooabl_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Vass Norbert"
+        },
+        {
+          "title": "Antiszemita sztereotípiák közvetítésére hivatkozva a Fradi kitiltotta a Kubatovot kritizáló bloggert",
+          "url": "https://telex.hu/belfold/2027/01/01/fradi-kubatov-gabor-kitiltas-kritikus-blogger-izrael-befekteto",
+          "published": "2027-01-01T19:10:47+00:00",
+          "description": "A blogger posztjában Dávid-csillagot tett a Fradi címerére, épp azon élcelődve, hogy a klub körül bőven akadnak antiszemita csoportok, akiknek váratlan lesz, ha izraeli befektető érkezik a klubhoz, amely szerinte így a felelőtlen gazdálkodás következményeit akarja elleplezni.",
+          "image": "https://assets.telex.hu/images/20270101/1798830581-temp-8bghao2beu8uboeofpl_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "Külön csoport alakult a rendőrségen a rasszista tartalmú fenyegetések kivizsgálására",
+          "url": "https://telex.hu/belfold/2027/01/01/a-rasszista-indittatasu-fenyegeteseket-kivizsgaljak-a-rendorsegen-kulon-csoport-alakult",
+          "published": "2027-01-01T19:02:50+00:00",
+          "description": "Bódis Krisztináék haladéktalanul továbbítják a rendőrségnek az ilyen kommentek és oldalak elérhetőségeit.",
+          "image": "https://assets.telex.hu/images/20270101/1798830095-temp-1tkq2ch1q05cbaikgcg_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Már lehet jelentkezni a gyermekvédelmi gondoskodásban elszenvedett bántalmazások jóvátételi alapjához",
+          "url": "https://telex.hu/belfold/2027/01/01/gyermekvedelmi-gondoskodasban-elszenvedett-bantalmazasok-jovateteli-alap-jelentkezes",
+          "published": "2027-01-01T18:32:49+00:00",
+          "description": "Közzétették a jelentkezést segítő dokumentumokat, az Áldozatsegítő Központok személyesen is fogadják az érintetteket.",
+          "image": null,
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Ritka az a könyv, ami ennyire határozottan kényszeríti rá az olvasóra a maga őrült szabályait",
+          "url": "https://telex.hu/karakter/konyvespolc/2027/01/01/qntm-az-antimemetikai-ugyosztaly-nem-letezik-kritika",
+          "published": "2027-01-01T18:25:30+00:00",
+          "description": "Kritikusunk szerint qntm regénye olyan, mintha az MIB forgatókönyvírói beleragadtak volna egy rossz LSD-tripbe, és egy éjszaka alatt megszültek valamit, ami sötét, kilátástalan, groteszk és zseniális.",
+          "image": "https://assets.telex.hu/images/20261202/1796221805-temp-54u7e2d8sngddbdieha_cimlap-normal.jpg",
+          "category": "Könyvespolc",
+          "author": "Járvás Péter"
+        },
+        {
+          "title": "Elgázolt egy embert a villamos a Kossuth téren",
+          "url": "https://telex.hu/belfold/2027/01/01/elgazolt-egy-embert-a-villamos-a-kossuth-teren",
+          "published": "2027-01-01T18:09:34+00:00",
+          "description": "",
+          "image": null,
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "A zalaszentbalázsi gyilkosság 9 éves áldozatára emlékeztek a Kossuth téren",
+          "url": "https://telex.hu/belfold/2027/01/01/kossuth-ter-virrasztas-egy-artatlan-gyermekert-mecses",
+          "published": "2027-01-01T17:41:01+00:00",
+          "description": "A térre sokan érkeztek, gyertyákat, mécseseket gyújtottak.",
+          "image": "https://assets.telex.hu/images/20270101/1798823831-temp-f7lslire28ri6fbcmbi_cimlap-normal.jpg",
+          "category": "Belföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "A tűzijáték után a drónok vitték el a show-t Hongkongban",
+          "url": "https://telex.hu/kulfold/2027/01/01/hongkong-dron-tuzijatek-helyett-ujevi-show",
+          "published": "2027-01-01T17:16:48+00:00",
+          "description": "Kína több városában is gigantikus drónképekkel köszöntötték 2027-et.",
+          "image": "https://assets.telex.hu/images/20270101/1798822538-temp-82a5h87bfrf47lafaim_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "A legnagyobb tévhit azt gondolni, hogy ha jól vagyok, akkor egészséges vagyok – a legfontosabb állítások Duda Ernőtől",
+          "url": "https://telex.hu/gazdasag/2027/01/01/ifj-duda-erno-biotechnologia-egeszsegugy-longevity-most-jovok-legfontosabb-mondatok",
+          "published": "2027-01-01T17:00:03+00:00",
+          "description": "Mennyit ér a guggolás a longevity klinikák világában? Miért nem elég, ha rendesen járunk szűrésekre? Hogyan változhat a világ a genetikai szűrések terjedésével?",
+          "image": "https://assets.telex.hu/images/20261222/1797975831-temp-rhugdl28mj48fdcmbmp_cimlap-normal.jpg",
+          "category": "Gazdaság",
+          "author": "Fabók Bálint"
+        },
+        {
+          "title": "A longevity nem a csodaterápiákról szól, hanem az apró, pici szokásaidról – interjú Duda Ernő biotechnológussal",
+          "url": "https://telex.hu/video/2027/01/01/ifj-duda-erno-interju-longevity-biotechnologia-egeszsegugy",
+          "published": "2027-01-01T16:59:58+00:00",
+          "description": "Fénymásolással kezdte, milliárdokat keresett egy startuppal, most a hosszú élet titkát kutatja az egyik legizgalmasabb magyar vállalkozó. Hogyan éljünk sokáig, és milyen nagy változások jönnek az egészségügyben? Duda Ernő a Most jövökben.",
+          "image": "https://assets.telex.hu/images/20261217/1797505131-temp-0rcd4b1u8ge3dficpba_cimlap-normal.jpg",
+          "category": "Videó",
+          "author": "Bánáti Anna"
+        },
+        {
+          "title": "Melegorgiás videó szakította félbe egy olasz önkormányzati ülés élő videóját",
+          "url": "https://telex.hu/kulfold/2027/01/01/melegorgias-video-szakitotta-felbe-egy-olasz-onkormanyzati-ules-elo-videojat",
+          "published": "2027-01-01T16:15:12+00:00",
+          "description": "Épp a közbeszerzések megvitatásához értek, amikor a képernyőn több férfi kezdett bele egy csoportos jelenetbe.",
+          "image": "https://assets.telex.hu/images/20270101/1798819872-temp-va6d4k3858gl5egnbjg_cimlap-normal.jpg",
+          "category": "Külföld",
+          "author": "Bakró-Nagy Ferenc"
+        },
+        {
+          "title": "Bírói hibával kapott ki a sakkvilág brit csodagyereke",
+          "url": "https://telex.hu/sport/2027/01/01/noi-villamsakk-vilagbajnoksag-biroi-hiba-donto",
+          "published": "2027-01-01T15:54:11+00:00",
+          "description": "A kínai ellenfél járt jól a bírói hibával a villámsakk világbajnoki döntőjében a világ legfiatalabb, 11 éves döntőse ellen.",
+          "image": "https://assets.telex.hu/images/20270101/1798815099-temp-h4fl5nja82s31jpnigm_cimlap-normal.jpg",
+          "category": "Sport",
+          "author": "Nyilas Gergely"
+        },
+        {
+          "title": "BUÉK",
+          "url": "https://telex.hu/napirajz/2027/01/01/buek",
+          "published": "2027-01-01T15:47:29+00:00",
+          "description": "Kiemelkedően szuperklassz év lesz!",
+          "image": "https://assets.telex.hu/images/20270101/1798817158-temp-k5thbdh57cg63ambljc_cimlap-normal.jpg",
+          "category": "Napirajz",
+          "author": "Grafitember"
+        },
+        {
+          "title": "Vádat emeltek Kiefer Sutherland ellen, bántalmazhatott egy Uber-sofőrt",
+          "url": "https://telex.hu/after/2027/01/01/kiefer-sutherland-vademeles-bantalmazas-uber-sofor",
+          "published": "2027-01-01T14:57:11+00:00",
+          "description": "A színész állítja: önvédelemből cselekedett, mert úgy látta, hogy a sofőr közvetlen fizikai fenyegetést jelent számára.",
+          "image": "https://assets.telex.hu/images/20270101/1798815271-temp-d5alt403468aboahdpa_cimlap-normal.jpg",
+          "category": "After",
+          "author": "Angel Marianna"
+        }
+      ]
     },
     {
       "id": "444",
@@ -493,6 +719,15 @@
       "article_count": 25,
       "articles": [
         {
+          "title": "A darts-vb eddigi legjobb meccse után következik az álomelődöntő",
+          "url": "https://magyarnemzet.hu/sport/2027/01/littler-humphries-darts-vb-elodonto-cross-smith-joyce?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
+          "published": "2027-01-02T06:41:37+00:00",
+          "description": "A címvédő Luke Littler örült neki, hogy Rob Cross megszorongatta.",
+          "image": "https://cdn.magyarnemzet.hu/2027/01/BXt78cc4QRnzCGQeMEWYNxDa6yjybFhEBPjiopJMl34/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjcvMDEvMDIvZjI0ZjhiYTZlOWVmNzNjNjA4ZDM3ODNhZWNiNjRkOGY1NGM3MjI3YzIyMTE5YjcxMjE2YmRlYjFiNWI2ZjU3MA.jpg",
+          "category": "sport",
+          "author": null
+        },
+        {
           "title": "Rakétazápor ébresztette Iránt: általános támadást indított Amerika és Izrael",
           "url": "https://magyarnemzet.hu/kulfold/2027/01/raketazapor-ebresztette-irant-altalanos-tamadast-inditott-amerika-es-izrael?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
           "published": "2027-01-02T06:05:11+00:00",
@@ -706,15 +941,6 @@
           "description": "A nagy franchise-ok mellett fantasyk, videójáték-adaptációk és régóta várt folytatások is színesítik az idei mozis kínálatot.",
           "image": "https://cdn.magyarnemzet.hu/2027/01/uDQNiKV4kZgnAY14uQDxCO3b90rYsZqG3XfQnbSlu9E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjcvMDEvMDEvZGJjOGNlYWMyNmYzMThlYmRmODhlN2E4NjY1YWM0NDIyZWM0NTZiZDQxZDczZmJlZjhmZjkyMDU0NTdlYWM5Mg.jpg",
           "category": "kultúra",
-          "author": null
-        },
-        {
-          "title": "Háborúk, fájdalmas reformok, ígéretek, mesterséges intelligencia: ezt üzenték a világ vezetői szilveszterkor",
-          "url": "https://magyarnemzet.hu/kulfold/2027/01/haboruk-igeretek-mesterseges-intelligencia-vilag-vezetoi-beszed-szilveszter?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator",
-          "published": "2027-01-01T13:03:56+00:00",
-          "description": "A 2026-ról 2027-re forduló éjszaka üzenetei a globális politika törésvonalairól szóltak.",
-          "image": "https://cdn.magyarnemzet.hu/2027/01/bgGKI2oaKV52FwFth05HqJ5DtbRSUo7P7w8jrL8T2t8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1tbm8vaW1hZ2VzLzIwMjcvMDEvMDEvZWMyMTFmMWJjNGE2ZDBiODVjMDljMDE4ZDFmMzNiMWM1ODRiZmI1YmY3YWQyYjc3Mzg5NDA0NzE1MjE2YmNiNQ.jpg",
-          "category": "alapértelmezett",
           "author": null
         }
       ]
